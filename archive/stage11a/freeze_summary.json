@@ -1,0 +1,10 @@
+{
+  "runs": 480,
+  "statuses": {
+    "ok": 480
+  },
+  "claims": 6384,
+  "unique_run_keys": 480,
+  "actual_llm_runs": 0,
+  "ollama": "<urlopen error [Errno 111] Connection refused>"
+}

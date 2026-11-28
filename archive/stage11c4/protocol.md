@@ -1,0 +1,5 @@
+# Revision evaluation protocol
+
+Engineering experiment: paired within journey, two separate perturbations per journey, 24 development journeys. Compare review counts, not actual time. V0 full review of new snapshot; V1 direct source fingerprint change plus added claims; V2 full source+role dependency fingerprint change plus added claims. Removed claims are counted separately. All old claims receive mechanical approval before perturbation. The prototype rebuilds all graphs, then diffs logical claim keys. It does not implement local LLM regeneration.
+
+Future confirmatory study: independently annotate required changes before running methods, including no-change controls, temporal edits, role-only changes, conflict resolution, permission changes and multi-journey effects. Measure affected-claim precision/recall, stale approval exposure, unnecessary revalidation, actual user review time and inference costs. Test ordering and discourse dependencies separately. Freeze algorithms before creating the independent evaluation set; cluster analysis at person level. No performance superiority claim should be made from current counts alone.

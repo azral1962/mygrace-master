@@ -1,0 +1,23 @@
+[
+  {
+    "width": 320,
+    "overflow": false,
+    "unlabeled": 0,
+    "minButton": 53,
+    "firstFocus": "Langsung ke isi"
+  },
+  {
+    "width": 768,
+    "overflow": false,
+    "unlabeled": 0,
+    "minButton": 53,
+    "firstFocus": "Langsung ke isi"
+  },
+  {
+    "width": 1280,
+    "overflow": false,
+    "unlabeled": 0,
+    "minButton": 53,
+    "firstFocus": "Langsung ke isi"
+  }
+]

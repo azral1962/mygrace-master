@@ -1,0 +1,21 @@
+test_workflow (test_http.HTTPTest.test_workflow) ... ok
+test_counts (test_rehearsal.RehearsalTests.test_counts) ... ok
+test_duplicate (test_rehearsal.RehearsalTests.test_duplicate) ... ok
+test_negative_index (test_rehearsal.RehearsalTests.test_negative_index) ... ok
+test_no_story_text (test_rehearsal.RehearsalTests.test_no_story_text) ... ok
+test_reconcile (test_rehearsal.RehearsalTests.test_reconcile) ... ok
+test_review_clock (test_rehearsal.RehearsalTests.test_review_clock) ... ok
+test_wrong_assignment (test_rehearsal.RehearsalTests.test_wrong_assignment) ... ok
+test_bad (test_study.Tests.test_bad) ... ok
+test_both (test_study.Tests.test_both) ... ok
+test_correction (test_study.Tests.test_correction) ... ok
+test_defer (test_study.Tests.test_defer) ... ok
+test_delete (test_study.Tests.test_delete) ... ok
+test_empty (test_study.Tests.test_empty) ... ok
+test_prompt (test_study.Tests.test_prompt) ... ok
+test_scope (test_study.Tests.test_scope) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.579s
+
+OK

@@ -1,0 +1,8 @@
+# Stage 07 experimental protocol (draft)
+- Primary endpoints: independently annotated factual precision/recall and temporal error rate; human perceived authenticity and review time in a separate study.
+- Paired case design: same input and model configuration per method; randomized output presentation for blinded ratings. Split by synthetic person/journey, not claim. Freeze seed, prompt, model version, sampling settings and evaluator before test.
+- E1: flat vs graph representation holding renderer and planner constant; E2: flexible hero grammar vs free planning; E3: explicit claim grounding vs no grounding; E4: random, full, risk-based review under matched cost, plus cost-to-quality curves; E5: full vs dependency-aware revision; E6: authorized retrieval and semantic leakage adversarial checks.
+- Report effect sizes, paired cluster-bootstrap confidence intervals at person level, multiplicity handling for confirmatory tests; missing denominators explicitly. Measure publication readiness separately from draft quality.
+- Simulated feedback: vary false acceptance, false rejection, refusal, and fatigue; perfect feedback is an upper bound only. Calibrate uncertainty on development data. Include low-risk and unresolved journeys.
+- Human study: obtain ethics approval and informed consent; measure factual correctness against user-confirmed records, not objective life truth; assess authenticity, agency and burden with appropriate instruments. Never infer well-being improvement from synthetic results.
+- Five layers: L5 human outcomes, L4 workflow quality/cost, L3 provenance and revision, L2 fidelity/coherence, L1 runtime/token/energy with actual measurement.

@@ -1,0 +1,17 @@
+{
+  "persons": 24,
+  "journeys": 24,
+  "event_records": 75,
+  "unique_events": 73,
+  "authorized_assertions": 69,
+  "fixture_runs": 192,
+  "fixture_claims": 552,
+  "roles": {
+    "quest": 7,
+    "unknown": 49,
+    "challenge": 1,
+    "reflection": 6,
+    "allies": 6
+  },
+  "actual_llm_runs": 0
+}

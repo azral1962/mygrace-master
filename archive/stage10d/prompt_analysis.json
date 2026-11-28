@@ -1,0 +1,114 @@
+{
+  "backend": "fixture",
+  "metric": "prompt_chars",
+  "summary": [
+    {
+      "method": "F000",
+      "n": 60,
+      "valid": 60,
+      "mean": 17633.55
+    },
+    {
+      "method": "F001",
+      "n": 60,
+      "valid": 60,
+      "mean": 17741.55
+    },
+    {
+      "method": "F010",
+      "n": 60,
+      "valid": 60,
+      "mean": 18541.933333333334
+    },
+    {
+      "method": "F011",
+      "n": 60,
+      "valid": 60,
+      "mean": 18649.933333333334
+    },
+    {
+      "method": "F100",
+      "n": 60,
+      "valid": 60,
+      "mean": 20388.683333333334
+    },
+    {
+      "method": "F101",
+      "n": 60,
+      "valid": 60,
+      "mean": 20496.683333333334
+    },
+    {
+      "method": "F110",
+      "n": 60,
+      "valid": 60,
+      "mean": 21297.066666666666
+    },
+    {
+      "method": "F111",
+      "n": 60,
+      "valid": 60,
+      "mean": 21405.066666666666
+    }
+  ],
+  "effects": [
+    {
+      "term": "T",
+      "effect": 2755.133333333333,
+      "lo": 2489.6833333333334,
+      "hi": 2989.7333333333336,
+      "persons": 20,
+      "complete_cases": 60
+    },
+    {
+      "term": "H",
+      "effect": 908.3833333333333,
+      "lo": 871.3166666666666,
+      "hi": 943.5166666666667,
+      "persons": 20,
+      "complete_cases": 60
+    },
+    {
+      "term": "G",
+      "effect": 108.0,
+      "lo": 108.0,
+      "hi": 108.0,
+      "persons": 20,
+      "complete_cases": 60
+    },
+    {
+      "term": "TH",
+      "effect": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "persons": 20,
+      "complete_cases": 60
+    },
+    {
+      "term": "TG",
+      "effect": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "persons": 20,
+      "complete_cases": 60
+    },
+    {
+      "term": "HG",
+      "effect": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "persons": 20,
+      "complete_cases": 60
+    },
+    {
+      "term": "THG",
+      "effect": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "persons": 20,
+      "complete_cases": 60
+    }
+  ],
+  "excluded_cases": 0,
+  "note": "Exploratory cluster bootstrap; fixture effects are plumbing tests only; no multiplicity adjustment."
+}

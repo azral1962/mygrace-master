@@ -1,0 +1,6 @@
+test_http (test_transport.Transport.test_http) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.594s
+
+OK

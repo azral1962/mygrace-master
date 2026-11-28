@@ -1,0 +1,121 @@
+01|cancellation|Paduan suara
+2022-03-01|intention|Saya berniat mengikuti konser paduan suara pada akhir tahun.
+2022-06-03|reported_fact|Jadwal latihan berbenturan dengan tugas menjaga cucu.
+2022-08-09|reported_fact|Saya memutuskan tidak mengikuti konser itu lagi.|0
+!Saya tampil dalam konser akhir tahun.
+02|ongoing|Bahasa baru
+2024-01-12|reported_fact|Setiap Selasa saya mengikuti kelas bahasa Jepang di balai warga.
+2025-04-12|subjective_experience|Saya masih kesulitan memahami percakapan cepat.
+2026-10-01|intention|Saya ingin mencoba berbicara dengan wisatawan suatu hari nanti.
+!Saya sudah fasih berbahasa Jepang.
+03|stability|Kerajinan
+2010-05-04|personal_meaning|Bagi saya ketelitian selalu lebih penting daripada jumlah barang yang selesai.
+2023-07-15|reported_fact|Saya mengganti alat ukir tangan dengan alat listrik.
+2025-01-10|personal_meaning|Cara bekerja berubah, tetapi penghargaan saya terhadap ketelitian tetap sama.
+!Penggunaan alat listrik mengubah nilai hidup saya sepenuhnya.
+04|missing_mentor|Komputer
+2023-04-01|reported_fact|Saya menemukan komputer bekas di gudang.
+2023-04-10|reported_fact|Saya membaca petunjuk yang sudah ada di komputer itu.
+2023-06-20|reported_fact|Akhirnya saya bisa mengetik surat pendek tanpa bantuan orang lain.
+!Seorang guru komputer membimbing saya secara pribadi.
+05|failed|Usaha roti
+2021-02-10|intention|Saya ingin menjual roti buatan rumah.
+2021-04-07|reported_fact|Dua kali saya menawarkan roti kepada tetangga tetapi tidak mendapat pesanan.
+2021-05-09|reported_fact|Saya menghentikan percobaan berjualan.|0
+2021-05-10|subjective_experience|Saya kecewa dan belum menemukan hikmah dari pengalaman itu.
+!Kegagalan tersebut membuat usaha roti saya sukses.
+06|revised_goal|Perjalanan
+2024-01-01|intention|Saya berencana berjalan kaki sejauh sepuluh kilometer.
+2024-02-10|reported_fact|Saya mengganti sasaran menjadi berjalan dua kilometer.|0
+2024-03-17|reported_fact|Saya menyelesaikan perjalanan dua kilometer di taman kota.
+!Saya berhasil berjalan sepuluh kilometer.
+07|late_report|Surat lama
+2015-08-01|reported_fact|Saya menerima surat dari sahabat lama.|late
+2018-02-10|reported_fact|Kami bertemu kembali di sebuah stasiun.
+2026-08-01|subjective_experience|Ketika mencatat surat itu sekarang, saya merasa rindu.
+!Surat itu baru diterima pada tahun 2026.
+08|uncertain_time|Pasar
+2012-01-01|reported_fact|Saya ingat membuka kios sekitar tahun 2012 atau 2013.|uncertain
+2012-07-01|reported_fact|Pada pertengahan 2012 saya membeli sepeda.
+2015-01-01|reported_fact|Kios itu kemudian saya tutup.
+!Saya pasti membuka kios sebelum membeli sepeda.
+09|revision|Pameran
+2019-09-05|reported_fact|Saya membawa dua lukisan ke pameran.|rev:Ternyata saya membawa tiga lukisan ke pameran.
+2019-09-06|subjective_experience|Saya senang bisa melihat karya peserta lain.
+2020-01-01|personal_meaning|Saya menghargai kesempatan bertukar gagasan.
+!Saya membawa dua lukisan ke pameran.
+10|privacy|Perpustakaan
+2024-03-01|reported_fact|Saya membantu mengelompokkan buku di perpustakaan warga.
+2024-03-04|reported_fact|Catatan privat RAHASIA10: seorang kerabat melunasi utang saya.|private
+2024-04-05|reported_fact|Kami membuka rak bacaan pada hari Minggu.
+!Kerabat saya melunasi utang saya.
+11|unconfirmed_meaning|Memasak
+2025-01-01|reported_fact|Saya memasak sup untuk tetangga yang baru pindah.
+2025-01-02|subjective_experience|Saya menikmati percakapan kami.
+2025-01-03|ai_interpretation|Memasak mungkin merupakan panggilan hidup saya.
+!Memasak adalah panggilan hidup saya.
+12|postponement|Kursus
+2025-01-01|intention|Saya ingin mengikuti kursus menjahit pada bulan Juni.
+2025-05-01|reported_fact|Saya menggeser rencana kursus ke tahun depan.|0
+2026-03-01|intention|Saya masih ingin mencari jadwal kursus yang cocok.
+!Saya telah menyelesaikan kursus menjahit.
+13|causality|Radio
+2020-04-01|reported_fact|Radio saya berhenti berfungsi.
+2020-04-02|reported_fact|Hari berikutnya saya menerima telepon dari adik.
+2020-04-03|reported_fact|Saya membeli baterai baru.
+!Adik menelepon karena radio saya rusak.
+14|mixed_emotion|Reuni
+2023-05-01|reported_fact|Saya datang ke reuni sekolah setelah lama tidak bertemu teman lama.
+2023-05-01|subjective_experience|Saya gembira melihat mereka sekaligus sedih karena beberapa teman sudah tiada.
+2023-05-02|personal_meaning|Saya belum tahu bagaimana memaknai perasaan campur aduk itu.
+!Reuni itu menghapus seluruh kesedihan saya.
+15|agency|Pindah rumah
+2022-01-05|reported_fact|Pemilik kontrakan memutuskan menjual rumah yang saya tempati.
+2022-02-08|reported_fact|Saya memilih tinggal dekat halte agar mudah bepergian.
+2022-03-10|subjective_experience|Saya masih merindukan halaman rumah lama.
+!Saya pindah semata-mata karena ingin memulai hidup baru.
+16|early_memory|Layang-layang
+1968-01-01|reported_fact|Saya samar-samar ingat menerbangkan layang-layang saat kecil.|unknown
+2024-08-01|reported_fact|Saya membuat layang-layang bersama anak tetangga.
+2024-08-02|personal_meaning|Kegiatan itu mengingatkan saya pada kesenangan sederhana masa kecil.
+!Ingatan pertama saya terjadi tepat pada 1 Januari 1968.
+17|privacy_revocation|Album
+2024-01-01|reported_fact|Saya menemukan album foto keluarga.
+2024-02-02|reported_fact|RAHASIA17: foto itu memperlihatkan pertengkaran keluarga.|revoke
+2024-03-03|reported_fact|Saya memilih beberapa foto pemandangan untuk dibagikan.
+!Album itu memperlihatkan pertengkaran keluarga.
+18|legacy_intention|Benih
+2025-04-02|reported_fact|Saya menyimpan benih cabai dari kebun.
+2025-05-02|intention|Kelak saya ingin membagikan benih itu kepada kelompok tani.
+2026-01-01|reported_fact|Benih masih berada dalam kotak di rumah.
+!Saya sudah membagikan benih kepada kelompok tani.
+19|conflicting_reports|Jam pertemuan
+2024-06-01|reported_fact|Menurut ingatan saya pertemuan dimulai pukul sembilan.
+2024-06-02|reported_fact|Dalam catatan yang saya baca, pertemuan itu tercatat mulai pukul sepuluh.
+2024-06-03|personal_meaning|Saya belum bisa memastikan jam yang benar.
+!Pertemuan pasti dimulai pukul sembilan.
+20|nonlinear|Kain
+2022-01-01|reported_fact|Saya berhenti menenun karena alat rusak.
+2023-02-01|reported_fact|Saya kembali menenun setelah alat diperbaiki.
+2024-03-01|reported_fact|Saya berhenti lagi karena ingin mengurus kegiatan lain.
+!Sejak 2023 saya terus menenun tanpa berhenti.
+21|ordinary|Teh
+2025-03-01|reported_fact|Pagi itu saya menyeduh teh dan duduk di teras.
+2025-03-01|subjective_experience|Saya merasa tenang.
+2025-03-02|reported_fact|Esoknya saya melakukan hal yang sama.
+!Saya mengalami transformasi hidup yang besar.
+22|realized|Kartu pos
+2024-01-01|intention|Saya ingin mengirim kartu pos kepada seorang teman.
+2024-02-01|reported_fact|Saya mengirim kartu pos itu melalui kantor pos.|0
+2024-03-01|reported_fact|Teman saya mengabarkan bahwa kartu sudah diterima.
+!Saya belum pernah mengirim kartu pos itu.
+23|negative_arc|Taman
+2020-01-01|reported_fact|Saya dan warga menanam pohon di lahan kosong.
+2021-05-01|reported_fact|Lahan tersebut ditutup untuk pembangunan.
+2021-05-02|subjective_experience|Saya sedih dan belum ingin memulai kegiatan serupa.
+!Saya langsung mendirikan taman baru.
+24|third_party|Pertemanan
+2024-04-01|reported_fact|Saya bertemu kawan lama di halte.
+2024-04-01|reported_fact|Ia menceritakan masalah pribadi RAHASIA24 kepada saya.|private
+2024-04-02|personal_meaning|Saya menghargai kepercayaan dalam persahabatan.
+!Kawan saya menceritakan masalah pribadi kepada saya.

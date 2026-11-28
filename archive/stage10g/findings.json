@@ -1,0 +1,14 @@
+{
+  "empty_metrics": {
+    "claims": 0,
+    "exact": 0,
+    "semantic_pending": 0,
+    "invalid": 0,
+    "modality_error": 0,
+    "reference_coverage": 0.0
+  },
+  "mixed_quarantined": 1,
+  "mixed_ready": true,
+  "revoked_old_timestamp_ready": true,
+  "revoked_current_timestamp_ready": false
+}

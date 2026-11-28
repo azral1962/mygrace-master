@@ -1,0 +1,67 @@
+{
+  "journey": "J1",
+  "owner": "P1",
+  "audience": "self",
+  "as_of": "2026-11-28T09:00:00+07:00",
+  "claims": [
+    {
+      "event_id": "E1",
+      "revision": 1,
+      "claim_id": "E1-A1",
+      "source_id": "synthetic-E1",
+      "role": "shift",
+      "text": "Saya mulai mengajar secara daring.",
+      "modality": "reported",
+      "kind": "reported_fact",
+      "earliest": "2026-11-20T08:00:00+07:00",
+      "latest": "2026-11-20T09:00:00+07:00"
+    },
+    {
+      "event_id": "E2",
+      "revision": 1,
+      "claim_id": "E2-A1",
+      "source_id": "synthetic-E2",
+      "role": "challenge",
+      "text": "Saya kesulitan menyiapkan materi.",
+      "modality": "reported",
+      "kind": "reported_fact",
+      "earliest": "2026-11-21T08:00:00+07:00",
+      "latest": "2026-11-21T09:00:00+07:00"
+    },
+    {
+      "event_id": "E3",
+      "revision": 1,
+      "claim_id": "E3-A1",
+      "source_id": "synthetic-E3",
+      "role": "allies",
+      "text": "Seorang kolega membantu saya.",
+      "modality": "reported",
+      "kind": "reported_fact",
+      "earliest": "2026-11-22T08:00:00+07:00",
+      "latest": "2026-11-22T09:00:00+07:00"
+    },
+    {
+      "event_id": "E4",
+      "revision": 1,
+      "claim_id": "E4-A1",
+      "source_id": "synthetic-E4",
+      "role": "quest",
+      "text": "Saya ingin membimbing mahasiswa minggu depan.",
+      "modality": "prospective",
+      "kind": "intention",
+      "earliest": "2026-12-02T08:00:00+07:00",
+      "latest": "2026-12-02T09:00:00+07:00"
+    }
+  ],
+  "missing_roles": [
+    "protagonist",
+    "transformation",
+    "legacy"
+  ],
+  "status": "draft",
+  "resolution": "not_established"
+}
+Catatan pengguna: Saya mulai mengajar secara daring. [E1/E1-A1]
+Catatan pengguna: Saya kesulitan menyiapkan materi. [E2/E2-A1]
+Catatan pengguna: Seorang kolega membantu saya. [E3/E3-A1]
+Rencana/harapan: Saya ingin membimbing mahasiswa minggu depan. [E4/E4-A1]

@@ -1,0 +1,33 @@
+test_access (test_benchmark.BenchmarkTests.test_access) ... ok
+test_budget (test_benchmark.BenchmarkTests.test_budget) ... ok
+test_counts (test_benchmark.BenchmarkTests.test_counts) ... ok
+test_full_review (test_benchmark.BenchmarkTests.test_full_review) ... ok
+test_no_stale (test_benchmark.BenchmarkTests.test_no_stale) ... ok
+test_no_unapproved_publication (test_benchmark.BenchmarkTests.test_no_unapproved_publication) ... ok
+test_reproducible (test_benchmark.BenchmarkTests.test_reproducible) ... ok
+test_defer (test_hvest.TestHVEST.test_defer) ... ok
+test_edit_invalidates (test_hvest.TestHVEST.test_edit_invalidates) ... ok
+test_pending (test_hvest.TestHVEST.test_pending) ... ok
+test_priority (test_hvest.TestHVEST.test_priority) ... ok
+test_publish (test_hvest.TestHVEST.test_publish) ... ok
+test_refresh (test_hvest.TestHVEST.test_refresh) ... ok
+test_reject (test_hvest.TestHVEST.test_reject) ... ok
+test_revocation (test_hvest.TestHVEST.test_revocation) ... ok
+test_future (test_model.Tests.test_future) ... ok
+test_invalid (test_model.Tests.test_invalid) ... ok
+test_order (test_model.Tests.test_order) ... ok
+test_privacy (test_model.Tests.test_privacy) ... ok
+test_snapshot (test_model.Tests.test_snapshot) ... ok
+test_audience (test_planner.Tests.test_audience) ... ok
+test_budget (test_planner.Tests.test_budget) ... ok
+test_exclusions (test_planner.Tests.test_exclusions) ... ok
+test_future (test_planner.Tests.test_future) ... ok
+test_missing (test_planner.Tests.test_missing) ... ok
+test_provenance (test_planner.Tests.test_provenance) ... ok
+test_revision_revocation (test_planner.Tests.test_revision_revocation) ... ok
+test_unconfirmed (test_planner.Tests.test_unconfirmed) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 0.214s
+
+OK

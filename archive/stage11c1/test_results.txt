@@ -1,0 +1,13 @@
+test_cancellation (test_corpus.CorpusTests.test_cancellation) ... ok
+test_fixture (test_corpus.CorpusTests.test_fixture) ... ok
+test_no_labels_in_input (test_corpus.CorpusTests.test_no_labels_in_input) ... ok
+test_privacy (test_corpus.CorpusTests.test_privacy) ... ok
+test_reference_alignment (test_corpus.CorpusTests.test_reference_alignment) ... ok
+test_revisions (test_corpus.CorpusTests.test_revisions) ... ok
+test_uncertainty (test_corpus.CorpusTests.test_uncertainty) ... ok
+test_unique (test_corpus.CorpusTests.test_unique) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.025s
+
+OK

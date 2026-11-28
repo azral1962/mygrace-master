@@ -1,0 +1,11 @@
+test_budget (test_advanced.Tests.test_budget) ... ok
+test_common_world (test_advanced.Tests.test_common_world) ... ok
+test_none (test_advanced.Tests.test_none) ... ok
+test_perfect (test_advanced.Tests.test_perfect) ... ok
+test_repeat (test_advanced.Tests.test_repeat) ... ok
+test_rows (test_advanced.Tests.test_rows) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.021s
+
+OK

@@ -1,0 +1,9 @@
+test_posterior (test_sc.Tests.test_posterior) ... ok
+test_reproducibility (test_sc.Tests.test_reproducibility) ... ok
+test_risk_nonnegative (test_sc.Tests.test_risk_nonnegative) ... ok
+test_zero_budget (test_sc.Tests.test_zero_budget) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.005s
+
+OK

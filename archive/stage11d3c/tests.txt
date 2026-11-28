@@ -1,0 +1,19 @@
+test_cascade (test_vault.Tests.test_cascade) ... ok
+test_ciphertext (test_vault.Tests.test_ciphertext) ... ok
+test_cross_owner (test_vault.Tests.test_cross_owner) ... ok
+test_default_deny (test_vault.Tests.test_default_deny) ... ok
+test_grant_revoke (test_vault.Tests.test_grant_revoke) ... ok
+test_metrics (test_vault.Tests.test_metrics) ... ok
+test_optional_independent (test_vault.Tests.test_optional_independent) ... ok
+test_participation_revoke (test_vault.Tests.test_participation_revoke) ... ok
+test_persistence (test_vault.Tests.test_persistence) ... ok
+test_provenance (test_vault.Tests.test_provenance) ... ok
+test_purpose_scope (test_vault.Tests.test_purpose_scope) ... ok
+test_synthetic_only (test_vault.Tests.test_synthetic_only) ... ok
+test_tamper (test_vault.Tests.test_tamper) ... ok
+test_withdraw (test_vault.Tests.test_withdraw) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.165s
+
+OK

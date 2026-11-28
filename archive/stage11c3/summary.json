@@ -1,0 +1,10 @@
+{
+  "journeys": 24,
+  "assertions": 69,
+  "R0_classified": 20,
+  "R2_classified": 38,
+  "R3_classified": 40,
+  "R3_multi": 0,
+  "role_nodes": 40,
+  "edges": 106
+}

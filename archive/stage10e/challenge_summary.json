@@ -1,0 +1,17 @@
+{
+  "n": 16,
+  "semantic_auto_decided": 3,
+  "semantic_auto_correct": 3,
+  "structural_counts": {
+    "exact_source": 3,
+    "semantic_review_required": 10,
+    "modality_mismatch": 2,
+    "invalid_reference": 1
+  },
+  "reference_counts": {
+    "supported": 6,
+    "contradicted": 3,
+    "unsupported": 6,
+    "indeterminate": 1
+  }
+}

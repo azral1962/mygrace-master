@@ -1,0 +1,17 @@
+{
+  "nodes": [
+    "E1",
+    "E2",
+    "E3"
+  ],
+  "edges": [
+    [
+      "E1",
+      "E2",
+      {
+        "relation": "PRECEDES",
+        "basis": "interval_bounds"
+      }
+    ]
+  ]
+}

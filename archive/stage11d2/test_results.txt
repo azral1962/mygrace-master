@@ -1,0 +1,14 @@
+test_workflow (test_http.HTTPTest.test_workflow) ... ok
+test_bad (test_study.Tests.test_bad) ... ok
+test_both (test_study.Tests.test_both) ... ok
+test_correction (test_study.Tests.test_correction) ... ok
+test_defer (test_study.Tests.test_defer) ... ok
+test_delete (test_study.Tests.test_delete) ... ok
+test_empty (test_study.Tests.test_empty) ... ok
+test_prompt (test_study.Tests.test_prompt) ... ok
+test_scope (test_study.Tests.test_scope) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.529s
+
+OK

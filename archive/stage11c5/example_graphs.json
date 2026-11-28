@@ -1,0 +1,708 @@
+[
+  {
+    "GE": {
+      "nodes": [
+        {
+          "key": [
+            "event",
+            "C01-J0-E0"
+          ],
+          "type": "event"
+        },
+        {
+          "key": [
+            "evidence",
+            "C01-J0-E0@2:C01-J0-E0-A0"
+          ],
+          "type": "evidence",
+          "record": {
+            "id": "C01-J0-E0@2:C01-J0-E0-A0",
+            "event_id": "C01-J0-E0",
+            "revision": 2,
+            "claim_id": "C01-J0-E0-A0",
+            "source_id": "C01-J0-E0-S0-revision",
+            "text": "Saya berniat mengikuti konser paduan suara pada akhir tahun. (Catatan ini diperjelas.)",
+            "kind": "intention",
+            "modality": "historical_intention",
+            "status": "planned",
+            "time": {
+              "earliest": "2022-03-01T00:00:00+00:00",
+              "latest": "2022-03-01T00:00:00+00:00"
+            },
+            "recorded_at": "2026-11-29T00:00:00+00:00",
+            "role": "quest"
+          }
+        },
+        {
+          "key": [
+            "event",
+            "C01-J0-E1"
+          ],
+          "type": "event"
+        },
+        {
+          "key": [
+            "evidence",
+            "C01-J0-E1@1:C01-J0-E1-A0"
+          ],
+          "type": "evidence",
+          "record": {
+            "id": "C01-J0-E1@1:C01-J0-E1-A0",
+            "event_id": "C01-J0-E1",
+            "revision": 1,
+            "claim_id": "C01-J0-E1-A0",
+            "source_id": "C01-J0-E1-S0",
+            "text": "Jadwal latihan berbenturan dengan tugas menjaga cucu.",
+            "kind": "reported_fact",
+            "modality": "reported",
+            "status": "completed",
+            "time": {
+              "earliest": "2022-06-03T00:00:00+00:00",
+              "latest": "2022-06-03T00:00:00+00:00"
+            },
+            "recorded_at": "2022-06-03T00:00:00+00:00",
+            "role": "unknown"
+          }
+        },
+        {
+          "key": [
+            "event",
+            "C01-J0-E2"
+          ],
+          "type": "event"
+        },
+        {
+          "key": [
+            "evidence",
+            "C01-J0-E2@1:C01-J0-E2-A0"
+          ],
+          "type": "evidence",
+          "record": {
+            "id": "C01-J0-E2@1:C01-J0-E2-A0",
+            "event_id": "C01-J0-E2",
+            "revision": 1,
+            "claim_id": "C01-J0-E2-A0",
+            "source_id": "C01-J0-E2-S0",
+            "text": "Saya memutuskan tidak mengikuti konser itu lagi.",
+            "kind": "reported_fact",
+            "modality": "reported",
+            "status": "completed",
+            "time": {
+              "earliest": "2022-08-09T00:00:00+00:00",
+              "latest": "2022-08-09T00:00:00+00:00"
+            },
+            "recorded_at": "2022-08-09T00:00:00+00:00",
+            "role": "unknown"
+          }
+        }
+      ],
+      "edges": [
+        {
+          "source": [
+            "event",
+            "C01-J0-E0"
+          ],
+          "target": [
+            "evidence",
+            "C01-J0-E0@2:C01-J0-E0-A0"
+          ],
+          "relation": "CONTAINS"
+        },
+        {
+          "source": [
+            "event",
+            "C01-J0-E1"
+          ],
+          "target": [
+            "evidence",
+            "C01-J0-E1@1:C01-J0-E1-A0"
+          ],
+          "relation": "CONTAINS"
+        },
+        {
+          "source": [
+            "event",
+            "C01-J0-E1"
+          ],
+          "target": [
+            "event",
+            "C01-J0-E2"
+          ],
+          "relation": "PRECEDES"
+        },
+        {
+          "source": [
+            "event",
+            "C01-J0-E2"
+          ],
+          "target": [
+            "evidence",
+            "C01-J0-E2@1:C01-J0-E2-A0"
+          ],
+          "relation": "CONTAINS"
+        },
+        {
+          "source": [
+            "event",
+            "C01-J0-E2"
+          ],
+          "target": [
+            "event",
+            "C01-J0-E0"
+          ],
+          "relation": "RELATES_TO_PLAN"
+        }
+      ]
+    },
+    "GN": {
+      "nodes": [
+        {
+          "key": [
+            "evidence",
+            "C01-J0-E0@2:C01-J0-E0-A0"
+          ],
+          "type": "evidence",
+          "id": "C01-J0-E0@2:C01-J0-E0-A0",
+          "event_id": "C01-J0-E0",
+          "revision": 2,
+          "claim_id": "C01-J0-E0-A0",
+          "source_id": "C01-J0-E0-S0-revision",
+          "text": "Saya berniat mengikuti konser paduan suara pada akhir tahun. (Catatan ini diperjelas.)",
+          "kind": "intention",
+          "modality": "historical_intention",
+          "status": "planned",
+          "time": {
+            "earliest": "2022-03-01T00:00:00+00:00",
+            "latest": "2022-03-01T00:00:00+00:00"
+          },
+          "recorded_at": "2026-11-29T00:00:00+00:00",
+          "role": "quest"
+        },
+        {
+          "key": [
+            "evidence",
+            "C01-J0-E1@1:C01-J0-E1-A0"
+          ],
+          "type": "evidence",
+          "id": "C01-J0-E1@1:C01-J0-E1-A0",
+          "event_id": "C01-J0-E1",
+          "revision": 1,
+          "claim_id": "C01-J0-E1-A0",
+          "source_id": "C01-J0-E1-S0",
+          "text": "Jadwal latihan berbenturan dengan tugas menjaga cucu.",
+          "kind": "reported_fact",
+          "modality": "reported",
+          "status": "completed",
+          "time": {
+            "earliest": "2022-06-03T00:00:00+00:00",
+            "latest": "2022-06-03T00:00:00+00:00"
+          },
+          "recorded_at": "2022-06-03T00:00:00+00:00",
+          "role": "unknown"
+        },
+        {
+          "key": [
+            "evidence",
+            "C01-J0-E2@1:C01-J0-E2-A0"
+          ],
+          "type": "evidence",
+          "id": "C01-J0-E2@1:C01-J0-E2-A0",
+          "event_id": "C01-J0-E2",
+          "revision": 1,
+          "claim_id": "C01-J0-E2-A0",
+          "source_id": "C01-J0-E2-S0",
+          "text": "Saya memutuskan tidak mengikuti konser itu lagi.",
+          "kind": "reported_fact",
+          "modality": "reported",
+          "status": "completed",
+          "time": {
+            "earliest": "2022-08-09T00:00:00+00:00",
+            "latest": "2022-08-09T00:00:00+00:00"
+          },
+          "recorded_at": "2022-08-09T00:00:00+00:00",
+          "role": "unknown"
+        },
+        {
+          "key": [
+            "role",
+            "C01-J0",
+            "C01-J0-E0@2:C01-J0-E0-A0",
+            "quest"
+          ],
+          "type": "role",
+          "role": "quest",
+          "status": "provisional",
+          "reason": "explicit intention"
+        },
+        {
+          "key": [
+            "role",
+            "C01-J0",
+            "C01-J0-E1@1:C01-J0-E1-A0",
+            "challenge"
+          ],
+          "type": "role",
+          "role": "challenge",
+          "status": "provisional",
+          "reason": "hybrid lexical"
+        },
+        {
+          "key": [
+            "role",
+            "C01-J0",
+            "C01-J0-E2@1:C01-J0-E2-A0",
+            "decision"
+          ],
+          "type": "role",
+          "role": "decision",
+          "status": "provisional",
+          "reason": "decision candidate linked to intention"
+        }
+      ],
+      "edges": [
+        {
+          "source": [
+            "evidence",
+            "C01-J0-E0@2:C01-J0-E0-A0"
+          ],
+          "target": [
+            "role",
+            "C01-J0",
+            "C01-J0-E0@2:C01-J0-E0-A0",
+            "quest"
+          ],
+          "relation": "SUPPORTS_CANDIDATE"
+        },
+        {
+          "source": [
+            "evidence",
+            "C01-J0-E0@2:C01-J0-E0-A0"
+          ],
+          "target": [
+            "role",
+            "C01-J0",
+            "C01-J0-E0@2:C01-J0-E0-A0",
+            "quest"
+          ],
+          "relation": "SUPPORTS_CANDIDATE"
+        },
+        {
+          "source": [
+            "evidence",
+            "C01-J0-E0@2:C01-J0-E0-A0"
+          ],
+          "target": [
+            "role",
+            "C01-J0",
+            "C01-J0-E2@1:C01-J0-E2-A0",
+            "decision"
+          ],
+          "relation": "CONTEXT"
+        },
+        {
+          "source": [
+            "evidence",
+            "C01-J0-E1@1:C01-J0-E1-A0"
+          ],
+          "target": [
+            "role",
+            "C01-J0",
+            "C01-J0-E1@1:C01-J0-E1-A0",
+            "challenge"
+          ],
+          "relation": "SUPPORTS_CANDIDATE"
+        },
+        {
+          "source": [
+            "evidence",
+            "C01-J0-E1@1:C01-J0-E1-A0"
+          ],
+          "target": [
+            "evidence",
+            "C01-J0-E2@1:C01-J0-E2-A0"
+          ],
+          "relation": "PRECEDES"
+        },
+        {
+          "source": [
+            "evidence",
+            "C01-J0-E2@1:C01-J0-E2-A0"
+          ],
+          "target": [
+            "role",
+            "C01-J0",
+            "C01-J0-E2@1:C01-J0-E2-A0",
+            "decision"
+          ],
+          "relation": "SUPPORTS_CANDIDATE"
+        },
+        {
+          "source": [
+            "evidence",
+            "C01-J0-E2@1:C01-J0-E2-A0"
+          ],
+          "target": [
+            "role",
+            "C01-J0",
+            "C01-J0-E2@1:C01-J0-E2-A0",
+            "decision"
+          ],
+          "relation": "SUPPORTS_CANDIDATE"
+        },
+        {
+          "source": [
+            "evidence",
+            "C01-J0-E2@1:C01-J0-E2-A0"
+          ],
+          "target": [
+            "evidence",
+            "C01-J0-E0@2:C01-J0-E0-A0"
+          ],
+          "relation": "RELATES_TO_PLAN"
+        }
+      ]
+    },
+    "GS": {
+      "nodes": [
+        {
+          "key": [
+            "claim",
+            "C01-J0-E0",
+            "C01-J0-E0-A0"
+          ],
+          "type": "claim",
+          "text": "Saya berniat mengikuti konser paduan suara pada akhir tahun. (Catatan ini diperjelas.)"
+        },
+        {
+          "key": [
+            "evidence",
+            "C01-J0-E0@2:C01-J0-E0-A0"
+          ],
+          "type": "evidence",
+          "record": {
+            "id": "C01-J0-E0@2:C01-J0-E0-A0",
+            "event_id": "C01-J0-E0",
+            "revision": 2,
+            "claim_id": "C01-J0-E0-A0",
+            "source_id": "C01-J0-E0-S0-revision",
+            "text": "Saya berniat mengikuti konser paduan suara pada akhir tahun. (Catatan ini diperjelas.)",
+            "kind": "intention",
+            "modality": "historical_intention",
+            "status": "planned",
+            "time": {
+              "earliest": "2022-03-01T00:00:00+00:00",
+              "latest": "2022-03-01T00:00:00+00:00"
+            },
+            "recorded_at": "2026-11-29T00:00:00+00:00",
+            "role": "quest"
+          },
+          "id": "C01-J0-E0@2:C01-J0-E0-A0",
+          "event_id": "C01-J0-E0",
+          "revision": 2,
+          "claim_id": "C01-J0-E0-A0",
+          "source_id": "C01-J0-E0-S0-revision",
+          "text": "Saya berniat mengikuti konser paduan suara pada akhir tahun. (Catatan ini diperjelas.)",
+          "kind": "intention",
+          "modality": "historical_intention",
+          "status": "planned",
+          "time": {
+            "earliest": "2022-03-01T00:00:00+00:00",
+            "latest": "2022-03-01T00:00:00+00:00"
+          },
+          "recorded_at": "2026-11-29T00:00:00+00:00",
+          "role": "quest"
+        },
+        {
+          "key": [
+            "role",
+            "C01-J0",
+            "C01-J0-E0@2:C01-J0-E0-A0",
+            "quest"
+          ],
+          "type": "role",
+          "role": "quest",
+          "status": "provisional",
+          "reason": "explicit intention"
+        },
+        {
+          "key": [
+            "claim",
+            "C01-J0-E1",
+            "C01-J0-E1-A0"
+          ],
+          "type": "claim",
+          "text": "Jadwal latihan berbenturan dengan tugas menjaga cucu."
+        },
+        {
+          "key": [
+            "evidence",
+            "C01-J0-E1@1:C01-J0-E1-A0"
+          ],
+          "type": "evidence",
+          "record": {
+            "id": "C01-J0-E1@1:C01-J0-E1-A0",
+            "event_id": "C01-J0-E1",
+            "revision": 1,
+            "claim_id": "C01-J0-E1-A0",
+            "source_id": "C01-J0-E1-S0",
+            "text": "Jadwal latihan berbenturan dengan tugas menjaga cucu.",
+            "kind": "reported_fact",
+            "modality": "reported",
+            "status": "completed",
+            "time": {
+              "earliest": "2022-06-03T00:00:00+00:00",
+              "latest": "2022-06-03T00:00:00+00:00"
+            },
+            "recorded_at": "2022-06-03T00:00:00+00:00",
+            "role": "unknown"
+          },
+          "id": "C01-J0-E1@1:C01-J0-E1-A0",
+          "event_id": "C01-J0-E1",
+          "revision": 1,
+          "claim_id": "C01-J0-E1-A0",
+          "source_id": "C01-J0-E1-S0",
+          "text": "Jadwal latihan berbenturan dengan tugas menjaga cucu.",
+          "kind": "reported_fact",
+          "modality": "reported",
+          "status": "completed",
+          "time": {
+            "earliest": "2022-06-03T00:00:00+00:00",
+            "latest": "2022-06-03T00:00:00+00:00"
+          },
+          "recorded_at": "2022-06-03T00:00:00+00:00",
+          "role": "unknown"
+        },
+        {
+          "key": [
+            "role",
+            "C01-J0",
+            "C01-J0-E1@1:C01-J0-E1-A0",
+            "challenge"
+          ],
+          "type": "role",
+          "role": "challenge",
+          "status": "provisional",
+          "reason": "hybrid lexical"
+        },
+        {
+          "key": [
+            "claim",
+            "C01-J0-E2",
+            "C01-J0-E2-A0"
+          ],
+          "type": "claim",
+          "text": "Saya memutuskan tidak mengikuti konser itu lagi."
+        },
+        {
+          "key": [
+            "evidence",
+            "C01-J0-E2@1:C01-J0-E2-A0"
+          ],
+          "type": "evidence",
+          "record": {
+            "id": "C01-J0-E2@1:C01-J0-E2-A0",
+            "event_id": "C01-J0-E2",
+            "revision": 1,
+            "claim_id": "C01-J0-E2-A0",
+            "source_id": "C01-J0-E2-S0",
+            "text": "Saya memutuskan tidak mengikuti konser itu lagi.",
+            "kind": "reported_fact",
+            "modality": "reported",
+            "status": "completed",
+            "time": {
+              "earliest": "2022-08-09T00:00:00+00:00",
+              "latest": "2022-08-09T00:00:00+00:00"
+            },
+            "recorded_at": "2022-08-09T00:00:00+00:00",
+            "role": "unknown"
+          },
+          "id": "C01-J0-E2@1:C01-J0-E2-A0",
+          "event_id": "C01-J0-E2",
+          "revision": 1,
+          "claim_id": "C01-J0-E2-A0",
+          "source_id": "C01-J0-E2-S0",
+          "text": "Saya memutuskan tidak mengikuti konser itu lagi.",
+          "kind": "reported_fact",
+          "modality": "reported",
+          "status": "completed",
+          "time": {
+            "earliest": "2022-08-09T00:00:00+00:00",
+            "latest": "2022-08-09T00:00:00+00:00"
+          },
+          "recorded_at": "2022-08-09T00:00:00+00:00",
+          "role": "unknown"
+        },
+        {
+          "key": [
+            "role",
+            "C01-J0",
+            "C01-J0-E2@1:C01-J0-E2-A0",
+            "decision"
+          ],
+          "type": "role",
+          "role": "decision",
+          "status": "provisional",
+          "reason": "decision candidate linked to intention"
+        }
+      ],
+      "edges": [
+        {
+          "source": [
+            "evidence",
+            "C01-J0-E0@2:C01-J0-E0-A0"
+          ],
+          "target": [
+            "claim",
+            "C01-J0-E0",
+            "C01-J0-E0-A0"
+          ],
+          "relation": "GROUNDS"
+        },
+        {
+          "source": [
+            "evidence",
+            "C01-J0-E0@2:C01-J0-E0-A0"
+          ],
+          "target": [
+            "role",
+            "C01-J0",
+            "C01-J0-E0@2:C01-J0-E0-A0",
+            "quest"
+          ],
+          "relation": "SUPPORTS_CANDIDATE"
+        },
+        {
+          "source": [
+            "evidence",
+            "C01-J0-E0@2:C01-J0-E0-A0"
+          ],
+          "target": [
+            "role",
+            "C01-J0",
+            "C01-J0-E0@2:C01-J0-E0-A0",
+            "quest"
+          ],
+          "relation": "SUPPORTS_CANDIDATE"
+        },
+        {
+          "source": [
+            "evidence",
+            "C01-J0-E0@2:C01-J0-E0-A0"
+          ],
+          "target": [
+            "role",
+            "C01-J0",
+            "C01-J0-E2@1:C01-J0-E2-A0",
+            "decision"
+          ],
+          "relation": "CONTEXT"
+        },
+        {
+          "source": [
+            "role",
+            "C01-J0",
+            "C01-J0-E0@2:C01-J0-E0-A0",
+            "quest"
+          ],
+          "target": [
+            "claim",
+            "C01-J0-E0",
+            "C01-J0-E0-A0"
+          ],
+          "relation": "PLANS"
+        },
+        {
+          "source": [
+            "evidence",
+            "C01-J0-E1@1:C01-J0-E1-A0"
+          ],
+          "target": [
+            "claim",
+            "C01-J0-E1",
+            "C01-J0-E1-A0"
+          ],
+          "relation": "GROUNDS"
+        },
+        {
+          "source": [
+            "evidence",
+            "C01-J0-E1@1:C01-J0-E1-A0"
+          ],
+          "target": [
+            "role",
+            "C01-J0",
+            "C01-J0-E1@1:C01-J0-E1-A0",
+            "challenge"
+          ],
+          "relation": "SUPPORTS_CANDIDATE"
+        },
+        {
+          "source": [
+            "role",
+            "C01-J0",
+            "C01-J0-E1@1:C01-J0-E1-A0",
+            "challenge"
+          ],
+          "target": [
+            "claim",
+            "C01-J0-E1",
+            "C01-J0-E1-A0"
+          ],
+          "relation": "PLANS"
+        },
+        {
+          "source": [
+            "evidence",
+            "C01-J0-E2@1:C01-J0-E2-A0"
+          ],
+          "target": [
+            "claim",
+            "C01-J0-E2",
+            "C01-J0-E2-A0"
+          ],
+          "relation": "GROUNDS"
+        },
+        {
+          "source": [
+            "evidence",
+            "C01-J0-E2@1:C01-J0-E2-A0"
+          ],
+          "target": [
+            "role",
+            "C01-J0",
+            "C01-J0-E2@1:C01-J0-E2-A0",
+            "decision"
+          ],
+          "relation": "SUPPORTS_CANDIDATE"
+        },
+        {
+          "source": [
+            "evidence",
+            "C01-J0-E2@1:C01-J0-E2-A0"
+          ],
+          "target": [
+            "role",
+            "C01-J0",
+            "C01-J0-E2@1:C01-J0-E2-A0",
+            "decision"
+          ],
+          "relation": "SUPPORTS_CANDIDATE"
+        },
+        {
+          "source": [
+            "role",
+            "C01-J0",
+            "C01-J0-E2@1:C01-J0-E2-A0",
+            "decision"
+          ],
+          "target": [
+            "claim",
+            "C01-J0-E2",
+            "C01-J0-E2-A0"
+          ],
+          "relation": "PLANS"
+        }
+      ]
+    }
+  }
+]

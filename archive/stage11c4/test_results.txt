@@ -1,0 +1,29 @@
+test_absent_context (test_contextual.Tests.test_absent_context) ... ok
+test_ai (test_contextual.Tests.test_ai) ... ok
+test_context_link (test_contextual.Tests.test_context_link) ... ok
+test_multiple (test_contextual.Tests.test_multiple) ... ok
+test_no_false_cancellation (test_contextual.Tests.test_no_false_cancellation) ... ok
+test_provisional (test_contextual.Tests.test_provisional) ... ok
+test_quest (test_contextual.Tests.test_quest) ... ok
+test_scope (test_contextual.Tests.test_scope) ... ok
+test_agreement (test_roles.Tests.test_agreement) ... ok
+test_ai (test_roles.Tests.test_ai) ... ok
+test_conflict (test_roles.Tests.test_conflict) ... ok
+test_future (test_roles.Tests.test_future) ... ok
+test_invalid (test_roles.Tests.test_invalid) ... ok
+test_provisional (test_roles.Tests.test_provisional) ... ok
+test_tie (test_roles.Tests.test_tie) ... ok
+test_transform (test_roles.Tests.test_transform) ... ok
+test_context_propagation (test_threegraph.Tests.test_context_propagation) ... ok
+test_graphs (test_threegraph.Tests.test_graphs) ... ok
+test_grounding (test_threegraph.Tests.test_grounding) ... ok
+test_no_change (test_threegraph.Tests.test_no_change) ... ok
+test_no_private_node (test_threegraph.Tests.test_no_private_node) ... ok
+test_preservation (test_threegraph.Tests.test_preservation) ... ok
+test_provisional (test_threegraph.Tests.test_provisional) ... ok
+test_revocation (test_threegraph.Tests.test_revocation) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.013s
+
+OK

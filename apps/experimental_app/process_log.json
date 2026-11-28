@@ -1,0 +1,768 @@
+[
+  {
+    "participant_id": "SYN-P001",
+    "period": 1,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P001",
+    "period": 2,
+    "scenario": "backend_failure",
+    "status": "incomplete",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P002",
+    "period": 1,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P002",
+    "period": 2,
+    "scenario": "defer_stop",
+    "status": "incomplete",
+    "approval_blocked": true,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P003",
+    "period": 1,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P003",
+    "period": 2,
+    "scenario": "missing_rating",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P004",
+    "period": 1,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P004",
+    "period": 2,
+    "scenario": "all_rejected",
+    "status": "incomplete",
+    "approval_blocked": true,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P005",
+    "period": 1,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P005",
+    "period": 2,
+    "scenario": "withdraw_before_session",
+    "status": "no_session"
+  },
+  {
+    "participant_id": "SYN-P006",
+    "period": 1,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P006",
+    "period": 2,
+    "scenario": "retry",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P007",
+    "period": 1,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P007",
+    "period": 2,
+    "scenario": "correction",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 1
+  },
+  {
+    "participant_id": "SYN-P008",
+    "period": 1,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P008",
+    "period": 2,
+    "scenario": "quarantine",
+    "status": "incomplete",
+    "approval_blocked": true,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P009",
+    "period": 1,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P009",
+    "period": 2,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P010",
+    "period": 1,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P010",
+    "period": 2,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P011",
+    "period": 1,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P011",
+    "period": 2,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P012",
+    "period": 1,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P012",
+    "period": 2,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P013",
+    "period": 1,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P013",
+    "period": 2,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P014",
+    "period": 1,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P014",
+    "period": 2,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P015",
+    "period": 1,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P015",
+    "period": 2,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P016",
+    "period": 1,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P016",
+    "period": 2,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P017",
+    "period": 1,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P017",
+    "period": 2,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P018",
+    "period": 1,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P018",
+    "period": 2,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P019",
+    "period": 1,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P019",
+    "period": 2,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P020",
+    "period": 1,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P020",
+    "period": 2,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P021",
+    "period": 1,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P021",
+    "period": 2,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P022",
+    "period": 1,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P022",
+    "period": 2,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P023",
+    "period": 1,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P023",
+    "period": 2,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P024",
+    "period": 1,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P024",
+    "period": 2,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P025",
+    "period": 1,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P025",
+    "period": 2,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P026",
+    "period": 1,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P026",
+    "period": 2,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P027",
+    "period": 1,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P027",
+    "period": 2,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P028",
+    "period": 1,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P028",
+    "period": 2,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P029",
+    "period": 1,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P029",
+    "period": 2,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P030",
+    "period": 1,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P030",
+    "period": 2,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P031",
+    "period": 1,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P031",
+    "period": 2,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P032",
+    "period": 1,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P032",
+    "period": 2,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P033",
+    "period": 1,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P033",
+    "period": 2,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P034",
+    "period": 1,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P034",
+    "period": 2,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P035",
+    "period": 1,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P035",
+    "period": 2,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P036",
+    "period": 1,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P036",
+    "period": 2,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P037",
+    "period": 1,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P037",
+    "period": 2,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P038",
+    "period": 1,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P038",
+    "period": 2,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P039",
+    "period": 1,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P039",
+    "period": 2,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P040",
+    "period": 1,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P040",
+    "period": 2,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P041",
+    "period": 1,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P041",
+    "period": 2,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P042",
+    "period": 1,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P042",
+    "period": 2,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P043",
+    "period": 1,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P043",
+    "period": 2,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P044",
+    "period": 1,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P044",
+    "period": 2,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P045",
+    "period": 1,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P045",
+    "period": 2,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P046",
+    "period": 1,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P046",
+    "period": 2,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P047",
+    "period": 1,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P047",
+    "period": 2,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P048",
+    "period": 1,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  },
+  {
+    "participant_id": "SYN-P048",
+    "period": 2,
+    "scenario": "normal",
+    "status": "approved",
+    "approval_blocked": false,
+    "corrections": 0
+  }
+]

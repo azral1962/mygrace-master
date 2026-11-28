@@ -1,0 +1,30 @@
+{
+  "correction": {
+    "runs": 24,
+    "old_claims": 69,
+    "new_claims": 69,
+    "added": 0,
+    "removed": 0,
+    "direct": 24,
+    "contextual": 25,
+    "context_only": 1,
+    "V0": 69,
+    "V1": 24,
+    "V2": 25,
+    "preserved": 44
+  },
+  "revocation": {
+    "runs": 24,
+    "old_claims": 69,
+    "new_claims": 45,
+    "added": 0,
+    "removed": 24,
+    "direct": 0,
+    "contextual": 1,
+    "context_only": 1,
+    "V0": 45,
+    "V1": 0,
+    "V2": 1,
+    "preserved": 44
+  }
+}

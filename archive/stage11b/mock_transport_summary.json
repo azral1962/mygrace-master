@@ -1,0 +1,13 @@
+{
+  "backend": "mock HTTP, NOT LLM",
+  "counts": {
+    "ok": 2,
+    "empty": 1,
+    "parse_error": 1,
+    "schema_error": 1,
+    "invalid_claims": 1,
+    "truncated": 1,
+    "transport_error": 1
+  },
+  "resume_duplicate_requests": 0
+}

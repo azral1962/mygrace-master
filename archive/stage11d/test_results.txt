@@ -1,0 +1,12 @@
+test_balance (test_protocol.Tests.test_balance) ... ok
+test_duplicate (test_protocol.Tests.test_duplicate) ... ok
+test_empty (test_protocol.Tests.test_empty) ... ok
+test_failure (test_protocol.Tests.test_failure) ... ok
+test_missing (test_protocol.Tests.test_missing) ... ok
+test_pairs (test_protocol.Tests.test_pairs) ... ok
+test_rating (test_protocol.Tests.test_rating) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.000s
+
+OK

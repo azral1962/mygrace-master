@@ -1,0 +1,22 @@
+{
+  "backend": "fixture",
+  "model": "fixture-identical-all-methods",
+  "seed": 1729,
+  "split": "dev",
+  "cases": 60,
+  "data_sha256": "799ffe054ceaee03497896032fcbe762103d561852089039a8894beae4e77031",
+  "engine_sha256": "728e889ca0df3cda1e9679100e12ece29285b86ea4c1fa9c4ed8df9de16336b4",
+  "model_inventory": null,
+  "temperature": 0,
+  "num_predict": 1800,
+  "methods": [
+    "F000",
+    "F001",
+    "F010",
+    "F011",
+    "F100",
+    "F101",
+    "F110",
+    "F111"
+  ]
+}

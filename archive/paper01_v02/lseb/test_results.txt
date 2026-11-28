@@ -1,0 +1,13 @@
+test_cancellation (test_lseb.TestCorpus.test_cancellation) ... ok
+test_counts (test_lseb.TestCorpus.test_counts) ... ok
+test_ids (test_lseb.TestCorpus.test_ids) ... ok
+test_latest_and_asof (test_lseb.TestCorpus.test_latest_and_asof) ... ok
+test_permissions (test_lseb.TestCorpus.test_permissions) ... ok
+test_reference_alignment (test_lseb.TestCorpus.test_reference_alignment) ... ok
+test_reproduce (test_lseb.TestCorpus.test_reproduce) ... ok
+test_split (test_lseb.TestCorpus.test_split) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.104s
+
+OK

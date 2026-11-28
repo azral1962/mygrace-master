@@ -1,0 +1,12 @@
+{
+  "participants_with_records": 0,
+  "complete_pairs": 0,
+  "missing_by_condition": {
+    "H1": 0,
+    "H2": 0
+  },
+  "mean_difference": null,
+  "ci95": null,
+  "p": null,
+  "bounds_observed_participants": null
+}

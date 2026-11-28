@@ -1,0 +1,40 @@
+{
+  "synthetic_only": true,
+  "encrypted_record_counts": {
+    "event": 190,
+    "metrics": 95,
+    "story": 94
+  },
+  "planned": 96,
+  "recorded": 95,
+  "absent": 1,
+  "approved": 91,
+  "scenarios": {
+    "normal": 88,
+    "backend_failure": 1,
+    "defer_stop": 1,
+    "missing_rating": 1,
+    "all_rejected": 1,
+    "withdraw_before_session": 1,
+    "retry": 1,
+    "correction": 1,
+    "quarantine": 1
+  },
+  "analysis_pipeline_check": {
+    "participants_with_records": 48,
+    "complete_pairs": 42,
+    "missing_by_condition": {
+      "H1": 3,
+      "H2": 3
+    },
+    "mean_difference": 0.0,
+    "ci95": null,
+    "p": null,
+    "bounds_observed_participants": [
+      -0.25,
+      0.25
+    ],
+    "sd_difference": 0.0,
+    "note": "Zero paired variance; t inference not reported."
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "backend": "fixture",
+  "model": "fixture-identical-all-methods",
+  "expected": 480,
+  "attempted": 480,
+  "complete": true,
+  "methods": [
+    {
+      "method": "F000",
+      "expected": 60,
+      "attempted": 60,
+      "missing": 0,
+      "structural_ok": 60,
+      "ok_per_attempt": 1.0,
+      "statuses": {
+        "ok": 60
+      },
+      "mean_latency_all_reported": null
+    },
+    {
+      "method": "F001",
+      "expected": 60,
+      "attempted": 60,
+      "missing": 0,
+      "structural_ok": 60,
+      "ok_per_attempt": 1.0,
+      "statuses": {
+        "ok": 60
+      },
+      "mean_latency_all_reported": null
+    },
+    {
+      "method": "F010",
+      "expected": 60,
+      "attempted": 60,
+      "missing": 0,
+      "structural_ok": 60,
+      "ok_per_attempt": 1.0,
+      "statuses": {
+        "ok": 60
+      },
+      "mean_latency_all_reported": null
+    },
+    {
+      "method": "F011",
+      "expected": 60,
+      "attempted": 60,
+      "missing": 0,
+      "structural_ok": 60,
+      "ok_per_attempt": 1.0,
+      "statuses": {
+        "ok": 60
+      },
+      "mean_latency_all_reported": null
+    },
+    {
+      "method": "F100",
+      "expected": 60,
+      "attempted": 60,
+      "missing": 0,
+      "structural_ok": 60,
+      "ok_per_attempt": 1.0,
+      "statuses": {
+        "ok": 60
+      },
+      "mean_latency_all_reported": null
+    },
+    {
+      "method": "F101",
+      "expected": 60,
+      "attempted": 60,
+      "missing": 0,
+      "structural_ok": 60,
+      "ok_per_attempt": 1.0,
+      "statuses": {
+        "ok": 60
+      },
+      "mean_latency_all_reported": null
+    },
+    {
+      "method": "F110",
+      "expected": 60,
+      "attempted": 60,
+      "missing": 0,
+      "structural_ok": 60,
+      "ok_per_attempt": 1.0,
+      "statuses": {
+        "ok": 60
+      },
+      "mean_latency_all_reported": null
+    },
+    {
+      "method": "F111",
+      "expected": 60,
+      "attempted": 60,
+      "missing": 0,
+      "structural_ok": 60,
+      "ok_per_attempt": 1.0,
+      "statuses": {
+        "ok": 60
+      },
+      "mean_latency_all_reported": null
+    }
+  ],
+  "note": "Structural outcome only; no semantic or human evaluation. Mock data must never be treated as model inference."
+}

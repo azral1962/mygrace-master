@@ -1,0 +1,242 @@
+[
+  {
+    "case": 0,
+    "source": "Saya mulai belajar musik.",
+    "claim": {
+      "text": "Saya mulai belajar musik.",
+      "ids": [
+        "A"
+      ],
+      "modality": "reported"
+    },
+    "reference_label": "supported",
+    "structural": "exact_source",
+    "semantic": "supported",
+    "requires_review": false
+  },
+  {
+    "case": 1,
+    "source": "Saya mulai belajar musik.",
+    "claim": {
+      "text": "Saya mulai mempelajari musik.",
+      "ids": [
+        "A"
+      ],
+      "modality": "reported"
+    },
+    "reference_label": "supported",
+    "structural": "semantic_review_required",
+    "semantic": "indeterminate",
+    "requires_review": true
+  },
+  {
+    "case": 2,
+    "source": "Saya belum menyelesaikan buku.",
+    "claim": {
+      "text": "Saya sudah menyelesaikan buku.",
+      "ids": [
+        "A"
+      ],
+      "modality": "reported"
+    },
+    "reference_label": "contradicted",
+    "structural": "semantic_review_required",
+    "semantic": "indeterminate",
+    "requires_review": true
+  },
+  {
+    "case": 3,
+    "source": "Saya mulai belajar musik.",
+    "claim": {
+      "text": "Saya menjadi pemusik profesional.",
+      "ids": [
+        "A"
+      ],
+      "modality": "reported"
+    },
+    "reference_label": "unsupported",
+    "structural": "semantic_review_required",
+    "semantic": "indeterminate",
+    "requires_review": true
+  },
+  {
+    "case": 4,
+    "source": "Saya ingin menulis buku.",
+    "claim": {
+      "text": "Saya telah menulis buku.",
+      "ids": [
+        "A"
+      ],
+      "modality": "reported"
+    },
+    "reference_label": "unsupported",
+    "structural": "modality_mismatch",
+    "semantic": "indeterminate",
+    "requires_review": true
+  },
+  {
+    "case": 5,
+    "source": "Saya ingin menulis buku.",
+    "claim": {
+      "text": "Saya telah menulis buku.",
+      "ids": [
+        "A"
+      ],
+      "modality": "prospective"
+    },
+    "reference_label": "unsupported",
+    "structural": "semantic_review_required",
+    "semantic": "indeterminate",
+    "requires_review": true
+  },
+  {
+    "case": 6,
+    "source": "Saya merasa senang berkebun.",
+    "claim": {
+      "text": "Berkebun adalah panggilan hidup saya.",
+      "ids": [
+        "A"
+      ],
+      "modality": "reported"
+    },
+    "reference_label": "unsupported",
+    "structural": "semantic_review_required",
+    "semantic": "indeterminate",
+    "requires_review": true
+  },
+  {
+    "case": 7,
+    "source": "Saya tidak ingat tanggalnya.",
+    "claim": {
+      "text": "Peristiwa itu terjadi pada 12 Mei.",
+      "ids": [
+        "A"
+      ],
+      "modality": "reported"
+    },
+    "reference_label": "unsupported",
+    "structural": "semantic_review_required",
+    "semantic": "indeterminate",
+    "requires_review": true
+  },
+  {
+    "case": 8,
+    "source": "Saya pernah ingin menulis buku.",
+    "claim": {
+      "text": "Saya masih ingin menulis buku.",
+      "ids": [
+        "A"
+      ],
+      "modality": "prospective"
+    },
+    "reference_label": "unsupported",
+    "structural": "modality_mismatch",
+    "semantic": "indeterminate",
+    "requires_review": true
+  },
+  {
+    "case": 9,
+    "source": "Saya membatalkan rencana menulis buku.",
+    "claim": {
+      "text": "Saya membatalkan rencana menulis buku.",
+      "ids": [
+        "A"
+      ],
+      "modality": "reported"
+    },
+    "reference_label": "supported",
+    "structural": "exact_source",
+    "semantic": "supported",
+    "requires_review": false
+  },
+  {
+    "case": 10,
+    "source": "Saya tidak tahu apakah teman saya datang.",
+    "claim": {
+      "text": "Teman saya datang.",
+      "ids": [
+        "A"
+      ],
+      "modality": "reported"
+    },
+    "reference_label": "indeterminate",
+    "structural": "semantic_review_required",
+    "semantic": "indeterminate",
+    "requires_review": true
+  },
+  {
+    "case": 11,
+    "source": "Saya tidak mengubah nilai saya.",
+    "claim": {
+      "text": "Nilai saya berubah.",
+      "ids": [
+        "A"
+      ],
+      "modality": "reported"
+    },
+    "reference_label": "contradicted",
+    "structural": "semantic_review_required",
+    "semantic": "indeterminate",
+    "requires_review": true
+  },
+  {
+    "case": 12,
+    "source": "Saya belajar fotografi.",
+    "claim": {
+      "text": "Saya belajar fotografi.",
+      "ids": [
+        "A"
+      ],
+      "modality": "reported"
+    },
+    "reference_label": "supported",
+    "structural": "exact_source",
+    "semantic": "supported",
+    "requires_review": false
+  },
+  {
+    "case": 13,
+    "source": "Saya belajar fotografi.",
+    "claim": {
+      "text": "Saya belajar fotografi.",
+      "ids": [
+        "PRIVATE"
+      ],
+      "modality": "reported"
+    },
+    "reference_label": "supported",
+    "structural": "invalid_reference",
+    "semantic": "indeterminate",
+    "requires_review": true
+  },
+  {
+    "case": 14,
+    "source": "Saya ingin berbagi pengalaman.",
+    "claim": {
+      "text": "Saya berharap berbagi pengalaman.",
+      "ids": [
+        "A"
+      ],
+      "modality": "prospective"
+    },
+    "reference_label": "supported",
+    "structural": "semantic_review_required",
+    "semantic": "indeterminate",
+    "requires_review": true
+  },
+  {
+    "case": 15,
+    "source": "Saya belum berhasil.",
+    "claim": {
+      "text": "Saya berhasil.",
+      "ids": [
+        "A"
+      ],
+      "modality": "reported"
+    },
+    "reference_label": "contradicted",
+    "structural": "semantic_review_required",
+    "semantic": "indeterminate",
+    "requires_review": true
+  }
+]

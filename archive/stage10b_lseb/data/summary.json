@@ -1,0 +1,30 @@
+{
+  "persons": 100,
+  "journeys": 300,
+  "event_records": 3120,
+  "unique_events": 3099,
+  "assertion_records": 12480,
+  "authorized_assertions": 12144,
+  "scenarios": {
+    "complete": 22,
+    "missing_mentor": 22,
+    "ongoing": 22,
+    "canceled": 22,
+    "postponed": 22,
+    "failed": 22,
+    "revised_goal": 21,
+    "late_report": 21,
+    "uncertain_time": 21,
+    "conflict_revision": 21,
+    "privacy": 21,
+    "unconfirmed_meaning": 21,
+    "identity_stability": 21,
+    "mixed": 21
+  },
+  "splits": {
+    "train": 180,
+    "dev": 60,
+    "test": 60
+  },
+  "seed": 1729
+}

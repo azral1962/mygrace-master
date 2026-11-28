@@ -1,0 +1,33 @@
+{
+  "R0": {
+    "quest": 7,
+    "unknown": 49,
+    "challenge": 1,
+    "reflection": 6,
+    "allies": 6
+  },
+  "R1": {
+    "unknown": 40,
+    "challenge": 2,
+    "decision": 7,
+    "action": 4,
+    "reflection": 4,
+    "shift": 2,
+    "allies": 2,
+    "quest": 5,
+    "outcome": 1,
+    "protagonist": 2
+  },
+  "R2": {
+    "quest": 9,
+    "challenge": 2,
+    "decision": 6,
+    "action": 4,
+    "reflection": 7,
+    "shift": 2,
+    "unknown": 31,
+    "allies": 5,
+    "outcome": 1,
+    "protagonist": 2
+  }
+}

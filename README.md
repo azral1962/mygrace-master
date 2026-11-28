@@ -1,0 +1,38 @@
+# MyGRACE — Master Research Repository v0.7.0
+
+Private-first research consolidation; synthetic data only. This is a packaging milestone, not a validated scientific release. No GitHub upload has occurred.
+
+## Entry points
+
+| Area | Path | Source |
+|---|---|---|
+| Research Mini Lab and narrative core | `apps/research_minilab/` | 11C.5 |
+| Consent-aware Experimental App and vault | `apps/experimental_app/` | 11D.3C.2 |
+| Human protocol | `research/paper01/human_study/` | 11D.1 |
+| Manuscript | `research/paper01/manuscript/` | v0.1/v0.2 |
+| LSEB | `datasets/synthetic/lseb_v01/` | 10B |
+| Historical experiments | `archive/` | 29 source ZIPs (see INDEX.csv for actual inventory) |
+
+The two active applications retain independent flat-module snapshots because their `engine.py`, `analyze.py` and other modules are not guaranteed interchangeable. Do not merge imports or run root-level unittest discovery. No shared core package refactor has been performed. See `docs/architecture.md` and `docs/evidence.md`.
+
+## Quickstart (Python 3.13)
+
+```sh
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+python scripts/verify.py
+```
+
+Open `apps/research_minilab/minilab.html` locally. To run the consent-aware prototype:
+
+```sh
+cd apps/experimental_app
+python secure_app.py --participant SYN-001 --period 1 --condition H2 --topic X
+```
+
+Visit http://127.0.0.1:8765 on the same machine, using fictional data only. Legacy `app.py` is not the governed entry point. See local README for optional Ollama. No real LLM benchmark or human study has been completed.
+
+## GitHub
+
+See `docs/github.md`. Review archive contents and rights before uploading. No real participant records, credentials, raw autobiographies, keys, or databases may be committed. No license is assigned pending rights-holder decision.

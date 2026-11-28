@@ -1,0 +1,49 @@
+test_workflow (test_http.HTTPTest.test_workflow) ... ok
+test_changed_model (test_live.LiveTests.test_changed_model) ... ok
+test_no_fallback (test_live.LiveTests.test_no_fallback) ... ok
+test_success (test_live.LiveTests.test_success) ... ok
+test_truncation (test_live.LiveTests.test_truncation) ... ok
+test_counts (test_rehearsal.RehearsalTests.test_counts) ... ok
+test_duplicate (test_rehearsal.RehearsalTests.test_duplicate) ... ok
+test_negative_index (test_rehearsal.RehearsalTests.test_negative_index) ... ok
+test_no_story_text (test_rehearsal.RehearsalTests.test_no_story_text) ... ok
+test_reconcile (test_rehearsal.RehearsalTests.test_reconcile) ... ok
+test_review_clock (test_rehearsal.RehearsalTests.test_review_clock) ... ok
+test_wrong_assignment (test_rehearsal.RehearsalTests.test_wrong_assignment) ... ok
+test_ai_revocation (test_secure.TestSecure.test_ai_revocation) ... ok
+test_default_deny (test_secure.TestSecure.test_default_deny) ... ok
+test_full (test_secure.TestSecure.test_full) ... ok
+test_metrics_revocation (test_secure.TestSecure.test_metrics_revocation) ... ok
+test_remove (test_secure.TestSecure.test_remove) ... ok
+test_revocation_cascade_metrics (test_secure.TestSecure.test_revocation_cascade_metrics) ... ok
+test_schema (test_secure.TestSecure.test_schema) ... ok
+test_source_change (test_secure.TestSecure.test_source_change) ... ok
+test_withdraw (test_secure.TestSecure.test_withdraw) ... ok
+test_http (test_secure.TestSecureHTTP.test_http) ... ok
+test_bad (test_study.Tests.test_bad) ... ok
+test_both (test_study.Tests.test_both) ... ok
+test_correction (test_study.Tests.test_correction) ... ok
+test_defer (test_study.Tests.test_defer) ... ok
+test_delete (test_study.Tests.test_delete) ... ok
+test_empty (test_study.Tests.test_empty) ... ok
+test_prompt (test_study.Tests.test_prompt) ... ok
+test_scope (test_study.Tests.test_scope) ... ok
+test_cascade (test_vault.Tests.test_cascade) ... ok
+test_ciphertext (test_vault.Tests.test_ciphertext) ... ok
+test_cross_owner (test_vault.Tests.test_cross_owner) ... ok
+test_default_deny (test_vault.Tests.test_default_deny) ... ok
+test_grant_revoke (test_vault.Tests.test_grant_revoke) ... ok
+test_metrics (test_vault.Tests.test_metrics) ... ok
+test_optional_independent (test_vault.Tests.test_optional_independent) ... ok
+test_participation_revoke (test_vault.Tests.test_participation_revoke) ... ok
+test_persistence (test_vault.Tests.test_persistence) ... ok
+test_provenance (test_vault.Tests.test_provenance) ... ok
+test_purpose_scope (test_vault.Tests.test_purpose_scope) ... ok
+test_synthetic_only (test_vault.Tests.test_synthetic_only) ... ok
+test_tamper (test_vault.Tests.test_tamper) ... ok
+test_withdraw (test_vault.Tests.test_withdraw) ... ok
+
+----------------------------------------------------------------------
+Ran 44 tests in 1.518s
+
+OK

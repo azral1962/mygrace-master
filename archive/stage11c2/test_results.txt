@@ -1,0 +1,13 @@
+test_agreement (test_roles.Tests.test_agreement) ... ok
+test_ai (test_roles.Tests.test_ai) ... ok
+test_conflict (test_roles.Tests.test_conflict) ... ok
+test_future (test_roles.Tests.test_future) ... ok
+test_invalid (test_roles.Tests.test_invalid) ... ok
+test_provisional (test_roles.Tests.test_provisional) ... ok
+test_tie (test_roles.Tests.test_tie) ... ok
+test_transform (test_roles.Tests.test_transform) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK

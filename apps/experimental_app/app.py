@@ -1,7 +1,7 @@
 """Single-user localhost synthetic rehearsal. Never expose to LAN/internet."""
 import os,secrets,json,html,urllib.parse
 from http.server import HTTPServer,BaseHTTPRequestHandler
-from study import Study,QUESTIONS
+from study import Study,QUESTIONS,FAILURE_MESSAGES
 from live import generate
 TOKEN=secrets.token_urlsafe(32); state=None
 MODEL=os.getenv('MYGRACE_MODEL',''); MODE='ollama' if MODEL else 'fixture'
@@ -19,7 +19,7 @@ def page(error=''):
    out+='<h2>2. Catatan kehidupan</h2>'+form('add','<label>Pengalaman fiktif <textarea name="text" required maxlength="1200"></textarea></label><label>Jenis '+select('kind',[('reported_fact','Kejadian'),('subjective_experience','Perasaan'),('personal_meaning','Makna pribadi'),('intention','Rencana')])+'</label><label>Tanggal (opsional) <input type="date" name="date"></label>'+button('Tambah catatan'))
    for e in s.current_events():out+='<div class="card"><p>'+esc(e['assertions'][0]['text'])+'</p>'+form('correct','<input type="hidden" name="event_id" value="'+esc(e['event_id'])+'"><label>Koreksi catatan sumber <textarea name="text" required maxlength="1200">'+esc(e['assertions'][0]['text'])+'</textarea></label>'+button('Simpan koreksi sumber'))+'</div>'
    out+=form('generate',button('Buat draf kisah'))+'<h2>3. Periksa kisah</h2>'
-   if s.failure=='generation_error':out+='<p role="alert" class="notice">Model belum menghasilkan draf yang valid. Periksa model lokal, coba kembali, atau akhiri sesi. Tidak ada draf contoh pengganti.</p>'
+   if s.failure in FAILURE_MESSAGES:out+='<p role="alert" class="notice">'+esc(FAILURE_MESSAGES[s.failure])+'</p>'
    if s.context_info:
     out+='<p>Semua kalimat harus diperiksa sebelum persetujuan. '+('Kalimat yang memerlukan perhatian ditampilkan lebih dahulu.' if s.meta['condition']=='H2' else 'Kalimat ditampilkan sesuai urutan draf.')+'</p>'
     if s.context_info.get('roles'):out+='<details><summary>Kandidat peran perjalanan (belum dikonfirmasi)</summary><pre>'+esc(json.dumps(s.context_info['roles'],ensure_ascii=False,indent=2))+'</pre></details>'

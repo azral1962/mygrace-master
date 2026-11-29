@@ -1,13 +1,13 @@
-# MyGRACE — Master Research Repository v0.8.0
+# MyGRACE — Master Research Repository v0.9.0
 
-Private-first research consolidation; synthetic data only. This release integrates actual local-model generation with graph-based planning, claim review, source revision, and encrypted provenance. It is an engineering release, not scientific validation. Local Git history is initialized; no GitHub upload has occurred. See `docs/v0.8.0-integration.md`, `docs/phase1-baseline.md`, and `docs/development-backlog.md`.
+Private-first research consolidation; synthetic data only. This release adds durable owner-bound local storage, envelope key lifecycle/recovery/rotation, transactional controller-vault writes, schema v2 migrations, backup/retention/withdrawal lifecycle, and recoverable failure handling on top of the v0.8.0 integrated local-model workflow. It is an engineering release, not scientific validation. Local Git history is initialized; no GitHub upload has occurred. See `docs/v0.9.0-storage-lifecycle.md`, `docs/v0.8.0-integration.md`, `docs/phase1-baseline.md`, and `docs/development-backlog.md`.
 
 ## Entry points
 
 | Area | Path | Source |
 |---|---|---|
 | Research Mini Lab and narrative core | `apps/research_minilab/` | 11C.5 |
-| Consent-aware Experimental App and vault | `apps/experimental_app/` | v0.8.0 integration of 11D.3C.2 |
+| Consent-aware Experimental App and vault | `apps/experimental_app/` | v0.9.0 durable storage & v0.8.0 local-model integration of 11D.3C.2 |
 | Human protocol | `research/paper01/human_study/` | 11D.1 |
 | Manuscript | `research/paper01/manuscript/` | v0.1/v0.2 |
 | LSEB | `datasets/synthetic/lseb_v01/` | 10B |

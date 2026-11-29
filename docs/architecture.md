@@ -12,8 +12,17 @@ The story graph records CITES edges, which do not prove semantic entailment.
 It is distinct from the deterministic planning graph used by Mini Lab.
 
 `Study` manages decisions and source versions. `VaultStudy` governs consent,
-encrypted source/draft records and dependency deletion. Each generation stores
-a manifest in the encrypted story record. A source correction appends a new
-event revision and deletes the old draft/approval; regeneration uses the latest
-source IDs. No imports cross between active application directories. Storage
-remains ephemeral; durable identity/key/recovery design is deferred to v0.9.0.
+encrypted source/draft/session records, and dependency deletion. Each generation
+stores a manifest in the encrypted story record. A source correction appends a
+new event revision and deletes the old draft/approval inside one atomic vault
+transaction; regeneration uses the latest source IDs. No imports cross between
+active application directories.
+
+In v0.9.0 the experimental app adds durable local storage (`--vault-dir`),
+owner-bound envelope key management (`keystore.py`: passphrase + recovery-code
+wrapping, crash-safe two-phase DEK rotation, explicit key-loss behavior),
+schema v2 migrations (`vault.py`: fail-closed on newer versions, preserve
+sources/permissions while invalidating derived records on v1->v2 upgrade),
+coordinated snapshot-rollback transactions between `VaultStudy` and `Vault`,
+and operational backup/retention/withdrawal lifecycle (`lifecycle.py`). Default
+CLI invocation without `--vault-dir` remains ephemeral.

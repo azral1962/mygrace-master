@@ -14,7 +14,7 @@ from engine import digest, prepare, prompt, verify
 from threegraph import serialize, snapshot
 
 SCHEMA = 'mygrace-generation-v1'
-APPLICATION_VERSION = '0.8.0'
+APPLICATION_VERSION = '0.9.0'
 REVIEW_POLICIES = {'H1': 'full_review', 'H2': 'prioritized_full_review'}
 
 
@@ -88,7 +88,7 @@ def inspection(prepared, rows):
 
 def manifest(prepared, events, output, telemetry):
     files = ('pipeline.py', 'study.py', 'secure_study.py', 'secure_app.py', 'app.py', 'live.py', 'engine.py',
-             'model.py', 'threegraph.py', 'contextual.py', 'roles.py')
+             'model.py', 'threegraph.py', 'contextual.py', 'roles.py', 'vault.py', 'keystore.py', 'lifecycle.py')
     root = Path(__file__).parent
     return dict(schema=SCHEMA, application_version=APPLICATION_VERSION,
                 condition=prepared['condition'], method=prepared['method'],

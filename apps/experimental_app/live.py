@@ -31,7 +31,9 @@ def generate(prompt,model,num_ctx=8192,base=BASE,seed=1729):
     r=request('/api/generate',{'model':model,'prompt':prompt,'stream':False,'format':schema,'options':{'temperature':0,'num_predict':1800,'num_ctx':num_ctx,'seed':seed}},base)
     if r.get('done') is not True or r.get('done_reason')!='stop':raise ValueError('Incomplete or abnormal completion')
     if identity(model,base)!=before:raise ValueError('Model identity changed')
-    return json.loads(r['response']),dict(backend='ollama',actual_llm=True,model=model,digest=before,num_ctx=num_ctx,seed=seed,temperature=0,num_predict=1800,output_contract='mygrace-sentences-v2-authorized-ids',output_schema_sha256=hashlib.sha256(json.dumps(schema,sort_keys=True).encode()).hexdigest(),latency=time.perf_counter()-start,input_tokens=r.get('prompt_eval_count'),output_tokens=r.get('eval_count'),done_reason=r['done_reason'],base=base)
+    try:parsed=json.loads(r['response'])
+    except (ValueError,TypeError,KeyError) as exc:raise ValueError('Malformed JSON model output') from exc
+    return parsed,dict(backend='ollama',actual_llm=True,model=model,digest=before,num_ctx=num_ctx,seed=seed,temperature=0,num_predict=1800,output_contract='mygrace-sentences-v2-authorized-ids',output_schema_sha256=hashlib.sha256(json.dumps(schema,sort_keys=True).encode()).hexdigest(),latency=time.perf_counter()-start,input_tokens=r.get('prompt_eval_count'),output_tokens=r.get('eval_count'),done_reason=r['done_reason'],base=base)
 if __name__=='__main__':
     import argparse
     p=argparse.ArgumentParser();p.add_argument('model');a=p.parse_args()

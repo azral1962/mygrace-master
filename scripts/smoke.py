@@ -70,6 +70,51 @@ def main():
                 if server.poll() is None:
                     server.terminate()
                 server.wait(timeout=10)
+
+        # Verify durable --vault-dir initialization, recovery code output, and restart with --rotate-key.
+        vault_dir = base / 'durable-vault'
+        rec_file = base / 'recovery.txt'
+        durable_env = {**ENV, 'TMP': str(base), 'TEMP': str(base), 'TMPDIR': str(base),
+                       'MYGRACE_VAULT_PASSPHRASE': 'smoke-test-passphrase-090'}
+        for label, extra in [
+            ('durable init', ['--recovery-code-out', str(rec_file)]),
+            ('durable restart + key rotation', ['--rotate-key']),
+        ]:
+            with (base / f'durable-{label[:4]}.log').open('w+', encoding='utf-8') as dlog:
+                dserver = subprocess.Popen(
+                    [sys.executable, 'secure_app.py', '--participant', 'SYN-001',
+                     '--period', '1', '--condition', 'H2', '--topic', 'X',
+                     '--vault-dir', str(vault_dir), '--port', '0', *extra],
+                    cwd=app, env=durable_env, stdout=dlog, stderr=dlog,
+                )
+                try:
+                    deadline = time.monotonic() + 15
+                    url = None
+                    while True:
+                        if dserver.poll() is not None:
+                            dlog.seek(0)
+                            raise RuntimeError(f'Durable server ({label}) exited early:\n{dlog.read()}')
+                        dlog.seek(0)
+                        text = dlog.read()
+                        if 'Operator access code:' in text:
+                            for line in text.splitlines():
+                                if line.startswith('Synthetic-only: http://127.0.0.1:'):
+                                    url = line.split('Synthetic-only: ', 1)[1].strip()
+                            break
+                        if time.monotonic() >= deadline:
+                            raise TimeoutError(f'Durable server ({label}) readiness timeout')
+                        time.sleep(0.1)
+                    opener = urllib.request.build_opener(urllib.request.ProxyHandler({}))
+                    with opener.open(url + '/', timeout=5) as response:
+                        if response.status != 200 or 'Kode akses operator' not in response.read().decode('utf-8'):
+                            raise AssertionError(f'Expected local access page for {label}')
+                    print(f'PASS experimental_app: secure_app.py {label}', flush=True)
+                finally:
+                    if dserver.poll() is None:
+                        dserver.terminate()
+                    dserver.wait(timeout=10)
+        if not rec_file.is_file() or not rec_file.read_text(encoding='utf-8').strip().startswith('MGR-'):
+            raise AssertionError('Expected recovery code output file during durable init')
     print('Smoke checks passed. Synthetic fixtures only; no browser or real LLM evaluation.')
 
 

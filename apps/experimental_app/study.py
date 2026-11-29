@@ -1,11 +1,29 @@
 """Synthetic-only author interaction prototype; no publication or persistence."""
-import csv,io,time,re,json
+import csv,io,time,re,json,socket,urllib.error
 from datetime import datetime,timezone
 from copy import deepcopy
 from engine import load_store,prepare,prompt,verify,digest,fixture,backend
 from contextual import graph,plan
 from threegraph import snapshot
 from pipeline import prepare_generation, claim_rows, inspection, manifest
+FAILURE_MESSAGES={
+ 'model_timeout':'Waktu tunggu model lokal habis. Catatan sumber tetap tersimpan; coba kembali atau akhiri sesi. Tidak ada penggantian otomatis ke fixture.',
+ 'model_unavailable':'Model lokal tidak tersedia atau gagal dihubungi. Periksa layanan Ollama dan coba kembali, atau akhiri sesi. Tidak ada penggantian otomatis ke fixture.',
+ 'malformed_output':'Keluaran model tidak sesuai format yang diharapkan. Catatan sumber tetap tersimpan; coba kembali atau akhiri sesi. Tidak ada penggantian otomatis ke fixture.',
+ 'generation_error':'Generasi gagal. Periksa model lokal dan coba kembali, atau hentikan sesi. Tidak ada penggantian otomatis ke fixture.',
+}
+def classify_generation_error(exc):
+ if isinstance(exc,(TimeoutError,socket.timeout)):return 'model_timeout'
+ if isinstance(exc,urllib.error.URLError):
+  if isinstance(getattr(exc,'reason',None),(TimeoutError,socket.timeout)):return 'model_timeout'
+  return 'model_unavailable'
+ if isinstance(exc,OSError):return 'model_unavailable'
+ if isinstance(exc,json.JSONDecodeError):return 'malformed_output'
+ text=str(exc).lower()
+ if 'timeout' in text or 'timed out' in text:return 'model_timeout'
+ if 'malformed' in text or 'empty' in text or 'json' in text or 'incomplete' in text:return 'malformed_output'
+ if 'unavailable' in text or 'offline' in text or 'connection' in text:return 'model_unavailable'
+ return 'generation_error'
 QUESTIONS={'A1':'Kisah ini terasa seperti kisah kehidupan saya sendiri.','A2':'Kisah ini mencerminkan pengalaman saya dengan tepat.','A3':'Makna yang disampaikan sesuai dengan pemahaman saya sendiri.','G1':'Saya dapat menentukan bagian kisah yang dipertahankan.','G2':'Saya dapat menolak interpretasi AI yang tidak sesuai.','G3':'Saya merasa tetap menjadi penulis kisah saya.','M1':'Proses ini membantu saya mengartikulasikan makna pengalaman saya.','B1':'Proses pemeriksaan kisah terasa melelahkan.','P1':'Saya memahami siapa yang dapat mengakses kisah saya.'}
 FIELDS='participant_id period condition topic_set completed approved A1 A2 A3 G1 G2 G3 M1 B1 P1 total_seconds review_seconds questions corrections assistance missing_reason'.split()
 KINDS={'reported_fact','subjective_experience','personal_meaning','intention'}
@@ -49,8 +67,9 @@ class Study:
    self.rows=claim_rows(output,records);self.context_info=inspection(self.prepared,self.rows)
    self.generation_manifest=manifest(self.prepared,self.events,output,telemetry)
    self.review_started=time.monotonic()
-  except Exception:
-   self.invalidate();self.failure='generation_error';raise ValueError('Generasi gagal. Periksa model lokal dan coba kembali, atau hentikan sesi. Tidak ada penggantian otomatis ke fixture.') from None
+  except Exception as exc:
+   code=classify_generation_error(exc)
+   self.invalidate();self.failure=code;raise ValueError(FAILURE_MESSAGES[code]) from None
  def ordered(self):
   return sorted(self.rows,key=lambda r:(r['decision']!='pending',r['verification']=='exact_source',r['modality']=='reported')) if self.meta['condition']=='H2' else self.rows
  def review(self,i,decision,text=None):

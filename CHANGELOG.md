@@ -1,5 +1,15 @@
 # Changelog
 
+## v0.9.0 — durable local storage and operational lifecycle (2026-11-29)
+- Add durable owner-bound vault sessions (`sessions` table + encrypted `session` checkpoints) that reopen across restarts without implicit consent and validate allocation/integrity.
+- Add local envelope keystore (`keystore.py`) with owner binding, `scrypt`-wrapped passphrase and recovery-code slots, recovery-code rotation, crash-safe two-phase DEK rotation, and explicit key-loss/destruction behavior.
+- Coordinate controller and vault writes via reentrant SQLite transactions (`BEGIN IMMEDIATE` / `SAVEPOINT`) with in-memory snapshot rollback on `StorageError`, preventing stale approved stories or half-saved revisions.
+- Add vault schema versioning (`SCHEMA_VERSION = 2`), fail-closed checks for newer schemas, and atomic v1-to-v2 migration that preserves sources/consents while invalidating derived records.
+- Add retention expiry (`purge_expired`), verified online backups (`lifecycle.py`), restore, backup expiry purge, and coordinated withdrawal across active and backup copies plus single-owner keystores.
+- Decouple session finishing from optional `research_metrics` consent while keeping `/export` blocked without metrics permission.
+- Make model timeout, unavailable, malformed-output, permission, and storage failures recoverable in the HTTP UI while preserving clear session state.
+- Add 20 v0.9.0 lifecycle tests (`test_lifecycle.py`), expand `scripts/smoke.py` with durable init/restart/key-rotation checks, and record v0.9.0 regression (150 tests), smoke, and headless Chrome evidence.
+
 ## v0.8.0 — integrated local-model workflow (2026-11-29)
 - Add the experimental app's versioned graph/generation adapter; generated claims now drive its story graph.
 - Use contextual provisional roles and a source story plan for H2; retain H1 direct generation.

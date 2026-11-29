@@ -1,0 +1,20 @@
+\author{
+Tiur~Gantini\orcidlink{0000-0002-5050-5774},~\IEEEmembership{Member,
+IEEE},Laili~Wahyunita\orcidlink{0000-0002-5055-9115}, 
+Armein Z. R. Langi\orcidlink{0000-0001-9430-6091},~\IEEEmembership{Senior Member,
+IEEE},
+Allya~Paramita~Koesoema\orcidlink{0000-0001-8189-8964},~\IEEEmembership{Member, IEEE},
+and~Tati~L.~R.~Mengko\orcidlink{0000-0001-6375-1061}%
+\thanks{Tiur Gantini is with FTRC Maranatha Christian University and SEEI Institut Teknologi Bandung, Bandung, Indonesia}
+\thanks{Laili Wahyunita, is with UIN Palangka Raya and SEEI Institut Teknologi Bandung, Bandung, Indonesia}
+\thanks{Armein Z. R. Langi is with SEEI Institut Teknologi Bandung, Bandung, Indonesia. Corresponding author: armein@itb.ac.id
+}
+\thanks{Allya Paramita Koesoema is with SEEI Institut Teknologi Bandung, Bandung, Indonesia}
+\thanks{Tati L. R. Mengko is with SEEI Institut Teknologi Bandung, Bandung, Indonesia}
+
+
+%by-author.affiliations
+\thanks{This work is funded by P2MI-GB STEI ITB 2026.}
+        
+% <-this % stops a space
+\thanks{Manuscript received November 28, 2026; revised December 16, 2026.}}

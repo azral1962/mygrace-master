@@ -1,0 +1,45 @@
+\begin{IEEEbiography}[{\includegraphics[width=1in,height=1.25in,clip,keepaspectratio]{bio_photo_tiurg.jpeg}}]{Tiur~Gantini}
+received the diploma (A.Md.) in computer engineering from Politeknik Institut Teknologi Bandung, Bandung, Indonesia, in 1996, the S.T. degree in informatics engineering from Sekolah Tinggi Teknologi INTEN, Bandung, Indonesia, in 2002, and the M.T. degree in information technology from Institut Teknologi Bandung (ITB), Bandung, Indonesia, in 2012.
+
+She has been a Lecturer in the Information Systems Study Program, Faculty of Smart Technology and Engineering, Maranatha Christian University, Bandung, Indonesia, since 2007. Previously, she worked as a Programmer and Systems Analyst at LAPI ITB from 1996 to 2000 and at Maranatha Christian University from 2000 to 2007. She served as Director of Academic Affairs from 2017 to 2023 and Head of Information Technology Service Governance from 2016 to 2018 at Maranatha Christian University. Her publications address enterprise architecture, business process reengineering, information technology governance, and artificial intelligence for healthy ageing. Her current research focuses on GRACE-based community computing to support older adults. Her research interests include artificial intelligence, data mining, information systems governance, and human-centered technologies for healthy ageing.
+
+Ms.\ Gantini serves as a Competency Assessor with Indonesia's National Professional Certification Agency (BNSP) and has been a member of IEEE since 2025. She received the Best Lecturer Award from the Faculty of Information Technology, Maranatha Christian University, for the second semester of the 2009/2010 academic year, and an IEEE Region 10 Professional Certification Grant in 2025.
+\end{IEEEbiography}
+
+\begin{IEEEbiography}
+[{\includegraphics[width=1in,height=1.25in,clip,keepaspectratio]{bio_photo_lailiw.jpeg}}]{Laili Wahyunita}
+(S.Kom., M.Cs.) received the bachelor's degree from Universitas Islam Kalimantan Muhammad Arsyad Al Banjari, Banjarmasin, Indonesia, in 2012, and the master's degree from Universitas Gadjah Mada, Yogyakarta, Indonesia, in 2016.
+
+She is currently a Lecturer at the Faculty of Sharia, Universitas Islam Negeri (UIN) Palangka Raya, Palangka Raya, Indonesia. Her research interests include information systems, data mining and text classification, decision support systems, educational technology, and information security.
+
+Ms. Wahyunita's academic publications address the development of information systems and the application of computing methods to practical and socio-technical problems.
+\end{IEEEbiography}
+
+\begin{IEEEbiography}[{\includegraphics[width=1in]{bio_photo_azrl}}]{Armein~Z.~R.~Langi}
+  is Senior Member of the IEEE, and a Professor with the School of Electrical Engineering and Informatics,
+Bandung Institute of Technology, Bandung, Indonesia. He received his
+Ir. degree from Institut Teknologi Bandung, Indonesia in 1987; his
+M.Sc. and Ph.D. degrees from University of Manitoba, Canada, in 1992
+and 1996, respectively. He was a senior researcher with TRLabs Winnipeg
+Canada (1996), and was a visiting professor at Stanford University
+(2000-2001). He was Director of ITB Microelectronic Center (2001-2003),
+Director of ITB ICT Research Center (2005-2010), and Rector of Maranatha
+Christian University, Bandung, Indonesia (2016-2020). He is a senior member
+of the IEEE.
+\end{IEEEbiography}
+
+
+\begin{IEEEbiography}[{\includegraphics[width=1in,height=1.25in,clip,keepaspectratio]{bio_photo_allya.jpg}}]{Allya~Paramita~Koesoema}  (Member, IEEE) received her Ph.D. degree from Bocconi University, Milan, Italy. She is an Assistant Professor (Lektor) with the Biomedical Engineering Research Group, School of Electrical Engineering and Informatics (STEI), Institut Teknologi Bandung (ITB), Bandung, Indonesia, where she is also associated with the Center for Artificial Intelligence and the Center for Health and Sports Technology. 
+
+She has also served in educational planning leadership at ITB and previously held a lecturing position at the University of New South Wales (UNSW), Sydney, Australia. Her research interests include biomedical engineering, telemedicine and mobile health, artificial intelligence applications in healthcare and healthy ageing, non-invasive health monitoring, innovation and strategic management, and humanitarian technologies. 
+
+Dr. Koesoema is active in IEEE volunteer and professional leadership, including serving with the IEEE Engineering in Medicine and Biology Society (EMBS) Indonesia Section and IEEE humanitarian technology initiatives.
+\end{IEEEbiography}
+
+\begin{IEEEbiography}[{\includegraphics[width=1in,height=1.25in,clip,keepaspectratio]{bio_photo_tlrm.jpeg}}]{Tati~Latifah~Erawati~Rajab~Mengko}
+was born in Surabaya, Indonesia. She received the engineering degree (Ir.) in electrical engineering from Institut Teknologi Bandung (ITB), Bandung, Indonesia, in 1977, and the Ph.D. degree from the \'Ecole Nationale Sup\'erieure d'\'Electronique et de Radio\'electricit\'e de Grenoble (ENSERG), Institut National Polytechnique de Grenoble, Grenoble, France, in 1985, with doctoral research on texture-based image processing.
+
+She joined ITB as a Lecturer in 1978 and is a Professor with the School of Electrical Engineering and Informatics, ITB, Bandung, Indonesia. Her previous appointments include Head of the Department of Electrical Engineering and Head of the Biomedical Engineering Research Group. She has held visiting research appointments at the University of Tokyo, Delft University of Technology, and KAIST. She led the development of the Non-Invasive Vascular Analyzer (NIVA) for cardiovascular screening. Her publications address biomedical image analysis, cardiac signal processing, and DNA mutation detection. Her research interests include biomedical signal and image processing, medical instrumentation, e-health, and machine learning for biomedical applications.
+
+Prof.\ Mengko has been a member of the Indonesian Biomedical Engineering Society. She received the ITB Innovation Award in 2015, the Habibie Award in engineering in 2019, and the Outstanding Innovation Award of the Hitachi Global Foundation Asia Innovation Award in 2020 for the development of NIVA. She has served as General Co-Chair of the International Conference on Instrumentation, Communications, Information Technology, and Biomedical Engineering (ICICI-BME) and on technical program committees for international conferences.
+\end{IEEEbiography}

@@ -1,0 +1,8 @@
+\begin{IEEEbiography}
+[{\includegraphics[width=1in,height=1.25in,clip,keepaspectratio]{authors/bio_photo_lailiw.jpeg}}]{Laili Wahyunita}
+(S.Kom., M.Cs.) received the bachelor's degree from Universitas Islam Kalimantan Muhammad Arsyad Al Banjari, Banjarmasin, Indonesia, in 2012, and the master's degree from Universitas Gadjah Mada, Yogyakarta, Indonesia, in 2016.
+
+She is currently a Lecturer at the Faculty of Sharia, Universitas Islam Negeri (UIN) Palangka Raya, Palangka Raya, Indonesia. Her research interests include information systems, data mining and text classification, decision support systems, educational technology, and information security.
+
+Ms. Wahyunita's academic publications address the development of information systems and the application of computing methods to practical and socio-technical problems.
+\end{IEEEbiography}

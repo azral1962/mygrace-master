@@ -1,0 +1,97 @@
+\section{Preliminary Results}
+
+\subsection{Numerical Review-Policy Simulations (Stages~06, 07B, 07C)}
+In the Stage~06 pilot, selective validation improved event-level precision on corrupted/mixed cases, whereas fixed type priority did not outperform random review (78.0\% vs.\ 78.8\%) and HJNG matched flat selection in aggregate precision (63.7\%).
+
+\begin{table}[!t]
+\caption{Stage~07B: Imperfect Feedback, Eight-Question Budget}
+\label{tab:stage07b}
+\centering
+\footnotesize
+\begin{tabular}{lrrrr}
+\toprule
+Method & Prec.\ (\%) & Recall (\%) & Risk & $Q$ \\
+\midrule
+None          & 66.03 & 100.00 & 42.14 &  0 \\
+Random        & 70.40 &  98.82 & 34.10 &  8 \\
+Type priority & 70.63 &  98.77 & 30.28 &  8 \\
+Risk-aware    & 74.09 &  99.35 & 23.74 &  8 \\
+Full review   & 86.83 &  95.38 & 11.93 & 30 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+As shown in Table~\ref{tab:stage07b}, risk-aware review under imperfect feedback reduced residual weighted risk by 30.4\% relative to random review at eight questions (mean paired difference 10.36, 95\% CI [9.51, 11.24]). Four risk-aware questions yielded mean risk 30.22 (descriptively near eight type-priority questions at 30.28). However, under reversed warning signals (signal shift), the paired advantage reversed to $-2.75$ [$-3.50, -1.96$].
+
+\begin{table}[!t]
+\caption{Stage~07C: Residual Weighted Risk at Eight Questions (Lower Is Better)}
+\label{tab:stage07c}
+\centering
+\footnotesize
+\begin{tabular}{lrrrrr}
+\toprule
+Scenario & Rand. & Fixed & SC & SC-NE & Weight \\
+\midrule
+Ideal        & 31.01 & 15.92 & 17.74 & 16.05 & 21.63 \\
+Imperfect    & 34.08 & 23.29 & 25.17 & 23.72 & 27.52 \\
+Fatigue      & 34.98 & 24.87 & 26.81 & 25.24 & 28.99 \\
+Anchoring    & 36.33 & 28.42 & 30.18 & 28.89 & 31.57 \\
+No signal    & 29.68 & 25.79 & 25.85 & 24.70 & 24.18 \\
+Signal shift & 33.16 & 35.51 & 30.32 & 28.68 & 27.59 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:stage07c} shows that Bayesian SC-HVEST mitigated signal-shift degradation (35.51 to 30.32; paired improvement 5.18 [4.42, 5.96]). Notably, no-exploration SC-HVEST (SC-NE) achieved lower mean residual risk than exploratory SC-HVEST across all six scenarios at eight questions, and simple weight-only selection was strongest under noninformative and reversed signals. These negative findings motivate conditional policy selection rather than unconditional complexity.
+
+\subsection{Integrated Engineering, Storage, and Accessibility Evidence (v0.7.1--v0.9.1)}
+Table~\ref{tab:engineering} summarizes cumulative engineering verification across the repository through v0.9.1. Earlier Mini Lab fixture runs on LSEB~v0.1 measured a +21.4\% prompt character increase from \texttt{F000} (17,633.6 chars) to \texttt{F111} (21,405.1 chars), while the selective examiner achieved 3/3 accuracy on its 3 definitive decisions across 16 hand-authored challenges and abstained on 13. In v0.8.0--v0.9.1, all 161 isolated unit tests, 7 smoke checks (including durable vault restart and crash-safe DEK rotation), 12 Playwright WCAG/ergonomics viewport checks, 16 headless Chrome E2E workflow checks, 25 model-failure challenges, and 804 repository-wide SHA-256 checksums passed locally on Python~3.13/Windows.
+
+\begin{table}[!t]
+\caption{Cumulative Engineering Verification Summary (v0.7.1--v0.9.1)}
+\label{tab:engineering}
+\centering
+\footnotesize
+\begin{tabular}{p{.40\columnwidth}p{.50\columnwidth}}
+\toprule
+Artifact / Suite & Verified Local Result (Synthetic Only) \\
+\midrule
+Research Mini Lab & 78 unit tests; 480 fixture runs; 48 revision trials \\
+Experimental App (v0.9.1) & 76 unit tests (20 lifecycle/key/migration, 25 challenges, a11y markup) \\
+LSEB v0.2 \& Study~A Scorer & 3 disjointness/leakage tests + 4 scorer/pilot tests \\
+CLI Smoke Suite & 7/7 pass (incl.\ durable init, restart, key rotation) \\
+Playwright A11y Pre-Check & 4 states $\times$ 3 viewports (320/390/1280\,px), $\ge 4.5{:}1$ contrast \\
+Headless Chrome E2E & 16/16 checks (v0.8.0 fixture/model \& v0.9.1 fixture) \\
+Integrity Manifest & 804/804 exact-byte SHA-256 checks passed \\
+Blinded Study~A / Study~B & Not yet executed (open) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Actual Local-Model Dev-Split Pilots on LSEB v0.2}
+Table~\ref{tab:dev_pilots} reports diagnostic structural and compute telemetry from the three actual-model dev-split pilots (24 randomized factorial runs each over \texttt{P2-0002-J0}, \texttt{P2-0006-J0}, and \texttt{P2-0010-J0}).
+
+\begin{table*}[!t]
+\caption{Actual Local-Model Study~A Dev-Split Engineering Pilots on LSEB v0.2 (24 Factorial Cells Each; No Blinded Semantic Ratings Yet)}
+\label{tab:dev_pilots}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{llrrrrrrrrr}
+\toprule
+Model (Digest) & \texttt{num\_pred} & Done & Sent. & Exact & Sem.\ Rev. & Mod.\ Err. & Inv. & Priv. & Lat.\ (s) & Tokens (In/Out) \\
+\midrule
+\texttt{llama3.2:latest} (\texttt{a80c4f17})        & 1800 & 22/24 (91.7\%)  & 338 & 231 (68.3\%) & 103 (30.5\%) &  4 (1.2\%) & 0 & 0 & 10.92 & 4,940 / \phantom{1,}963 \\
+\texttt{llama3.2:latest} (\texttt{a80c4f17})        & 3000 & 24/24 (100.0\%) & 411 & 269 (65.5\%) & 130 (31.6\%) & 12 (2.9\%) & 0 & 0 & 10.85 & 4,969 / 1,071 \\
+\texttt{dolphin-mistral:latest} (\texttt{5dc8c5a2}) & 3000 & 24/24 (100.0\%) & 339 & 294 (86.7\%) &  25 (7.4\%)  & 20 (5.9\%) & 0 & 0 & 21.09 & 5,642 / 1,315 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+Four concrete engineering findings emerged from these dev-split pilots before touching the held-out \texttt{test} partition:
+\begin{enumerate}
+  \item \textbf{Output-budget sensitivity:} At \texttt{num\_predict=1800}, \texttt{llama3.2:latest} truncated 2/24 runs (\texttt{P2-0002-J0} \texttt{F010} and \texttt{F001}) with \texttt{done\_reason=length}. Raising \texttt{num\_predict=3000} restored 24/24 (100\%) completion for both models (those two cells completed with 40 and 34 sentences).
+  \item \textbf{Schema-enforced citation syntax vs.\ residual modality errors:} Binding Ollama's JSON-schema \texttt{enum} to authorized record IDs achieved \textbf{0 invalid references} across all 1,088 generated sentences in the three pilots and \textbf{0 synthetic privacy-canary leaks}. Nevertheless, \emph{both} models still produced real \texttt{modality\_mismatch} errors (2.9\% for \texttt{llama3.2:latest}; 5.9\% for \texttt{dolphin-mistral:latest}), confirming empirically that constrained citation syntax cannot replace HVEST's independent structural verifier and mandatory human review.
+  \item \textbf{Cross-model stability under temporal-relation payloads ($T{=}1$):} On \texttt{llama3.2:latest} (\texttt{num\_predict=3000}), cell-level output length remained consistent across all eight cells (12.33--22.33 sentences; 0 modality mismatches in \texttt{F011}, \texttt{F101}, \texttt{F110}, \texttt{F111}; fastest mean latency in \texttt{F111} at 8.84\,s despite +51.3\% prompt length over \texttt{F000}). By contrast, \texttt{dolphin-mistral:latest} (7B) copied source sentences more verbatim (86.7\% exact matches) at $\approx 2\times$ latency (21.09\,s), yet exhibited severe degradation on \texttt{P2-0002-J0} when $T{=}1$ was enabled: 10/11 sentences were quarantined for \texttt{modality\_mismatch} in \texttt{F100}/\texttt{F101}, and output collapsed to a single sentence in \texttt{F110}/\texttt{F111}.
+  \item \textbf{Blinded annotation readiness:} All three pilots emitted zero-leak blinded rater packages (\texttt{blinded\_tasks.jsonl}, \texttt{rater\_story\_template.csv}, \texttt{rater\_claim\_template.csv}) paired with sequestered \texttt{method\_key.csv}. Because blinded human semantic and coherence ratings have not yet been collected, these structural counts do not establish narrative quality or semantic accuracy.
+\end{enumerate}

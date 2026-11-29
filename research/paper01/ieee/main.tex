@@ -1,0 +1,54 @@
+\documentclass[journal]{IEEEtran}
+
+% Core packages (standard TeX Live / Overleaf)
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{url}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+
+\usepackage{array,cite,url}
+\usepackage[table]{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,fit,calc,backgrounds}
+\usepackage{orcidlink}
+% ============================================================================
+% MyGRACE Paper 01 — Working Draft v0.3 (Editable Modular LaTeX Source)
+% Archived v0.2 remains unchanged in ../v0.2/.
+% Edit individual sections in sections/01_introduction.tex .. 06_discussion_conclusion.tex
+% and citations in references.bib.
+% Build: latexmk -pdf main.tex   (or pdflatex -> bibtex -> pdflatex -> pdflatex)
+% ============================================================================
+
+\begin{document}
+
+\title{Human-Validated Autobiographical Story Generation from Temporal Life Event Graphs: A Hero's Journey-Based Framework}
+
+% EDIT: Replace placeholder author block and affiliation before submission.
+\input{authors.txt}%
+
+
+\maketitle
+
+\begin{abstract}
+Autobiographical writing with generative artificial intelligence requires preservation of reported experience, personal interpretation, prospective intention, and authorial control. MyGRACE integrates a Temporal Life Event Graph (TLEG), Hero's Journey Narrative Grammar (HJNG), and Human-Validated Event-to-Story Transformation (HVEST) inside a consent-aware, durable local encrypted vault. Earlier deterministic reference runs on LSEB~v0.1 (300 journeys from 100 fictional individuals) and numerical review simulations (Stages~06, 07B, and 07C) characterized conditional benefits and failure modes of risk-aware and Bayesian claim selection. Subsequent engineering releases (v0.8.0--v0.9.1) connect the experimental application's three-graph planner directly to local Ollama inference with authorized-ID JSON-schema constraints, owner-bound envelope key management, crash-safe key rotation, transactional controller--vault writes, schema migrations, cross-copy withdrawal, accessible older-adult UI hardening, and a 25-case model-failure challenge suite (161 passing isolated unit tests). To prepare independent comparative evaluation (Study~A), we introduce LSEB~v0.2---a template-, domain-, and person-disjoint synthetic Indonesian benchmark (120 persons, 360 journeys)---together with a frozen blinded annotation rubric and scorer. Actual local-model dev-split pilots (24 factorial cells each) using \texttt{llama3.2:latest} (3.2B) and \texttt{dolphin-mistral:latest} (7B) achieve 100\% completion at \texttt{num\_predict=3000} with zero invalid citations and zero synthetic privacy-canary leaks, while revealing model-specific modality-mismatch rates (2.9\% vs.\ 5.9\%, all quarantined) and context-induced collapse under long temporal payloads in the 7B model. These findings establish end-to-end engineering feasibility, operational lifecycle reliability, and diagnostic model telemetry; blinded two-rater semantic evaluation, confirmatory held-out benchmarking, live accessibility testing with adults aged 60+, and ethically approved human studies remain necessary before efficacy claims.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Autobiographical narratives, human--AI interaction, temporal knowledge graphs, narrative planning, active validation, encrypted local provenance, meaningful aging.
+\end{IEEEkeywords}
+
+\input{sections/01_introduction}
+\input{sections/02_related_work}
+\input{sections/03_architecture}
+\input{sections/04_methodology}
+\input{sections/05_results}
+\input{sections/06_discussion_conclusion}
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+\input{bio.txt}
+\end{document}

@@ -1,0 +1,8 @@
+
+\begin{IEEEbiography}[{\includegraphics[width=1in,height=1.25in,clip,keepaspectratio]{authors/bio_photo_allya.jpg}}]{Allya~Paramita~Koesoema}  (Member, IEEE) received her Ph.D. degree from Bocconi University, Milan, Italy. She is an Assistant Professor (Lektor) with the Biomedical Engineering Research Group, School of Electrical Engineering and Informatics (STEI), Institut Teknologi Bandung (ITB), Bandung, Indonesia, where she is also associated with the Center for Artificial Intelligence and the Center for Health and Sports Technology. 
+
+She has also served in educational planning leadership at ITB and previously held a lecturing position at the University of New South Wales (UNSW), Sydney, Australia. Her research interests include biomedical engineering, telemedicine and mobile health, artificial intelligence applications in healthcare and healthy ageing, non-invasive health monitoring, innovation and strategic management, and humanitarian technologies. 
+
+Dr. Koesoema is active in IEEE volunteer and professional leadership, including serving with the IEEE Engineering in Medicine and Biology Society (EMBS) Indonesia Section and IEEE humanitarian technology initiatives.
+\end{IEEEbiography}
+

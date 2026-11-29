@@ -10,7 +10,7 @@ Private-first research consolidation; synthetic data only. Builds on v0.9.0 dura
 | Consent-aware Experimental App and vault | `apps/experimental_app/` | v0.9.1 hardening & v0.9.0 durable storage |
 | Human protocol | `research/paper01/human_study/` | 11D.1 |
 | Study A rubric & blinded scorer | `research/paper01/study_a/` | v0.9.1 (v0.10.0 prep) |
-| Manuscript | `research/paper01/manuscript/` | v0.1/v0.2 |
+| Manuscript | `research/paper01/manuscript/` | v0.1/v0.2 (archived), v0.3 (editable LaTeX) |
 | LSEB v0.1 (legacy) & v0.2 (template-disjoint) | `datasets/synthetic/lseb_v01/`, `lseb_v02/` | 10B / v0.9.1 |
 | Historical experiments | `archive/` | 29 source ZIPs (see INDEX.csv for actual inventory) |
 

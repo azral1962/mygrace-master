@@ -1,0 +1,24 @@
+\section{Related Work and Five-Layer Analysis}
+Narrative identity research motivates autobiographical continuity and meaning-making~\cite{mcadams}. Rogers et al.\ report psychological studies linking a Hero's Journey framing of life stories to perceived meaning in life~\cite{rogers}. In MyGRACE, their seven elements inspire optional semantic roles rather than a mandatory dramatic arc. Event-based story planning in GraphPlan demonstrates structured conditioning over event graphs~\cite{graphplan}. Temporal interval relations~\cite{allen}, OWL-Time~\cite{owl}, and PROV-O provenance modeling~\cite{prov} offer complementary representational foundations. Atomic claim decomposition in FActScore motivates claim-level scrutiny~\cite{factscore}, while human--AI interaction guidelines~\cite{amershi} and WCAG~2.1 accessibility criteria~\cite{wcag21} emphasize user control, error recovery, and inclusive interfaces.
+
+Recent digital-aging work directly overlaps the target application domain. CARE-ET structures fragmented life narratives into timelines for reminiscence support~\cite{care}, and Meng et al.\ investigate personalized AI-assisted memoir writing with older adults with cognitive impairment~\cite{meng}. These systems are important comparators, not evidence that prior literature lacks all relevant capabilities. The candidate distinction explored by MyGRACE is the integration of versioned temporal assertions, optional provisional Hero's Journey roles, mandatory claim-level author review, prospective-modality preservation, and consent-governed durable local storage. A full-text systematic comparative appraisal (including emerging reflective storytelling agent preprints such as \texttt{arXiv:2605.10531}) remains incomplete and is required before asserting novelty.
+
+To connect technical engineering choices with author-centered outcomes, internal review organizes the system along a five-layer traceability frame (L1--L5), summarized in Table~\ref{tab:five_layer}. Population/context, intervention, comparators, and outcomes (PICOC) specify older adults (60+) in autobiographical writing, graph-conditioned human--AI drafting, direct LLM generation and alternative review policies, and authenticity, agency, fidelity, coherence, and burden.
+
+\begin{table}[!t]
+\caption{Five-Layer Design Traceability and Current Evidence Status (v0.3 Draft)}
+\label{tab:five_layer}
+\centering
+\footnotesize
+\begin{tabular}{p{.07\columnwidth}p{.26\columnwidth}p{.24\columnwidth}p{.27\columnwidth}}
+\toprule
+Layer & Requirement & Target Metric & Current Status \\
+\midrule
+L5 & Author control and meaning & Authenticity, agency & Open (Study~B protocol v0.3) \\
+L4 & Efficient, accessible review & Time, burden, a11y & Simulated burden; automated a11y pre-check \\
+L3 & Traceable, durable vault & Provenance, rollback, erasure & Implemented \& tested (v0.9.0--v0.9.1) \\
+L2 & Grounded narrative planning & Fidelity, coherence & Dev-split LLM telemetry; blinded rating open \\
+L1 & Feasible local compute & Latency, tokens, prompt size & Measured on 3.2B \& 7B local Ollama models \\
+\bottomrule
+\end{tabular}
+\end{table}

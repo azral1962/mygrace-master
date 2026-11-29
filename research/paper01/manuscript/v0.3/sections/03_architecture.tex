@@ -1,0 +1,67 @@
+\section{Problem Formulation and System Architecture}
+
+\subsection{Design Objective and Epistemic Framing}
+A life event record is an epistemic representation of a person's report, not the physical occurrence itself. MyGRACE maps authorized records to a private approved story $S$---with the explicit option to return an unapproved draft when evidence, model output, or consent is insufficient. Let $G_E$ denote the temporal event graph, $G_N$ the provisional narrative role graph, $G_S$ the generated claim graph, $a$ the target audience, and $K$ the review budget. The conceptual design objective balances factual fidelity $F$, temporal consistency $T$, narrative coherence $C$, author-confirmed authenticity $A$, and review burden $B(\pi)$ under policy $\pi$:
+\begin{equation}
+\max_{S,\pi}\; w_f F + w_t T + w_c C + w_a A - \lambda B(\pi),
+\label{eq:objective}
+\end{equation}
+subject to authorization, modality, and explicit approval constraints. Equation~\eqref{eq:objective} states a guiding design tradeoff rather than an implemented global optimizer, because authenticity $A$ is unobservable prior to author review.
+
+A life journey $J=(h,A_0,B^*,E,R,V)$ describes a protagonist $h$, initial condition $A_0$, optional intended destination $B^*$, events $E$, relations $R$, and values $V$. Neutral, ongoing, postponed, revised, abandoned, and unachieved journeys are all valid autobiographical accounts.
+
+\subsection{Temporal Life Event Graph (TLEG, \texorpdfstring{$G_E$}{GE})}
+Let $G_E(t)$ be a typed directed multigraph of event records available at knowledge time $t$. Each versioned record $e_i^{(k)}$ stores a stable identifier, revision number, owner, bounded event-time interval $[\text{earliest},\text{latest}]$, recording timestamp, status, assertions, provenance, and audience/AI permissions. Event time and knowledge time remain separate so a late recollection updates knowledge history without inventing a new occurrence, and unknown dates remain bounded or unknown rather than fabricated.
+
+Each assertion $a_j=(\text{id},\text{type},\text{text},\text{source},\text{status})$ distinguishes reported facts, subjective experiences, personal meanings, tentative AI interpretations (excluded from generator authority), and prospective intentions. Precedence (\texttt{PRECEDES}) is asserted only when the latest possible time of the first event strictly precedes the earliest possible time of the second. Plans and later cancellation/postponement decisions are linked via \texttt{RELATES\_TO\_PLAN}; any active plan targeted by a cancellation, postponement, or revision decision is downgraded from \texttt{prospective} to \texttt{historical\_intention} so a canceled plan cannot support a claim of completion.
+
+\subsection{Hero's Journey Narrative Grammar (HJNG, \texorpdfstring{$G_N$}{GN})}
+HJNG adapts seven semantic roles inspired by Rogers et al.~\cite{rogers}---protagonist, shift, quest, allies, challenge, transformation, and legacy---supplemented by episode-level roles (action, outcome, decision, reflection). A role instance $(r,j,E,P,u,v)$ links role $r$ in journey $j$ to supporting events $E$, assertions $P$, uncertainty $u$, and validation state $v$. Multiple roles may share evidence, and absent roles must never be filled with fictional transitions. In both the deterministic Mini Lab and the experimental application's H2 pipeline, provisional roles are inferred solely from authorized records via transparent Indonesian lexical heuristics (never reference annotations) and explicitly labeled as unconfirmed hypotheses in prompts and UI disclosures.
+
+\subsection{Human-Validated Transformation (HVEST, \texorpdfstring{$G_S$}{GS})}
+\begin{figure}[!t]
+\centering
+\fbox{\begin{minipage}{.92\columnwidth}\centering\small
+Authorized encrypted records (consent-gated vault) $\rightarrow G_E$ (TLEG)\\[3pt]
+$\downarrow$\\
+H1: direct prompt (\texttt{F000}) \quad|\quad H2: $G_N$ provisional roles + plan (\texttt{F111})\\[3pt]
+$\downarrow$\\
+Local Ollama inference (JSON-schema authorized IDs; no fixture fallback)\\[3pt]
+$\downarrow$\\
+$G_S$ generated claim graph + structural/modality quarantine\\[3pt]
+$\downarrow$\\
+Full author review (H2 prioritizes pending/attention items) $\leftrightarrow$ source revision\\[3pt]
+$\downarrow$\\
+Atomic vault commit + encrypted \texttt{mygrace-generation-v1} provenance\\[3pt]
+$\downarrow$\\
+Private approved story or unapproved draft (bounded CSV metrics only)
+\end{minipage}}
+\caption{Implemented v0.8.0--v0.9.1 transformation and governance pipeline in \texttt{apps/experimental\_app/}. Source corrections append a new revision and atomically invalidate dependent drafts, approvals, and provenance.}
+\label{fig:pipeline}
+\end{figure}
+
+Figure~\ref{fig:pipeline} summarizes the implemented end-to-end architecture. HVEST separates syntactic provenance from semantic entailment: a \texttt{CITES} edge in $G_S$ records that a claim references an authorized source ID, not that the source semantically entails the claim. Every generated sentence is checked structurally:
+\begin{itemize}
+  \item \texttt{invalid\_reference} (missing/nonexistent ID, malformed row, empty or $>1800$-char text) and \texttt{modality\_mismatch} (claim modality disagrees with any cited record) are \emph{quarantined} with text hidden and can only be rejected;
+  \item \texttt{exact\_source} matches a single authorized record verbatim with consistent modality;
+  \item \texttt{semantic\_review\_required} flags paraphrases or multi-source syntheses for mandatory human semantic inspection;
+  \item Manual edits during review remain tagged \texttt{author\_edited\_unverified} even after private acceptance.
+\end{itemize}
+Both H1 and H2 require an explicit \texttt{accepted} or \texttt{rejected} decision on every claim prior to final approval; \texttt{deferred} claims block approval. Approval computes a SHA-256 digest bound to event versions, reviewed rows, and assembled story text.
+
+For selective review under constrained budgets (analyzed in Stages~07B--07C), unreviewed claim $i$ is ranked by risk $r_i=\hat{p}_i L_i D_i$, where $\hat{p}_i$ is estimated error probability, $L_i$ consequence, and $D_i$ dependency weight. Self-correcting SC-HVEST maintains posterior weights $w_m$ over three candidate warning-signal models $M_m$ (positive, neutral, reversed) with mixture $\hat{p}_i=\sum_m w_m p_{im}$ and rejection likelihood
+\begin{equation}
+P(y_i=\mathrm{reject}\mid M_m) = s\,p_{im} + (1-r)(1-p_{im}),
+\label{eq:schvest}
+\end{equation}
+for fixed sensitivity $s$ and specificity $r$, with optional $\epsilon$-exploration $\epsilon = 0.15 + 0.35(1-\max_m w_m)$.
+
+\subsection{Governed Local-Model Integration and Durable Lifecycle (v0.8.0--v0.9.1)}
+To bridge research prototypes toward safe local experimental operation without cloud dependency, \texttt{apps/experimental\_app/} implements five operational safeguards:
+\begin{enumerate}
+  \item \textbf{Constrained Local Inference:} \texttt{live.py} verifies exact installed Ollama model digests before and after each generation and binds Ollama's JSON-schema \texttt{format} parameter~\cite{ollama_structured} to an \texttt{enum} of authorized record IDs equally across H1 and H2. Model unavailability, timeouts, and malformed responses never fall back to synthetic fixtures; instead, they preserve source events and surface recoverable Indonesian guidance.
+  \item \textbf{Durable Vault and Envelope Key Lifecycle:} Optional durable mode (\texttt{--vault-dir}) persists SQLite schema~v2 (\texttt{PRAGMA user\_version=2}, \texttt{foreign\_keys=ON}, \texttt{secure\_delete=ON}, \texttt{synchronous=FULL}) alongside an owner-bound envelope keystore (\texttt{keystore.json}, \texttt{mygrace-keystore-v1}). Random 256-bit AES-GCM data encryption keys (DEKs) are wrapped separately under \texttt{scrypt}-derived passphrase and 160-bit recovery-code KEKs with AAD binding owner, slot, key ID, and version. Recovery rotates the recovery code; key rotation uses a crash-safe two-phase protocol (stage new DEK $\rightarrow$ atomic \texttt{reencrypt\_all} $\rightarrow$ promote and retire old DEK). Missing or destroyed keystores fail closed.
+  \item \textbf{Atomic Controller--Vault Coordination and Migrations:} Reentrant SQLite \texttt{BEGIN IMMEDIATE}/\texttt{SAVEPOINT} transactions paired with in-memory state snapshots ensure that interrupted writes roll back both database and controller state (\texttt{StorageError}), preventing stale approved stories or half-saved revisions. Reopening a durable session checks owner identity and allocation, never grants implicit consent, and auto-invalidates stale drafts. Upgrading legacy v1 vaults to v2 preserves sources and consents while invalidating derived records; unsupported future schema versions fail closed.
+  \item \textbf{Retention, Verified Backups, and Cross-Copy Withdrawal:} \texttt{lifecycle.py} provides SQLite online backups with SHA-256 manifests, integrity verification, restore, expiration purging, and coordinated withdrawal across the active vault, registered backup copies (destroying single-owner backups/keystores or purging withdrawn owners in place with \texttt{VACUUM} in multi-owner backups), and browser session invalidation. Session closing (\texttt{finish}) is decoupled from optional \texttt{research\_metrics} consent while \texttt{/export} remains blocked without metrics permission.
+  \item \textbf{Accessible Older-Adult Interface:} All governed views (login, consent, draft review, alerts, withdrawn) share an accessible HTML5 shell (\texttt{lang="id"}, skip link, 20\,px / 1.6 typography, $\ge 48$\,px targets, WCAG AA+ contrast, 3\,px focus outlines, explicit labels on all controls, and \texttt{role="alert"} live regions).
+\end{enumerate}

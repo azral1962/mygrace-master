@@ -1,0 +1,5 @@
+# Fully pinned dependency set verified for the v0.7.1 baseline on Python 3.13.
+-r requirements.txt
+cffi==2.1.1
+numpy==2.5.5
+pycparser==3.12

@@ -1,6 +1,6 @@
-# MyGRACE — Master Research Repository v0.7.0
+# MyGRACE — Master Research Repository v0.7.1
 
-Private-first research consolidation; synthetic data only. This is a packaging milestone, not a validated scientific release. No GitHub upload has occurred.
+Private-first research consolidation; synthetic data only. This release establishes a locally verified development baseline, not scientific validation. Local Git history is initialized; no GitHub upload has occurred. See `docs/phase1-baseline.md` and `docs/development-backlog.md`.
 
 ## Entry points
 
@@ -20,9 +20,19 @@ The two active applications retain independent flat-module snapshots because the
 ```sh
 python3 -m venv .venv
 source .venv/bin/activate
-pip install -r requirements.txt
+pip install -r requirements-baseline.txt
 python scripts/verify.py
+python scripts/smoke.py
+python scripts/check_checksums.py
 ```
+
+On Windows PowerShell, use `py -3.13 -m venv .venv`, then
+`.\.venv\Scripts\Activate.ps1`. Alternatively, with uv installed, use
+`uv venv --python 3.13 .venv`. For direct application commands on
+Python 3.13/Windows, set `$env:PYTHONUTF8 = '1'`; on Unix use
+`export PYTHONUTF8=1`. Verification and smoke runners set this automatically
+for child processes. They use temporary copies to preserve bundled results.
+Smoke checks briefly require loopback port 8765 to be free.
 
 Open `apps/research_minilab/minilab.html` locally. To run the consent-aware prototype:
 

@@ -1,8 +1,33 @@
 """Resume-safe single-writer benchmark; synthetic data only."""
-import argparse,json,random,time,hashlib,urllib.request,collections,os,fcntl
+import argparse,json,random,time,hashlib,urllib.request,collections,os
+from contextlib import contextmanager
 from pathlib import Path
 import engine
 METHODS=[f'F{i:03b}' for i in range(8)]
+
+@contextmanager
+def writer_lock(path):
+    """Hold a nonblocking OS lock; the lock file must not be deleted."""
+    with open(path, 'a+b') as lock:
+        if os.name == 'nt':
+            import msvcrt
+            lock.seek(0, os.SEEK_END)
+            if lock.tell() == 0:
+                lock.write(b'\0')
+                lock.flush()
+            lock.seek(0)
+            msvcrt.locking(lock.fileno(), msvcrt.LK_NBLCK, 1)
+        else:
+            import fcntl
+            fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        try:
+            yield
+        finally:
+            if os.name == 'nt':
+                lock.seek(0)
+                msvcrt.locking(lock.fileno(), msvcrt.LK_UNLCK, 1)
+            else:
+                fcntl.flock(lock, fcntl.LOCK_UN)
 def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
 def metrics(out,records):
     if not isinstance(out,dict) or not isinstance(out.get('sentences'),list):raise ValueError('invalid response schema')
@@ -29,8 +54,7 @@ def run(data,split,backend,model,url,seed,out,limit=None,resume=False):
         if not model_digest:raise ValueError('installed model digest not available')
     manifest=dict(version='0.3',backend=backend,model=model if backend=='ollama' else 'fixture-identical-all-methods',model_digest=model_digest,url=url if backend=='ollama' else None,seed=seed,split=split,case_ids=[c['case_id'] for c in cases],data_sha256=sha(data),code_sha256={p:sha(Path(__file__).parent/p) for p in ('factorial.py','engine.py','model.py')},temperature=0,num_predict=1800,methods=METHODS)
     out=Path(out); mp=Path(str(out)+'.manifest.json'); expected={(c['case_id'],m) for c in cases for m in METHODS}
-    with open(str(out)+'.lock','a') as lock:
-        fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+    with writer_lock(str(out)+'.lock'):
         if resume:
             if not mp.exists() or not out.exists():raise ValueError('resume requires output and manifest')
             if json.loads(mp.read_text())!=manifest:raise ValueError('manifest mismatch')

@@ -1,5 +1,11 @@
 # MyGRACE Stage 11C.5 — Integrated Mini Lab / freeze candidate
 
+Master repository v0.7.1 maintenance: the active benchmark runner now uses
+nonblocking Windows/Unix file locks. Two new lock tests bring the suite to 78.
+Original files remain in `archive/stage11c5/`. Counts and evidence below
+describe the historical snapshot; current results are recorded in
+`../../verification/phase1-regression.txt`.
+
 Python 3.13, NetworkX 3.6.1. Synthetic data only. Run from this directory:
 
 ```

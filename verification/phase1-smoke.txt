@@ -1,0 +1,6 @@
+PASS research_minilab: benchmark.py
+PASS research_minilab: dashboard.py
+PASS research_minilab: factorial.py --backend fixture --limit 1 --out smoke.jsonl
+PASS experimental_app: secure_rehearsal.py
+PASS experimental_app: secure_app.py startup and access page
+Smoke checks passed. Synthetic fixtures only; no browser or real LLM evaluation.

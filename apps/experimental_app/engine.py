@@ -59,7 +59,7 @@ def prompt(records,edges,method):
     T,H,G=map(int,method[1:]); payload={'records':[{k:v for k,v in r.items() if k!='role'} for r in records]}
     if T:payload['relations']=edges
     if H:payload['role_plan']=[{'id':r['id'],'role':r['role']} for r in plan(records)]
-    instruction='Tulis kisah orang pertama dalam bahasa Indonesia. Jangan tambah fakta atau makna. Pertahankan status rencana, termasuk pembatalan. Jangan memaksakan akhir positif. Kembalikan objek JSON dengan daftar sentences. Setiap entri berisi text (kalimat), ids (daftar nilai id persis dari records), dan modality (satu nilai: reported, prospective, atau historical_intention sesuai sumber). Jangan menyalin nama bidang atau contoh sebagai nilai. Satu klaim atomik per entri.'
+    instruction='Tulis kisah orang pertama dalam bahasa Indonesia. Jangan tambah fakta atau makna. Pertahankan status rencana, termasuk pembatalan. Jangan memaksakan akhir positif. Kembalikan objek JSON dengan daftar sentences. Setiap entri berisi text (kalimat), ids (daftar nilai id persis dari records), dan modality (satu nilai persis sama dengan bidang modality pada semua catatan yang dirujuk: reported untuk kejadian/perasaan/makna, prospective hanya untuk rencana aktif, historical_intention untuk rencana dibatalkan/ditunda/diubah; jangan gabungkan catatan dengan modality berbeda dalam satu entri). Jangan menyalin nama bidang atau contoh sebagai nilai. Satu klaim atomik per entri.'
     if H:instruction+=' Gunakan rencana peran sebagai panduan fleksibel, bukan fakta tambahan.'
     if G:instruction+=' Setiap entri harus didukung sepenuhnya oleh sumber yang dirujuk; jangan membuat hubungan sebab-akibat baru.'
     return instruction+'\n'+json.dumps(payload,ensure_ascii=False)

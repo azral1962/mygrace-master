@@ -57,13 +57,15 @@ class Handler(legacy.Handler):
     def render(self, error='', notice=''):
         x = self.server.session
         if x.withdrawn:
-            return '<h1>Sesi sintetis ditarik.</h1>'
+            return legacy.shell('MyGRACE — Sesi ditarik', '<h1>Sesi sintetis ditarik.</h1><p class="notice" role="status">Seluruh catatan sesi pada brankas lokal telah dihapus.</p>')
         consent = ''.join(
             legacy.form(
                 'consent',
                 f'<input type="hidden" name="purpose" value="{p}"><p>{p}: '
                 f'{"diizinkan" if x.v.permitted(x.owner, p) else "tidak diizinkan"}</p>'
+                + '<label>Pilihan izin (' + p + ') '
                 + legacy.select('allowed', [('no', 'Cabut / tidak setuju'), ('yes', 'Setuju')])
+                + '</label>'
                 + legacy.button('Simpan izin'),
             )
             for p in ('participation', 'local_ai', 'research_metrics')
@@ -73,14 +75,13 @@ class Handler(legacy.Handler):
             backup_html = legacy.form('backup', legacy.button('Simpan cadangan terenkripsi'))
         banner = self._storage_banner(x)
         if notice:
-            banner += '<p class="notice">' + legacy.esc(notice) + '</p>'
+            banner += '<p class="notice" role="status" aria-live="polite">' + legacy.esc(notice) + '</p>'
         if not x.v.permitted(x.owner, 'participation'):
-            err_html = ('<p role="alert" class="notice">' + legacy.esc(error) + '</p>') if error else ''
-            return (
-                '<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MyGRACE</title></head><body><main>'
-                + '<h1>MyGRACE — izin sintetis</h1>' + banner + err_html + consent
-                + legacy.form('withdraw', legacy.button('Tarik sesi dan hapus data'))
-                + '</main></body></html>'
+            err_html = ('<p role="alert" aria-live="assertive" class="alert">' + legacy.esc(error) + '</p>') if error else ''
+            return legacy.shell(
+                'MyGRACE — Izin sintetis',
+                '<h1>MyGRACE — izin sintetis</h1>' + banner + err_html + consent
+                + legacy.form('withdraw', legacy.button('Tarik sesi dan hapus data')),
             )
         legacy.state = x.s
         try:
@@ -103,8 +104,12 @@ class Handler(legacy.Handler):
             if self.path != '/':
                 return self.send('Forbidden', status=403)
             return self.send(
-                '<h1>MyGRACE — akses lokal sintetis</h1>'
-                + legacy.form('login', '<label>Kode akses operator <input name="secret" type="password" required></label>' + legacy.button('Masuk'))
+                legacy.shell(
+                    'MyGRACE — Akses lokal sintetis',
+                    '<h1>MyGRACE — akses lokal sintetis</h1>'
+                    + '<p class="notice">Hanya data fiktif. Masukkan kode akses operator dari terminal lokal.</p>'
+                    + legacy.form('login', '<label>Kode akses operator <input name="secret" type="password" autocomplete="off" required></label>' + legacy.button('Masuk')),
+                )
             )
         if self.path == '/export':
             try:

@@ -1,0 +1,241 @@
+﻿=== research_minilab ===
+python.exe : test_absent_context (test_contextual.Tests.test_absent_context) ... ok
+At line:1 char:413
++ ... EXITCODE }; & $py "c:\github\mygrace-master\scripts\verify.py" 2>&1 | ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_absent_con...context) ... ok:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+test_ai (test_contextual.Tests.test_ai) ... ok
+test_context_link (test_contextual.Tests.test_context_link) ... ok
+test_multiple (test_contextual.Tests.test_multiple) ... ok
+test_no_false_cancellation (test_contextual.Tests.test_no_false_cancellation) ... ok
+test_provisional (test_contextual.Tests.test_provisional) ... ok
+test_quest (test_contextual.Tests.test_quest) ... ok
+test_scope (test_contextual.Tests.test_scope) ... ok
+test_approval (test_engine.Integrated.test_approval) ... ok
+test_cancellation (test_engine.Integrated.test_cancellation) ... ok
+test_defer (test_engine.Integrated.test_defer) ... ok
+test_factorial (test_engine.Integrated.test_factorial) ... ok
+test_invalid (test_engine.Integrated.test_invalid) ... ok
+test_prepare (test_engine.Integrated.test_prepare) ... ok
+test_privacy (test_engine.Integrated.test_privacy) ... ok
+test_revision (test_engine.Integrated.test_revision) ... ok
+test_revocation (test_engine.Integrated.test_revocation) ... ok
+test_semantic (test_engine.Integrated.test_semantic) ... ok
+test_exact (test_examiner.ExaminerTests.test_exact) ... ok
+test_false_completion (test_examiner.ExaminerTests.test_false_completion) ... ok
+test_invalid (test_examiner.ExaminerTests.test_invalid) ... ok
+test_malformed (test_examiner.ExaminerTests.test_malformed) ... ok
+test_modality (test_examiner.ExaminerTests.test_modality) ... ok
+test_paraphrase (test_examiner.ExaminerTests.test_paraphrase) ... ok
+test_contrast (test_factorial.FactorialTests.test_contrast) ... ok
+test_empty (test_factorial.FactorialTests.test_empty) ... ok
+test_fault (test_factorial.FactorialTests.test_fault) ... ok
+test_prompt_factors (test_factorial.FactorialTests.test_prompt_factors) ... ok
+test_corrupt_resume (test_freeze.FreezeTests.test_corrupt_resume) ... ok
+test_empty (test_freeze.FreezeTests.test_empty) ... ok
+test_invalid (test_freeze.FreezeTests.test_invalid) ... ok
+test_quarantine (test_freeze.FreezeTests.test_quarantine) ... ok
+test_resume (test_freeze.FreezeTests.test_resume) ... ok
+test_revocation_old_clock (test_freeze.FreezeTests.test_revocation_old_clock) ... ok
+test_context_only (test_gate.GateTests.test_context_only) ... ok
+test_no_approval (test_gate.GateTests.test_no_approval) ... ok
+test_publish (test_gate.GateTests.test_publish) ... ok
+test_tamper (test_gate.GateTests.test_tamper) ... ok
+test_defer (test_hvest.TestHVEST.test_defer) ... ok
+test_edit_invalidates (test_hvest.TestHVEST.test_edit_invalidates) ... ok
+test_pending (test_hvest.TestHVEST.test_pending) ... ok
+test_priority (test_hvest.TestHVEST.test_priority) ... ok
+test_publish (test_hvest.TestHVEST.test_publish) ... ok
+test_refresh (test_hvest.TestHVEST.test_refresh) ... ok
+test_reject (test_hvest.TestHVEST.test_reject) ... ok
+test_revocation (test_hvest.TestHVEST.test_revocation) ... ok
+test_competing_process_and_release (test_lock.WriterLockTests.test_competing_process_and_release) ... ok
+test_release_after_exception (test_lock.WriterLockTests.test_release_after_exception) ... ok
+test_future (test_model.Tests.test_future) ... ok
+test_invalid (test_model.Tests.test_invalid) ... ok
+test_order (test_model.Tests.test_order) ... ok
+test_privacy (test_model.Tests.test_privacy) ... ok
+test_snapshot (test_model.Tests.test_snapshot) ... ok
+test_audience (test_planner.Tests.test_audience) ... ok
+test_budget (test_planner.Tests.test_budget) ... ok
+test_exclusions (test_planner.Tests.test_exclusions) ... ok
+test_future (test_planner.Tests.test_future) ... ok
+test_missing (test_planner.Tests.test_missing) ... ok
+test_provenance (test_planner.Tests.test_provenance) ... ok
+test_revision_revocation (test_planner.Tests.test_revision_revocation) ... ok
+test_unconfirmed (test_planner.Tests.test_unconfirmed) ... ok
+test_agreement (test_roles.Tests.test_agreement) ... ok
+test_ai (test_roles.Tests.test_ai) ... ok
+test_conflict (test_roles.Tests.test_conflict) ... ok
+test_future (test_roles.Tests.test_future) ... ok
+test_invalid (test_roles.Tests.test_invalid) ... ok
+test_provisional (test_roles.Tests.test_provisional) ... ok
+test_tie (test_roles.Tests.test_tie) ... ok
+test_transform (test_roles.Tests.test_transform) ... ok
+test_context_propagation (test_threegraph.Tests.test_context_propagation) ... ok
+test_graphs (test_threegraph.Tests.test_graphs) ... ok
+test_grounding (test_threegraph.Tests.test_grounding) ... ok
+test_no_change (test_threegraph.Tests.test_no_change) ... ok
+test_no_private_node (test_threegraph.Tests.test_no_private_node) ... ok
+test_preservation (test_threegraph.Tests.test_preservation) ... ok
+test_provisional (test_threegraph.Tests.test_provisional) ... ok
+test_revocation (test_threegraph.Tests.test_revocation) ... ok
+test_http (test_transport.Transport.test_http) ... ok
+
+----------------------------------------------------------------------
+Ran 78 tests in 2.035s
+
+OK
+=== experimental_app ===
+test_all_secure_app_states_have_accessible_markup 
+(test_accessibility.AccessibilityMarkupTests.test_all_secure_app_states_have_accessible_markup) ... ok
+test_all_row_and_envelope_challenges_pass 
+(test_challenges.ModelChallengeTests.test_all_row_and_envelope_challenges_pass) ... ok
+test_prompt_instructions_clarify_modality_without_weakening_rules 
+(test_challenges.ModelChallengeTests.test_prompt_instructions_clarify_modality_without_weakening_rules) ... ERROR
+test_quarantined_challenges_cannot_be_accepted_in_study 
+(test_challenges.ModelChallengeTests.test_quarantined_challenges_cannot_be_accepted_in_study) ... ok
+test_workflow (test_http.HTTPTest.test_workflow) ... ok
+test_interrupted_add_rolls_back_both_vault_and_memory 
+(test_lifecycle.AtomicCoordinationTests.test_interrupted_add_rolls_back_both_vault_and_memory) ... ok
+test_interrupted_correct_never_leaves_half_saved_revision 
+(test_lifecycle.AtomicCoordinationTests.test_interrupted_correct_never_leaves_half_saved_revision) ... ok
+test_interrupted_generate_save_rolls_back 
+(test_lifecycle.AtomicCoordinationTests.test_interrupted_generate_save_rolls_back) ... ok
+test_stale_draft_detected_and_cleared_on_reopen 
+(test_lifecycle.AtomicCoordinationTests.test_stale_draft_detected_and_cleared_on_reopen) ... ok
+test_finish_without_research_metrics_allowed_and_export_blocked 
+(test_lifecycle.DurableSessionTests.test_finish_without_research_metrics_allowed_and_export_blocked) ... ok
+test_reopen_isolated_periods_same_owner (test_lifecycle.DurableSessionTests.test_reopen_isolated_periods_same_owner) 
+... ok
+test_reopen_never_grants_implicit_consent 
+(test_lifecycle.DurableSessionTests.test_reopen_never_grants_implicit_consent) ... ok
+test_reopen_preserves_events_draft_and_approval_across_restart 
+(test_lifecycle.DurableSessionTests.test_reopen_preserves_events_draft_and_approval_across_restart) ... ok
+test_reopen_rejects_wrong_owner_and_allocation_mismatch 
+(test_lifecycle.DurableSessionTests.test_reopen_rejects_wrong_owner_and_allocation_mismatch) ... ok
+test_key_creation_wrong_passphrase_and_weak_passphrase 
+(test_lifecycle.KeyLifecycleTests.test_key_creation_wrong_passphrase_and_weak_passphrase) ... ok
+test_key_loss_and_destroyed_keystore_unrecoverable 
+(test_lifecycle.KeyLifecycleTests.test_key_loss_and_destroyed_keystore_unrecoverable) ... ok
+test_key_recovery_rotates_recovery_code_and_unlocks_vault 
+(test_lifecycle.KeyLifecycleTests.test_key_recovery_rotates_recovery_code_and_unlocks_vault) ... ok
+test_key_rotation_reencrypts_and_retires_old_key 
+(test_lifecycle.KeyLifecycleTests.test_key_rotation_reencrypts_and_retires_old_key) ... ok
+test_recoverable_errors_backup_and_durable_restart_http 
+(test_lifecycle.RecoverableInterfaceHTTPTests.test_recoverable_errors_backup_and_durable_restart_http) ... ok
+test_backup_verify_tamper_restore_and_expiry 
+(test_lifecycle.RetentionBackupWithdrawalTests.test_backup_verify_tamper_restore_and_expiry) ... ok
+test_retention_purge_expired_cascades 
+(test_lifecycle.RetentionBackupWithdrawalTests.test_retention_purge_expired_cascades) ... ok
+test_withdrawal_purges_active_single_owner_backup_and_keystore 
+(test_lifecycle.RetentionBackupWithdrawalTests.test_withdrawal_purges_active_single_owner_backup_and_keystore) ... ok
+test_withdrawal_purges_owner_from_multi_owner_backup_preserving_other_owner (test_lifecycle.RetentionBackupWithdrawalTe
+sts.test_withdrawal_purges_owner_from_multi_owner_backup_preserving_other_owner) ... ok
+test_unsupported_future_schema_version_fails_closed 
+(test_lifecycle.SchemaMigrationTests.test_unsupported_future_schema_version_fails_closed) ... ok
+test_v1_to_v2_migration_preserves_sources_and_invalidates_derived 
+(test_lifecycle.SchemaMigrationTests.test_v1_to_v2_migration_preserves_sources_and_invalidates_derived) ... ok
+test_authorized_id_schema (test_live.LiveTests.test_authorized_id_schema) ... ok
+test_changed_model (test_live.LiveTests.test_changed_model) ... ok
+test_no_fallback (test_live.LiveTests.test_no_fallback) ... ok
+test_success (test_live.LiveTests.test_success) ... ok
+test_truncation (test_live.LiveTests.test_truncation) ... ok
+test_encrypted_manifest_and_correction (test_pipeline.PipelineTests.test_encrypted_manifest_and_correction) ... ok
+test_generated_claim_graph_uses_actual_output 
+(test_pipeline.PipelineTests.test_generated_claim_graph_uses_actual_output) ... ok
+test_generation_error_clears_previous_provenance 
+(test_pipeline.PipelineTests.test_generation_error_clears_previous_provenance) ... ok
+test_h1_and_h2_prompt_contract (test_pipeline.PipelineTests.test_h1_and_h2_prompt_contract) ... ok
+test_malformed_rows_are_quarantined (test_pipeline.PipelineTests.test_malformed_rows_are_quarantined) ... ok
+test_revision_invalidates_approval_and_uses_new_reference 
+(test_pipeline.PipelineTests.test_revision_invalidates_approval_and_uses_new_reference) ... ok
+test_stale_source_rejected_at_approval (test_pipeline.PipelineTests.test_stale_source_rejected_at_approval) ... ok
+test_counts (test_rehearsal.RehearsalTests.test_counts) ... ok
+test_duplicate (test_rehearsal.RehearsalTests.test_duplicate) ... ok
+test_negative_index (test_rehearsal.RehearsalTests.test_negative_index) ... ok
+test_no_story_text (test_rehearsal.RehearsalTests.test_no_story_text) ... ok
+test_reconcile (test_rehearsal.RehearsalTests.test_reconcile) ... ok
+test_review_clock (test_rehearsal.RehearsalTests.test_review_clock) ... ok
+test_wrong_assignment (test_rehearsal.RehearsalTests.test_wrong_assignment) ... ok
+test_ai_revocation (test_secure.TestSecure.test_ai_revocation) ... ok
+test_default_deny (test_secure.TestSecure.test_default_deny) ... ok
+test_full (test_secure.TestSecure.test_full) ... ok
+test_metrics_revocation (test_secure.TestSecure.test_metrics_revocation) ... ok
+test_remove (test_secure.TestSecure.test_remove) ... ok
+test_revocation_cascade_metrics (test_secure.TestSecure.test_revocation_cascade_metrics) ... ok
+test_schema (test_secure.TestSecure.test_schema) ... ok
+test_source_change (test_secure.TestSecure.test_source_change) ... ok
+test_withdraw (test_secure.TestSecure.test_withdraw) ... ok
+test_http (test_secure.TestSecureHTTP.test_http) ... ok
+test_bad (test_study.Tests.test_bad) ... ok
+test_both (test_study.Tests.test_both) ... ok
+test_correction (test_study.Tests.test_correction) ... ok
+test_defer (test_study.Tests.test_defer) ... ok
+test_delete (test_study.Tests.test_delete) ... ok
+test_empty (test_study.Tests.test_empty) ... ok
+test_prompt (test_study.Tests.test_prompt) ... ok
+test_scope (test_study.Tests.test_scope) ... ok
+test_cascade (test_vault.Tests.test_cascade) ... ok
+test_ciphertext (test_vault.Tests.test_ciphertext) ... ok
+test_cross_owner (test_vault.Tests.test_cross_owner) ... ok
+test_default_deny (test_vault.Tests.test_default_deny) ... ok
+test_grant_revoke (test_vault.Tests.test_grant_revoke) ... ok
+test_metrics (test_vault.Tests.test_metrics) ... ok
+test_optional_independent (test_vault.Tests.test_optional_independent) ... ok
+test_participation_revoke (test_vault.Tests.test_participation_revoke) ... ok
+test_persistence (test_vault.Tests.test_persistence) ... ok
+test_provenance (test_vault.Tests.test_provenance) ... ok
+test_purpose_scope (test_vault.Tests.test_purpose_scope) ... ok
+test_synthetic_only (test_vault.Tests.test_synthetic_only) ... ok
+test_tamper (test_vault.Tests.test_tamper) ... ok
+test_withdraw (test_vault.Tests.test_withdraw) ... ok
+
+======================================================================
+ERROR: test_prompt_instructions_clarify_modality_without_weakening_rules 
+(test_challenges.ModelChallengeTests.test_prompt_instructions_clarify_modality_without_weakening_rules)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ARMEIN~1.LAN\AppData\Local\Temp\tmpg5r6taz9\experimental_app\test_challenges.py", line 36, in 
+test_prompt_instructions_clarify_modality_without_weakening_rules
+    text = prompt(SAMPLE_RECORDS, [], method)
+  File "C:\Users\ARMEIN~1.LAN\AppData\Local\Temp\tmpg5r6taz9\experimental_app\engine.py", line 61, in prompt
+    if H:payload['role_plan']=[{'id':r['id'],'role':r['role']} for r in plan(records)]
+                                                                        ~~~~^^^^^^^^^
+  File "C:\Users\ARMEIN~1.LAN\AppData\Local\Temp\tmpg5r6taz9\experimental_app\engine.py", line 49, in plan
+    candidates=sorted(records,key=lambda r:(r['time']['earliest'] or '',r['id']))
+  File "C:\Users\ARMEIN~1.LAN\AppData\Local\Temp\tmpg5r6taz9\experimental_app\engine.py", line 49, in <lambda>
+    candidates=sorted(records,key=lambda r:(r['time']['earliest'] or '',r['id']))
+                                            ~^^^^^^^^
+KeyError: 'time'
+
+----------------------------------------------------------------------
+Ran 76 tests in 9.679s
+
+FAILED (errors=1)
+=== lseb_v02 ===
+test_all_14_scenarios_present_and_no_leakage_in_authorized 
+(test_lseb_v02.LSEBv02Tests.test_all_14_scenarios_present_and_no_leakage_in_authorized) ... ok
+test_deterministic_reproducible_write_and_checksums 
+(test_lseb_v02.LSEBv02Tests.test_deterministic_reproducible_write_and_checksums) ... ok
+test_disjoint_persons_domains_and_templates_across_splits 
+(test_lseb_v02.LSEBv02Tests.test_disjoint_persons_domains_and_templates_across_splits) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.279s
+
+OK
+=== study_a ===
+test_agreement_and_factorial_scoring_with_failure_sensitivity 
+(test_study_a.StudyAScorerTests.test_agreement_and_factorial_scoring_with_failure_sensitivity) ... ok
+test_blinding_rejects_leaked_method_column (test_study_a.StudyAScorerTests.test_blinding_rejects_leaked_method_column) 
+... ok
+test_kappa_metrics (test_study_a.StudyAScorerTests.test_kappa_metrics) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.004s
+
+OK
+Failed suites: experimental_app

@@ -8,10 +8,33 @@ MODEL=os.getenv('MYGRACE_MODEL',''); MODE='ollama' if MODEL else 'fixture'
 def esc(x):return html.escape(str(x),quote=True)
 def form(action,body):return f'<form method="post"><input type="hidden" name="token" value="{TOKEN}"><input type="hidden" name="action" value="{action}">{body}</form>'
 def select(name,options):return '<select name="'+name+'">'+''.join(f'<option value="{esc(v)}">{esc(t)}</option>' for v,t in options)+'</select>'
-def button(t):return '<button>'+t+'</button>'
+def button(t):return '<button type="submit">'+t+'</button>'
+def shell(title,body):
+ return (
+  '<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
+  f'<title>{esc(title)}</title>'
+  '<style>'
+  'body{font:20px/1.6 system-ui,sans-serif;background:#f5f6f2;color:#162623;max-width:840px;margin:auto;padding:22px;box-sizing:border-box;width:100%}'
+  'h1{color:#125447;font-size:32px;line-height:1.25}small{font-size:18px;color:#2c423d}'
+  'h2{font-size:24px;margin-top:32px;color:#162623}label{display:block;margin:14px 0;font-weight:500}'
+  'input,textarea,select,button{font:inherit;padding:12px;border:2px solid #4e6961;border-radius:8px;max-width:100%;box-sizing:border-box;color:#162623;background:#ffffff}'
+  'textarea{width:100%;min-height:96px;display:block}input,select,button{min-height:48px}input,select{display:block;width:100%}'
+  'button{background:#125447;color:#ffffff;border-color:#0e4338;margin:8px 0;cursor:pointer;font-weight:600}'
+  'button:hover{background:#0d4036}'
+  'button:focus,a:focus,input:focus,textarea:focus,select:focus,summary:focus{outline:3px solid #764600;outline-offset:3px}'
+  '.card,form{background:#ffffff;padding:18px;border-radius:10px;margin:14px 0;border:1px solid #cdd6d2;overflow-wrap:anywhere}'
+  '.notice{background:#fff0cc;color:#2b1e00;border-left:5px solid #8a5600;padding:14px;border-radius:8px}'
+  '.alert{background:#fde8e8;color:#4a0d0d;border-left:5px solid #9b1c1c;padding:14px;border-radius:8px}'
+  'pre{white-space:pre-wrap;overflow-wrap:anywhere}a{color:#125447;font-weight:600}'
+  '.skip{display:inline-block;padding:12px 14px;min-height:48px;box-sizing:border-box}'
+  '@media(max-width:480px){body{padding:12px}form,.card{padding:12px}button{width:100%}h1 small{display:block}}'
+  '</style></head><body>'
+  '<a class="skip" href="#main">Langsung ke isi</a>'
+  '<main id="main" tabindex="-1">'+body+'</main></body></html>'
+ )
 def page(error=''):
- s=state;out='<h1>MyGRACE <small>Laboratorium interaksi</small></h1><p class="notice">Hanya data fiktif. Tidak untuk penelitian manusia. Backend: '+esc(MODE)+' · Tidak ada publikasi.</p>'
- if error:out+='<p role="alert" class="notice">'+esc(error)+'</p>'
+ s=state;out='<h1>MyGRACE <small>Laboratorium interaksi</small></h1><p class="notice" role="status" aria-live="polite">Hanya data fiktif. Tidak untuk penelitian manusia. Backend: '+esc(MODE)+' · Tidak ada publikasi.</p>'
+ if error:out+='<p role="alert" aria-live="assertive" class="alert">'+esc(error)+'</p>'
  if not s:out+= '<h2>1. Persiapan sesi</h2>'+form('start','<label>Kode sintetis <input name="pid" value="SYN-001" required></label><label>Periode '+select('period',[('1','1'),('2','2')])+'</label><label>Kondisi '+select('condition',[('H1','H1'),('H2','H2')])+'</label><label>Set pengalaman '+select('topic',[('X','X'),('Y','Y')])+'</label>'+button('Mulai sesi sintetis'))
  else:
   out+='<p>Sesi sintetis: '+esc(s.meta['participant_id'])+' · Periode '+esc(s.meta['period'])+'</p>'
@@ -19,7 +42,7 @@ def page(error=''):
    out+='<h2>2. Catatan kehidupan</h2>'+form('add','<label>Pengalaman fiktif <textarea name="text" required maxlength="1200"></textarea></label><label>Jenis '+select('kind',[('reported_fact','Kejadian'),('subjective_experience','Perasaan'),('personal_meaning','Makna pribadi'),('intention','Rencana')])+'</label><label>Tanggal (opsional) <input type="date" name="date"></label>'+button('Tambah catatan'))
    for e in s.current_events():out+='<div class="card"><p>'+esc(e['assertions'][0]['text'])+'</p>'+form('correct','<input type="hidden" name="event_id" value="'+esc(e['event_id'])+'"><label>Koreksi catatan sumber <textarea name="text" required maxlength="1200">'+esc(e['assertions'][0]['text'])+'</textarea></label>'+button('Simpan koreksi sumber'))+'</div>'
    out+=form('generate',button('Buat draf kisah'))+'<h2>3. Periksa kisah</h2>'
-   if s.failure in FAILURE_MESSAGES:out+='<p role="alert" class="notice">'+esc(FAILURE_MESSAGES[s.failure])+'</p>'
+   if s.failure in FAILURE_MESSAGES:out+='<p role="alert" aria-live="assertive" class="alert">'+esc(FAILURE_MESSAGES[s.failure])+'</p>'
    if s.context_info:
     out+='<p>Semua kalimat harus diperiksa sebelum persetujuan. '+('Kalimat yang memerlukan perhatian ditampilkan lebih dahulu.' if s.meta['condition']=='H2' else 'Kalimat ditampilkan sesuai urutan draf.')+'</p>'
     if s.context_info.get('roles'):out+='<details><summary>Kandidat peran perjalanan (belum dikonfirmasi)</summary><pre>'+esc(json.dumps(s.context_info['roles'],ensure_ascii=False,indent=2))+'</pre></details>'
@@ -33,7 +56,7 @@ def page(error=''):
    out+='<h2>5. Pengalaman interaksi</h2>'+form('finish',''.join('<label>'+esc(q)+select(k,[('','Lewati')]+[(str(i),str(i)) for i in range(1,6)])+'</label>' for k,q in QUESTIONS.items())+'<label>Alasan berhenti / tidak menyetujui <input name="reason"></label><label>Bantuan fasilitator <input name="assistance"></label>'+button('Akhiri sesi'))+form('remove',button('Hapus seluruh catatan dan draf'))
   else:out+='<h2>Sesi ditutup</h2><p>Ekspor hanya metrik sesi, tanpa teks kisah. Data fixture bukan data penelitian manusia.</p><a href="/export">Unduh CSV sintetis</a>'
   out+=form('reset',button('Hapus sesi dari memori / mulai ulang'))
- return '<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MyGRACE Lab</title><style>body{font:20px/1.55 system-ui,sans-serif;background:#f5f6f2;color:#20332f;max-width:840px;margin:auto;padding:22px}h1{color:#176758}small{font-size:16px}h2{font-size:24px;margin-top:32px}label{display:block;margin:14px 0}input,textarea,select,button{font:inherit;padding:10px;border:1px solid #78938a;border-radius:8px;max-width:100%;box-sizing:border-box}textarea{width:100%;min-height:90px;display:block}input,select,button{min-height:48px}input,select{display:block;width:100%}button{background:#176758;color:white;margin:8px 0;cursor:pointer}button:focus,a:focus,input:focus,textarea:focus,select:focus{outline:3px solid #764600;outline-offset:3px}.card,form{background:white;padding:16px;border-radius:10px;margin:12px 0}.notice{background:#ffedcc;padding:14px;border-radius:8px}pre{white-space:pre-wrap;overflow-wrap:anywhere}a{color:#176758}.skip{display:inline-block;padding:10px}.card{overflow-wrap:anywhere}body{box-sizing:border-box;width:100%} @media(max-width:480px){body{padding:12px}form,.card{padding:12px}button{width:100%}h1 small{display:block}}</style></head><body><a class="skip" href="#main">Langsung ke isi</a><main id="main" tabindex="-1">'+out+'</main></body></html>'
+ return shell('MyGRACE Lab',out)
 class Handler(BaseHTTPRequestHandler):
  def log_message(self,*args):pass
  def send(self,text,typ='text/html; charset=utf-8',status=200):

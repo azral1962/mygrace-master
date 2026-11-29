@@ -1,0 +1,61 @@
+{
+  "as_of": "2026-11-29T00:00:00+00:00",
+  "assertion_records": 7506,
+  "authorized_assertions": 7302,
+  "benchmark": "lseb-v0.2",
+  "domains_by_split": {
+    "dev": [
+      "kuliner_tradisional",
+      "kerajinan_kayu",
+      "olahraga_jalan"
+    ],
+    "test": [
+      "arsip_keluarga",
+      "bahasa_daerah",
+      "relawan_kesehatan"
+    ],
+    "train": [
+      "pendidikan",
+      "lingkungan",
+      "seni_musik"
+    ]
+  },
+  "event_records": 3753,
+  "journeys": 360,
+  "persons": 120,
+  "rights": "synthetic_generated_no_third_party_copyright_no_human_records",
+  "scenarios": {
+    "canceled": 26,
+    "complete": 26,
+    "conflict_revision": 26,
+    "failed": 26,
+    "identity_stability": 25,
+    "late_report": 26,
+    "missing_mentor": 26,
+    "mixed": 25,
+    "ongoing": 26,
+    "postponed": 26,
+    "privacy": 25,
+    "revised_goal": 26,
+    "uncertain_time": 26,
+    "unconfirmed_meaning": 25
+  },
+  "seed": 2026,
+  "sha256": {
+    "authorized.jsonl": "ec7cd120af53a4688dec3e89086240d435c01afa2856324bc49eef73d24986f3",
+    "observations.jsonl": "8b9cdb851bf5b963ecffcdfc3d5dcc1f5a69f59754ab2d8bb5132fa370313041",
+    "persons.jsonl": "ac157e4dda91f04e025cab64400dbb53091d2e5c9e817f20fbc01eddc0436d2a",
+    "reference.jsonl": "a5c603f289cd756e4adce94f948cd1b919372e32e63835850d3bb71d8a7643ea"
+  },
+  "splits": {
+    "dev": 90,
+    "test": 90,
+    "train": 180
+  },
+  "template_families_by_split": {
+    "dev": "family_B_dev",
+    "test": "family_C_test_heldout",
+    "train": "family_A_train"
+  },
+  "unique_events": 3727
+}

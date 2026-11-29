@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.9.1 — P2 hardening & v0.10.0 independent benchmark prep (2026-11-29)
+- Unify all `secure_app.py` and `app.py` views under an accessible HTML5 shell (`lang="id"`, skip link, `20px/1.6` typography, `>=48px` controls, explicit labels on consent dropdowns, high-contrast focus/alert styling) and add automated Playwright WCAG/ergonomics pre-assessment (`scripts/accessibility_audit.py`) plus `test_accessibility.py`.
+- Clarify modality-matching prompt instructions in `apps/experimental_app/engine.py` without weakening review, and retain v0.8.0 malformed/modality/semantic failures as a permanent regression challenge suite (`model_challenges.py`, `test_challenges.py`).
+- Add template-disjoint synthetic benchmark `datasets/synthetic/lseb_v02/` (120 persons / 360 journeys across strictly disjoint `train`/`dev`/`test` persons, domains, and phrasing families) with explicit `PROVENANCE_AND_RIGHTS.md` and `test_lseb_v02.py`.
+- Freeze Study A annotation rubric (`research/paper01/study_a/annotation_rubric_v1.md`) and add blinded Cohen's kappa / quadratic weighted kappa / person-clustered factorial scorer (`score_annotations.py`, `test_study_a.py`).
+- Expand `scripts/verify.py` to test all 4 isolated suites (160 tests passed) and record v0.9.1 regression, smoke, accessibility, and headless Chrome evidence.
+
 ## v0.9.0 — durable local storage and operational lifecycle (2026-11-29)
 - Add durable owner-bound vault sessions (`sessions` table + encrypted `session` checkpoints) that reopen across restarts without implicit consent and validate allocation/integrity.
 - Add local envelope keystore (`keystore.py`) with owner binding, `scrypt`-wrapped passphrase and recovery-code slots, recovery-code rotation, crash-safe two-phase DEK rotation, and explicit key-loss/destruction behavior.

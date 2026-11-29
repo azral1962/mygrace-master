@@ -149,10 +149,11 @@ def main():
                             for width in (320, 390, 1280):
                                 page.set_viewport_size({'width': width, 'height': 900})
                                 data = page.evaluate(AUDIT_JS)
-                                # Verify first keyboard Tab hits the skip link
-                                page.evaluate('document.activeElement && document.activeElement.blur()')
+                                # Reset sequential focus to top of body, then verify first Tab hits skip link
+                                page.evaluate('document.body.setAttribute("tabindex", "-1"); document.body.focus();')
                                 page.keyboard.press('Tab')
                                 first_focus = page.evaluate('document.activeElement ? document.activeElement.textContent.trim() : ""')
+                                page.evaluate('document.body.removeAttribute("tabindex");')
                                 data['firstTabFocus'] = first_focus
                                 state_res[str(width)] = data
 

@@ -1,16 +1,17 @@
-# MyGRACE — Master Research Repository v0.9.0
+# MyGRACE — Master Research Repository v0.9.1
 
-Private-first research consolidation; synthetic data only. This release adds durable owner-bound local storage, envelope key lifecycle/recovery/rotation, transactional controller-vault writes, schema v2 migrations, backup/retention/withdrawal lifecycle, and recoverable failure handling on top of the v0.8.0 integrated local-model workflow. It is an engineering release, not scientific validation. Local Git history is initialized; no GitHub upload has occurred. See `docs/v0.9.0-storage-lifecycle.md`, `docs/v0.8.0-integration.md`, `docs/phase1-baseline.md`, and `docs/development-backlog.md`.
+Private-first research consolidation; synthetic data only. Builds on v0.9.0 durable local storage and v0.8.0 integrated local-model generation with P2 accessibility & model-challenge hardening plus v0.10.0 independent benchmark (`lseb_v02`) and frozen Study A rubric preparation. Engineering release only, not scientific validation. Local Git history is initialized; no GitHub upload has occurred. See `docs/v0.9.1-p2-and-v010-prep.md`, `docs/v0.9.0-storage-lifecycle.md`, `docs/v0.8.0-integration.md`, and `docs/development-backlog.md`.
 
 ## Entry points
 
 | Area | Path | Source |
 |---|---|---|
 | Research Mini Lab and narrative core | `apps/research_minilab/` | 11C.5 |
-| Consent-aware Experimental App and vault | `apps/experimental_app/` | v0.9.0 durable storage & v0.8.0 local-model integration of 11D.3C.2 |
+| Consent-aware Experimental App and vault | `apps/experimental_app/` | v0.9.1 hardening & v0.9.0 durable storage |
 | Human protocol | `research/paper01/human_study/` | 11D.1 |
+| Study A rubric & blinded scorer | `research/paper01/study_a/` | v0.9.1 (v0.10.0 prep) |
 | Manuscript | `research/paper01/manuscript/` | v0.1/v0.2 |
-| LSEB | `datasets/synthetic/lseb_v01/` | 10B |
+| LSEB v0.1 (legacy) & v0.2 (template-disjoint) | `datasets/synthetic/lseb_v01/`, `lseb_v02/` | 10B / v0.9.1 |
 | Historical experiments | `archive/` | 29 source ZIPs (see INDEX.csv for actual inventory) |
 
 The two active applications retain independent flat-module snapshots because their `engine.py`, `analyze.py` and other modules are not guaranteed interchangeable. Do not merge imports or run root-level unittest discovery. No shared core package refactor has been performed. See `docs/architecture.md` and `docs/evidence.md`.

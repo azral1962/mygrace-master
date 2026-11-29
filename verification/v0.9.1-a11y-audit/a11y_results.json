@@ -1,0 +1,447 @@
+{
+  "synthetic_only": true,
+  "scope": "automated structural/contrast/keyboard pre-assessment; does not replace live 60+ user & screen-reader testing",
+  "states": {
+    "login": {
+      "320": {
+        "lang": "id",
+        "title": "MyGRACE — Akses lokal sintetis",
+        "hasMainLandmark": true,
+        "hasSkipLink": true,
+        "h1Count": 1,
+        "skippedHeading": false,
+        "overflow": false,
+        "bodyFontPx": 20,
+        "bodyLineHeight": 1.6,
+        "unlabeledControls": 0,
+        "minButtonHeight": 60,
+        "minControlHeight": 60,
+        "contrastSamples": [
+          {
+            "selector": "body",
+            "ratio": 14.49
+          },
+          {
+            "selector": "h1",
+            "ratio": 8.11
+          },
+          {
+            "selector": "button",
+            "ratio": 8.81
+          },
+          {
+            "selector": ".notice",
+            "ratio": 14.43
+          }
+        ],
+        "minContrast": 8.11,
+        "alertCount": 0,
+        "firstTabFocus": "Langsung ke isi"
+      },
+      "390": {
+        "lang": "id",
+        "title": "MyGRACE — Akses lokal sintetis",
+        "hasMainLandmark": true,
+        "hasSkipLink": true,
+        "h1Count": 1,
+        "skippedHeading": false,
+        "overflow": false,
+        "bodyFontPx": 20,
+        "bodyLineHeight": 1.6,
+        "unlabeledControls": 0,
+        "minButtonHeight": 60,
+        "minControlHeight": 60,
+        "contrastSamples": [
+          {
+            "selector": "body",
+            "ratio": 14.49
+          },
+          {
+            "selector": "h1",
+            "ratio": 8.11
+          },
+          {
+            "selector": "button",
+            "ratio": 8.81
+          },
+          {
+            "selector": ".notice",
+            "ratio": 14.43
+          }
+        ],
+        "minContrast": 8.11,
+        "alertCount": 0,
+        "firstTabFocus": "Langsung ke isi"
+      },
+      "1280": {
+        "lang": "id",
+        "title": "MyGRACE — Akses lokal sintetis",
+        "hasMainLandmark": true,
+        "hasSkipLink": true,
+        "h1Count": 1,
+        "skippedHeading": false,
+        "overflow": false,
+        "bodyFontPx": 20,
+        "bodyLineHeight": 1.6,
+        "unlabeledControls": 0,
+        "minButtonHeight": 60,
+        "minControlHeight": 60,
+        "contrastSamples": [
+          {
+            "selector": "body",
+            "ratio": 14.49
+          },
+          {
+            "selector": "h1",
+            "ratio": 8.11
+          },
+          {
+            "selector": "button",
+            "ratio": 8.81
+          },
+          {
+            "selector": ".notice",
+            "ratio": 14.43
+          }
+        ],
+        "minContrast": 8.11,
+        "alertCount": 0,
+        "firstTabFocus": "Langsung ke isi"
+      }
+    },
+    "consent_only": {
+      "320": {
+        "lang": "id",
+        "title": "MyGRACE — Izin sintetis",
+        "hasMainLandmark": true,
+        "hasSkipLink": true,
+        "h1Count": 1,
+        "skippedHeading": false,
+        "overflow": false,
+        "bodyFontPx": 20,
+        "bodyLineHeight": 1.6,
+        "unlabeledControls": 0,
+        "minButtonHeight": 60,
+        "minControlHeight": 57,
+        "contrastSamples": [
+          {
+            "selector": "body",
+            "ratio": 14.49
+          },
+          {
+            "selector": "h1",
+            "ratio": 8.11
+          },
+          {
+            "selector": "button",
+            "ratio": 8.81
+          },
+          {
+            "selector": ".notice",
+            "ratio": 14.43
+          }
+        ],
+        "minContrast": 8.11,
+        "alertCount": 0,
+        "firstTabFocus": "Langsung ke isi"
+      },
+      "390": {
+        "lang": "id",
+        "title": "MyGRACE — Izin sintetis",
+        "hasMainLandmark": true,
+        "hasSkipLink": true,
+        "h1Count": 1,
+        "skippedHeading": false,
+        "overflow": false,
+        "bodyFontPx": 20,
+        "bodyLineHeight": 1.6,
+        "unlabeledControls": 0,
+        "minButtonHeight": 60,
+        "minControlHeight": 57,
+        "contrastSamples": [
+          {
+            "selector": "body",
+            "ratio": 14.49
+          },
+          {
+            "selector": "h1",
+            "ratio": 8.11
+          },
+          {
+            "selector": "button",
+            "ratio": 8.81
+          },
+          {
+            "selector": ".notice",
+            "ratio": 14.43
+          }
+        ],
+        "minContrast": 8.11,
+        "alertCount": 0,
+        "firstTabFocus": "Langsung ke isi"
+      },
+      "1280": {
+        "lang": "id",
+        "title": "MyGRACE — Izin sintetis",
+        "hasMainLandmark": true,
+        "hasSkipLink": true,
+        "h1Count": 1,
+        "skippedHeading": false,
+        "overflow": false,
+        "bodyFontPx": 20,
+        "bodyLineHeight": 1.6,
+        "unlabeledControls": 0,
+        "minButtonHeight": 60,
+        "minControlHeight": 57,
+        "contrastSamples": [
+          {
+            "selector": "body",
+            "ratio": 14.49
+          },
+          {
+            "selector": "h1",
+            "ratio": 8.11
+          },
+          {
+            "selector": "button",
+            "ratio": 8.81
+          },
+          {
+            "selector": ".notice",
+            "ratio": 14.43
+          }
+        ],
+        "minContrast": 8.11,
+        "alertCount": 0,
+        "firstTabFocus": "Langsung ke isi"
+      }
+    },
+    "draft_review": {
+      "320": {
+        "lang": "id",
+        "title": "MyGRACE Lab",
+        "hasMainLandmark": true,
+        "hasSkipLink": true,
+        "h1Count": 1,
+        "skippedHeading": false,
+        "overflow": false,
+        "bodyFontPx": 20,
+        "bodyLineHeight": 1.6,
+        "unlabeledControls": 0,
+        "minButtonHeight": 60,
+        "minControlHeight": 57,
+        "contrastSamples": [
+          {
+            "selector": "body",
+            "ratio": 14.49
+          },
+          {
+            "selector": "h1",
+            "ratio": 8.11
+          },
+          {
+            "selector": "button",
+            "ratio": 8.81
+          },
+          {
+            "selector": ".notice",
+            "ratio": 14.43
+          }
+        ],
+        "minContrast": 8.11,
+        "alertCount": 0,
+        "firstTabFocus": "Langsung ke isi"
+      },
+      "390": {
+        "lang": "id",
+        "title": "MyGRACE Lab",
+        "hasMainLandmark": true,
+        "hasSkipLink": true,
+        "h1Count": 1,
+        "skippedHeading": false,
+        "overflow": false,
+        "bodyFontPx": 20,
+        "bodyLineHeight": 1.6,
+        "unlabeledControls": 0,
+        "minButtonHeight": 60,
+        "minControlHeight": 57,
+        "contrastSamples": [
+          {
+            "selector": "body",
+            "ratio": 14.49
+          },
+          {
+            "selector": "h1",
+            "ratio": 8.11
+          },
+          {
+            "selector": "button",
+            "ratio": 8.81
+          },
+          {
+            "selector": ".notice",
+            "ratio": 14.43
+          }
+        ],
+        "minContrast": 8.11,
+        "alertCount": 0,
+        "firstTabFocus": "Langsung ke isi"
+      },
+      "1280": {
+        "lang": "id",
+        "title": "MyGRACE Lab",
+        "hasMainLandmark": true,
+        "hasSkipLink": true,
+        "h1Count": 1,
+        "skippedHeading": false,
+        "overflow": false,
+        "bodyFontPx": 20,
+        "bodyLineHeight": 1.6,
+        "unlabeledControls": 0,
+        "minButtonHeight": 60,
+        "minControlHeight": 57,
+        "contrastSamples": [
+          {
+            "selector": "body",
+            "ratio": 14.49
+          },
+          {
+            "selector": "h1",
+            "ratio": 8.11
+          },
+          {
+            "selector": "button",
+            "ratio": 8.81
+          },
+          {
+            "selector": ".notice",
+            "ratio": 14.43
+          }
+        ],
+        "minContrast": 8.11,
+        "alertCount": 0,
+        "firstTabFocus": "Langsung ke isi"
+      }
+    },
+    "error_alert": {
+      "320": {
+        "lang": "id",
+        "title": "MyGRACE Lab",
+        "hasMainLandmark": true,
+        "hasSkipLink": true,
+        "h1Count": 1,
+        "skippedHeading": false,
+        "overflow": false,
+        "bodyFontPx": 20,
+        "bodyLineHeight": 1.6,
+        "unlabeledControls": 0,
+        "minButtonHeight": 60,
+        "minControlHeight": 57,
+        "contrastSamples": [
+          {
+            "selector": "body",
+            "ratio": 14.49
+          },
+          {
+            "selector": "h1",
+            "ratio": 8.11
+          },
+          {
+            "selector": "button",
+            "ratio": 8.81
+          },
+          {
+            "selector": ".notice",
+            "ratio": 14.43
+          },
+          {
+            "selector": ".alert",
+            "ratio": 13.2
+          }
+        ],
+        "minContrast": 8.11,
+        "alertCount": 1,
+        "firstTabFocus": "Langsung ke isi"
+      },
+      "390": {
+        "lang": "id",
+        "title": "MyGRACE Lab",
+        "hasMainLandmark": true,
+        "hasSkipLink": true,
+        "h1Count": 1,
+        "skippedHeading": false,
+        "overflow": false,
+        "bodyFontPx": 20,
+        "bodyLineHeight": 1.6,
+        "unlabeledControls": 0,
+        "minButtonHeight": 60,
+        "minControlHeight": 57,
+        "contrastSamples": [
+          {
+            "selector": "body",
+            "ratio": 14.49
+          },
+          {
+            "selector": "h1",
+            "ratio": 8.11
+          },
+          {
+            "selector": "button",
+            "ratio": 8.81
+          },
+          {
+            "selector": ".notice",
+            "ratio": 14.43
+          },
+          {
+            "selector": ".alert",
+            "ratio": 13.2
+          }
+        ],
+        "minContrast": 8.11,
+        "alertCount": 1,
+        "firstTabFocus": "Langsung ke isi"
+      },
+      "1280": {
+        "lang": "id",
+        "title": "MyGRACE Lab",
+        "hasMainLandmark": true,
+        "hasSkipLink": true,
+        "h1Count": 1,
+        "skippedHeading": false,
+        "overflow": false,
+        "bodyFontPx": 20,
+        "bodyLineHeight": 1.6,
+        "unlabeledControls": 0,
+        "minButtonHeight": 60,
+        "minControlHeight": 57,
+        "contrastSamples": [
+          {
+            "selector": "body",
+            "ratio": 14.49
+          },
+          {
+            "selector": "h1",
+            "ratio": 8.11
+          },
+          {
+            "selector": "button",
+            "ratio": 8.81
+          },
+          {
+            "selector": ".notice",
+            "ratio": 14.43
+          },
+          {
+            "selector": ".alert",
+            "ratio": 13.2
+          }
+        ],
+        "minContrast": 8.11,
+        "alertCount": 1,
+        "firstTabFocus": "Langsung ke isi"
+      }
+    }
+  },
+  "status": "passed"
+}

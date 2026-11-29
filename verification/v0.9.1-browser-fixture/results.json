@@ -1,0 +1,159 @@
+{
+  "synthetic_only": true,
+  "actual_model_requested": false,
+  "model": null,
+  "checks": [
+    "unauthenticated export denied",
+    "consent controls grant access to event entry",
+    "draft contains reviewable claims",
+    "authorized generation provenance available",
+    "backend identity matches requested mode",
+    "mobile page has no horizontal overflow",
+    "draft has a claim with valid source references",
+    "deferred claim blocks approval",
+    "private version approved after review",
+    "source correction removes stale draft and approval",
+    "stale provenance unavailable",
+    "draft contains reviewable claims",
+    "corrected version can be approved",
+    "session can finish without optional survey answers",
+    "metrics export excludes narrative text",
+    "withdrawal invalidates access"
+  ],
+  "request_origins": [
+    {
+      "method": "GET",
+      "origin": null
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:60668"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:60668"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:60668"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:60668"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:60668"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:60668"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:60668"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:60668"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:60668"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:60668"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:60668"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:60668"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:60668"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:60668"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:60668"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:60668"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:60668"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:60668"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:60668"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:60668"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:60668"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:60668"
+    }
+  ],
+  "manifest": {
+    "schema": "mygrace-generation-v1",
+    "application_version": "0.9.0",
+    "condition": "H2",
+    "method": "F111",
+    "review_policy": "prioritized_full_review",
+    "source_sha256": "3ee4caf062fca252d26dcdd5ba724698c5f904c9a4523590da0ff68158e13799",
+    "records_sha256": "3b6b1779252c2deba963f4fdb9ffa89c9aec23a04f442f6fd92417832ba62412",
+    "prompt_sha256": "b6ab5e1b636bffa21ba166c27d566c1156459f271828cdefca0a0eb39a4d7e79",
+    "output_sha256": "a46aef4112eb6b9119902c17c240e6627689a9634221987638272543520cd5d4",
+    "context": {
+      "owner": "SYN-BROWSER",
+      "journey": "J1",
+      "audience": "private",
+      "as_of": "2026-11-29T05:36:00.108863+00:00",
+      "policy_at": "2026-11-29T05:36:00.108863+00:00"
+    },
+    "code_sha256": {
+      "pipeline.py": "cf43640f1073d160839d72aad6ffb9a1a2a6d9d7963367622eae512c20f301f8",
+      "study.py": "553cfc1fc4906c09b64f372d28c2ba6dce4300e24dd19b37483dc75dfda236ad",
+      "secure_study.py": "d1f8d7f9b94d2d8ab6d46033594db113fc0e367e7155c2e7f3d903be39d0824b",
+      "secure_app.py": "c9bce95be02af0eff669ee0ac9c3a2650163764ead8d412e76eb6c9d244d0375",
+      "app.py": "c7b22f4d94b6717066aefe5d7dab0c468ee0c2e462ac8987a03f7edf4aedcf29",
+      "live.py": "33c48d9cc5f1ea48fde17653c4c206ff226ee0ce3f2beb0f14907a4aee2199fb",
+      "engine.py": "5ca5d0e7e135bcfd0a1cae4162d68d3bf14b69937d8fda9370792e12a48736dd",
+      "model.py": "efcce9d01fa992616c6e6bdd39e43d57711adc163344bd1c483479b328a2cd7c",
+      "threegraph.py": "48711fd22c897dbff0e7996671b0891252caaed3ce9aa2325c4b8ba34f7ae6ee",
+      "contextual.py": "0e1291d5ce7b695c0fe253bd02615a6dc2da809bdb488f8976e3913a860230a8",
+      "roles.py": "9f174dcc1b337dcc61ec40dc6ac654bf76d8a63620488f3129df20ecfc44e6d4",
+      "vault.py": "55eb0ed8899ed684dfb25cce8ad0e3907babbdcc3f0a4a17fd5e55266d9fcd5f",
+      "keystore.py": "847ab144494019776648365525b0ad9d80c4f2202676f1e9cce8376b2ac63636",
+      "lifecycle.py": "9943504ddc46cbbc43f6cd4c719a61333492dceb02426dca78477323ed919c57"
+    },
+    "backend": {
+      "backend": "fixture",
+      "actual_llm": false
+    },
+    "actual_llm": false
+  },
+  "initial_claim_count": 3,
+  "initial_quarantined_count": 0,
+  "status": "passed"
+}

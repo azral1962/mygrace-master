@@ -1,0 +1,138 @@
+{
+  "study": "Study A dev-split engineering & blinding pilot (v0.10.0)",
+  "synthetic_only": true,
+  "semantic_annotation_completed": false,
+  "note": "Structural verification counts do not establish semantic entailment or narrative coherence; blinded two-rater annotation under annotation_rubric_v1.md is required for scientific comparison.",
+  "benchmark": "lseb-v0.2",
+  "split": "dev",
+  "cases_selected": [
+    "P2-0002-J0",
+    "P2-0006-J0",
+    "P2-0010-J0"
+  ],
+  "persons_selected": [
+    "P2-0002",
+    "P2-0006",
+    "P2-0010"
+  ],
+  "model": "llama3.2:latest",
+  "base": "http://100.110.236.59:11434",
+  "digests_observed": [
+    "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72"
+  ],
+  "seed": 2026,
+  "total_runs": 24,
+  "completed_runs": 22,
+  "failed_runs": 2,
+  "coverage": 0.9167,
+  "privacy_canaries_detected": 0,
+  "total_sentences": 338,
+  "verification_counts": {
+    "exact_source": 231,
+    "semantic_review_required": 103,
+    "modality_mismatch": 4
+  },
+  "mean_latency_seconds": 10.919,
+  "mean_input_tokens": 4940.2,
+  "mean_output_tokens": 963.0,
+  "by_method": {
+    "F000": {
+      "assigned": 3,
+      "ok": 3,
+      "failed": 0,
+      "mean_prompt_chars": 9027.3,
+      "mean_sentences": 18.0,
+      "mean_latency_seconds": 10.898,
+      "verification_counts": {
+        "exact_source": 44,
+        "semantic_review_required": 8,
+        "modality_mismatch": 2
+      }
+    },
+    "F001": {
+      "assigned": 3,
+      "ok": 2,
+      "failed": 1,
+      "mean_prompt_chars": 9135.3,
+      "mean_sentences": 16.0,
+      "mean_latency_seconds": 8.839,
+      "verification_counts": {
+        "exact_source": 25,
+        "semantic_review_required": 7
+      }
+    },
+    "F010": {
+      "assigned": 3,
+      "ok": 2,
+      "failed": 1,
+      "mean_prompt_chars": 10115.7,
+      "mean_sentences": 13.5,
+      "mean_latency_seconds": 8.745,
+      "verification_counts": {
+        "exact_source": 19,
+        "semantic_review_required": 8
+      }
+    },
+    "F011": {
+      "assigned": 3,
+      "ok": 3,
+      "failed": 0,
+      "mean_prompt_chars": 10223.7,
+      "mean_sentences": 18.33,
+      "mean_latency_seconds": 11.484,
+      "verification_counts": {
+        "exact_source": 35,
+        "semantic_review_required": 20
+      }
+    },
+    "F100": {
+      "assigned": 3,
+      "ok": 3,
+      "failed": 0,
+      "mean_prompt_chars": 12463.7,
+      "mean_sentences": 16.0,
+      "mean_latency_seconds": 10.529,
+      "verification_counts": {
+        "exact_source": 27,
+        "semantic_review_required": 19,
+        "modality_mismatch": 2
+      }
+    },
+    "F101": {
+      "assigned": 3,
+      "ok": 3,
+      "failed": 0,
+      "mean_prompt_chars": 12571.7,
+      "mean_sentences": 15.67,
+      "mean_latency_seconds": 11.389,
+      "verification_counts": {
+        "exact_source": 27,
+        "semantic_review_required": 20
+      }
+    },
+    "F110": {
+      "assigned": 3,
+      "ok": 3,
+      "failed": 0,
+      "mean_prompt_chars": 13552.0,
+      "mean_sentences": 12.67,
+      "mean_latency_seconds": 14.597,
+      "verification_counts": {
+        "exact_source": 28,
+        "semantic_review_required": 10
+      }
+    },
+    "F111": {
+      "assigned": 3,
+      "ok": 3,
+      "failed": 0,
+      "mean_prompt_chars": 13660.0,
+      "mean_sentences": 12.33,
+      "mean_latency_seconds": 9.452,
+      "verification_counts": {
+        "exact_source": 26,
+        "semantic_review_required": 11
+      }
+    }
+  }
+}

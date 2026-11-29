@@ -1,0 +1,95 @@
+{
+  "synthetic_only": true,
+  "actual_model_requested": true,
+  "model": "llama3.2:latest",
+  "checks": [
+    "unauthenticated export denied",
+    "consent controls grant access to event entry",
+    "draft contains reviewable claims",
+    "authorized generation provenance available",
+    "backend identity matches requested mode",
+    "mobile page has no horizontal overflow"
+  ],
+  "request_origins": [
+    {
+      "method": "GET",
+      "origin": null
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:55952"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:55952"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:55952"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:55952"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:55952"
+    },
+    {
+      "method": "POST",
+      "origin": "http://127.0.0.1:55952"
+    }
+  ],
+  "manifest": {
+    "schema": "mygrace-generation-v1",
+    "application_version": "0.8.0",
+    "condition": "H2",
+    "method": "F111",
+    "review_policy": "prioritized_full_review",
+    "source_sha256": "3385427d1adff78343ed793a2065f4d38c7df710b859257a0cde863173bd9578",
+    "records_sha256": "7b49f03c65a9ad250b81523905d60461b93ba47b453c5f1c8090f833c51a6c19",
+    "prompt_sha256": "ce10bdb925772dd2a232e7c180c1548032afc9ba1837b9fbe3e67d885f42c0a4",
+    "output_sha256": "e6dae0d1bfc62a0fd67e32eba93eae64cedb5b062c27be2c71ed7828061f5754",
+    "context": {
+      "owner": "SYN-BROWSER",
+      "journey": "J1",
+      "audience": "private",
+      "as_of": "2026-11-29T00:14:56.458007+00:00",
+      "policy_at": "2026-11-29T00:14:56.458007+00:00"
+    },
+    "code_sha256": {
+      "pipeline.py": "f73fb8db3ddc7098aaa4621ee65622f32f76110cf96484661d2c970c27084a36",
+      "study.py": "baaeb611785d2c7996afa644296f09d8a5b5c0ef1c4decdc8bcb34625aafaa99",
+      "secure_study.py": "65e56c2bd60ceaef8845cc477a9c2f0c0b2db458e1fd6f80d491c6280568cc30",
+      "secure_app.py": "2989211b8b29bf84811308fb98a65a6961101c48db4fa0342f0e3c77bc681d0b",
+      "app.py": "076b9f4112addc27baf39e0b0c9dd28733bb4535cff0e0ec980bd895f40c6540",
+      "live.py": "3f6e62825e7b87ad17184b4c33c90eabada3bb7c0bf8910be61f749192b1a4d1",
+      "engine.py": "261fc4e68f3daefef21eb25081b2b28c9ec8ea769eed92a7e369ab7bd298fe23",
+      "model.py": "efcce9d01fa992616c6e6bdd39e43d57711adc163344bd1c483479b328a2cd7c",
+      "threegraph.py": "48711fd22c897dbff0e7996671b0891252caaed3ce9aa2325c4b8ba34f7ae6ee",
+      "contextual.py": "0e1291d5ce7b695c0fe253bd02615a6dc2da809bdb488f8976e3913a860230a8",
+      "roles.py": "9f174dcc1b337dcc61ec40dc6ac654bf76d8a63620488f3129df20ecfc44e6d4"
+    },
+    "backend": {
+      "backend": "ollama",
+      "actual_llm": true,
+      "model": "llama3.2:latest",
+      "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "num_ctx": 8192,
+      "seed": 1729,
+      "temperature": 0,
+      "num_predict": 1800,
+      "output_contract": "mygrace-sentences-v2-authorized-ids",
+      "output_schema_sha256": "cbc65d7369ecceb2cc4166a77468fcedf7b3981e1a55203bf82145e8c6b66a2c",
+      "latency": 7.409198900015326,
+      "input_tokens": 429,
+      "output_tokens": 118,
+      "done_reason": "stop",
+      "base": "http://127.0.0.1:11434"
+    },
+    "actual_llm": true
+  },
+  "page_text_at_failure": "Langsung ke isi\nMyGRACE Laboratorium interaksi\n\nHanya data fiktif. Tidak untuk penelitian manusia. Backend: ollama · Tidak ada publikasi.\n\nSesi sintetis: SYN-BROWSER · Periode 1\n\n2. Catatan kehidupan\nPengalaman fiktif\nJenis\nKejadian\nPerasaan\nMakna pribadi\nRencana\nTanggal (opsional)\nTambah catatan\n\nSaya belajar melukis di rumah.\n\nKoreksi catatan sumber\nSimpan koreksi sumber\nBuat draf kisah\n3. Periksa kisah\n\nSemua kalimat harus diperiksa sebelum persetujuan. Kalimat yang memerlukan perhatian ditampilkan lebih dahulu.\n\nKandidat peran perjalanan (belum dikonfirmasi)\n\nStatus waktu tidak cocok · Belum diperiksa\n\nKlaim tidak valid; isi disembunyikan.\nKeputusan\nKeluarkan\nSimpan keputusan\n\nStatus waktu tidak cocok · Belum diperiksa\n\nKlaim tidak valid; isi disembunyikan.\nKeputusan\nKeluarkan\nSimpan keputusan\n\nSama dengan catatan sumber · Belum diperiksa\n\nSumber: Saya belajar melukis di rumah.\n\nKalimat\nKeputusan\nTunda / belum yakin\nTerima / koreksi\nTolak\nSimpan keputusan\n4. Kisah pilihan Anda\nSetujui versi privat\n5. Pengalaman interaksi\nKisah ini terasa seperti kisah kehidupan saya sendiri.\nLewati\n1\n2\n3\n4\n5\nKisah ini mencerminkan pengalaman saya dengan tepat.\nLewati\n1\n2\n3\n4\n5\nMakna yang disampaikan sesuai dengan pemahaman saya sendiri.\nLewati\n1\n2\n3\n4\n5\nSaya dapat menentukan bagian kisah yang dipertahankan.\nLewati\n1\n2\n3\n4\n5\nSaya dapat menolak interpretasi AI yang tidak sesuai.\nLewati\n1\n2\n3\n4\n5\nSaya merasa tetap menjadi penulis kisah saya.\nLewati\n1\n2\n3\n4\n5\nProses ini membantu saya mengartikulasikan makna pengalaman saya.\nLewati\n1\n2\n3\n4\n5\nProses pemeriksaan kisah terasa melelahkan.\nLewati\n1\n2\n3\n4\n5\nSaya memahami siapa yang dapat mengakses kisah saya.\nLewati\n1\n2\n3\n4\n5\nAlasan berhenti / tidak menyetujui\nBantuan fasilitator\nAkhiri sesi\nHapus seluruh catatan dan draf\nPersetujuan dan data\n\nparticipation: diizinkan\n\nCabut / tidak setuju\nSetuju\nSimpan izin\n\nlocal_ai: diizinkan\n\nCabut / tidak setuju\nSetuju\nSimpan izin\n\nresearch_metrics: diizinkan\n\nCabut / tidak setuju\nSetuju\nSimpan izin\nTarik sesi dan hapus data",
+  "status": "failed",
+  "error": "first claim has valid source references"
+}

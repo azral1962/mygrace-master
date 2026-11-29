@@ -60,6 +60,10 @@ class TestSecureHTTP(unittest.TestCase):
      with urllib.request.urlopen(r,timeout=5) as a:return a.status,a.read().decode(),a.headers.get('Set-Cookie','')
     except urllib.error.HTTPError as e:return e.code,e.read().decode(),''
    try:
+    with urllib.request.urlopen(url,timeout=5) as response:self.assertEqual(response.headers['Referrer-Policy'],'same-origin')
+    bad_origin=urllib.request.Request(url,data=urllib.parse.urlencode(dict(token=app.TOKEN,action='login',secret='test-only-secret')).encode(),headers={'Origin':'null'})
+    with self.assertRaises(urllib.error.HTTPError) as rejected:urllib.request.urlopen(bad_origin,timeout=5)
+    self.assertEqual(rejected.exception.code,403);rejected.exception.close()
     self.assertEqual(req('/export')[0],403);self.assertEqual(req(action='add',text='x',kind='reported_fact',date='')[0],403)
     self.assertEqual(req(action='login',secret='wrong')[0],403);st,body,c=req(action='login',secret='test-only-secret');self.assertEqual(st,200);cookie=c.split(';')[0]
     for p in ('participation','local_ai','research_metrics'):self.assertEqual(req(action='consent',purpose=p,allowed='yes')[0],200)

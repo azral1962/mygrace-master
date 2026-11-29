@@ -1,0 +1,4 @@
+# Optional browser QA. Uses an existing Chrome or Edge installation.
+-r requirements-baseline.txt
+playwright==1.65.2
+greenlet==3.5.6

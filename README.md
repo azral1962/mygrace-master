@@ -1,13 +1,13 @@
-# MyGRACE — Master Research Repository v0.7.1
+# MyGRACE — Master Research Repository v0.8.0
 
-Private-first research consolidation; synthetic data only. This release establishes a locally verified development baseline, not scientific validation. Local Git history is initialized; no GitHub upload has occurred. See `docs/phase1-baseline.md` and `docs/development-backlog.md`.
+Private-first research consolidation; synthetic data only. This release integrates actual local-model generation with graph-based planning, claim review, source revision, and encrypted provenance. It is an engineering release, not scientific validation. Local Git history is initialized; no GitHub upload has occurred. See `docs/v0.8.0-integration.md`, `docs/phase1-baseline.md`, and `docs/development-backlog.md`.
 
 ## Entry points
 
 | Area | Path | Source |
 |---|---|---|
 | Research Mini Lab and narrative core | `apps/research_minilab/` | 11C.5 |
-| Consent-aware Experimental App and vault | `apps/experimental_app/` | 11D.3C.2 |
+| Consent-aware Experimental App and vault | `apps/experimental_app/` | v0.8.0 integration of 11D.3C.2 |
 | Human protocol | `research/paper01/human_study/` | 11D.1 |
 | Manuscript | `research/paper01/manuscript/` | v0.1/v0.2 |
 | LSEB | `datasets/synthetic/lseb_v01/` | 10B |
@@ -41,7 +41,7 @@ cd apps/experimental_app
 python secure_app.py --participant SYN-001 --period 1 --condition H2 --topic X
 ```
 
-Visit http://127.0.0.1:8765 on the same machine, using fictional data only. Legacy `app.py` is not the governed entry point. See local README for optional Ollama. No real LLM benchmark or human study has been completed.
+Visit http://127.0.0.1:8765 on the same machine, using fictional data only. Legacy `app.py` is not the governed entry point. See local README for optional Ollama. A fictional actual-model engineering pilot has been run; a comparative LLM benchmark and human study remain open. Use `--model` with the exact installed Ollama model name for actual inference; without it the app explicitly uses fixture mode, never as automatic fallback.
 
 ## GitHub
 

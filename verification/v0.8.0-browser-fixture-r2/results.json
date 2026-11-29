@@ -1,0 +1,11 @@
+{
+  "synthetic_only": true,
+  "actual_model_requested": false,
+  "model": null,
+  "checks": [
+    "unauthenticated export denied"
+  ],
+  "page_text_at_failure": "Forbidden",
+  "status": "failed",
+  "error": "Locator.select_option: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator(\"form\").filter(has=locator(\"input[name=\\\"action\\\"][value=\\\"consent\\\"]\")).filter(has=locator(\"input[name=\\\"purpose\\\"][value=\\\"participation\\\"]\")).locator(\"select[name=\\\"allowed\\\"]\")\n"
+}

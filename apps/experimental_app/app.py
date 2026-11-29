@@ -17,9 +17,12 @@ def page(error=''):
   out+='<p>Sesi sintetis: '+esc(s.meta['participant_id'])+' · Periode '+esc(s.meta['period'])+'</p>'
   if not s.finished:
    out+='<h2>2. Catatan kehidupan</h2>'+form('add','<label>Pengalaman fiktif <textarea name="text" required maxlength="1200"></textarea></label><label>Jenis '+select('kind',[('reported_fact','Kejadian'),('subjective_experience','Perasaan'),('personal_meaning','Makna pribadi'),('intention','Rencana')])+'</label><label>Tanggal (opsional) <input type="date" name="date"></label>'+button('Tambah catatan'))
-   for e in s.events:out+='<p class="card">'+esc(e['event_id'])+' · '+esc(e['assertions'][0]['text'])+'</p>'
+   for e in s.current_events():out+='<div class="card"><p>'+esc(e['assertions'][0]['text'])+'</p>'+form('correct','<input type="hidden" name="event_id" value="'+esc(e['event_id'])+'"><label>Koreksi catatan sumber <textarea name="text" required maxlength="1200">'+esc(e['assertions'][0]['text'])+'</textarea></label>'+button('Simpan koreksi sumber'))+'</div>'
    out+=form('generate',button('Buat draf kisah'))+'<h2>3. Periksa kisah</h2>'
-   if s.context_info:out+='<details><summary>Kandidat peran perjalanan (belum dikonfirmasi)</summary><pre>'+esc(json.dumps(s.context_info,ensure_ascii=False,indent=2))+'</pre></details>'
+   if s.failure=='generation_error':out+='<p role="alert" class="notice">Model belum menghasilkan draf yang valid. Periksa model lokal, coba kembali, atau akhiri sesi. Tidak ada draf contoh pengganti.</p>'
+   if s.context_info:
+    out+='<p>Semua kalimat harus diperiksa sebelum persetujuan. '+('Kalimat yang memerlukan perhatian ditampilkan lebih dahulu.' if s.meta['condition']=='H2' else 'Kalimat ditampilkan sesuai urutan draf.')+'</p>'
+    if s.context_info.get('roles'):out+='<details><summary>Kandidat peran perjalanan (belum dikonfirmasi)</summary><pre>'+esc(json.dumps(s.context_info['roles'],ensure_ascii=False,indent=2))+'</pre></details>'
    for r in s.ordered():
     out+='<div class="card"><p>'+esc({'exact_source':'Sama dengan catatan sumber','semantic_review_required':'Periksa makna kalimat','author_edited_unverified':'Disunting pengarang; belum diverifikasi','invalid_reference':'Sumber tidak valid','modality_mismatch':'Status waktu tidak cocok'}.get(r['verification'],r['verification']))+' · '+esc({'pending':'Belum diperiksa','accepted':'Diterima','rejected':'Ditolak','deferred':'Ditunda'}.get(r['decision'],r['decision']))+'</p>'
     for evidence in getattr(s,'records',[]):
@@ -53,6 +56,7 @@ class Handler(BaseHTTPRequestHandler):
    elif a=='reset':state=None
    elif not state:raise ValueError('Mulai sesi dahulu.')
    elif a=='add':state.add(d['text'],d['kind'],d['date'])
+   elif a=='correct':state.correct(d['event_id'],d['text'])
    elif a=='remove':state.remove()
    elif a=='generate':state.generate()
    elif a=='review':state.review(int(d['i']),d['decision'],d.get('text'))

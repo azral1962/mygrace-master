@@ -1,5 +1,5 @@
 """Single local session, synthetic only. Session capability is NOT institutional authentication."""
-import argparse, os,secrets,tempfile,urllib.parse
+import argparse, json,os,secrets,tempfile,urllib.parse
 from http.server import HTTPServer
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 import app as legacy
@@ -12,7 +12,7 @@ class Handler(legacy.Handler):
     def authorized(self):
         return secrets.compare_digest(self.headers.get('Cookie',''), 'mg='+self.server.capability)
     def send(self,text,typ='text/html; charset=utf-8',status=200,cookie=None):
-        self.send_response(status);self.send_header('Content-Type',typ);self.send_header('Cache-Control','no-store');self.send_header('X-Content-Type-Options','nosniff');self.send_header('Referrer-Policy','no-referrer');self.send_header('Content-Security-Policy',"default-src 'none'; style-src 'unsafe-inline'; form-action 'self'; frame-ancestors 'none'")
+        self.send_response(status);self.send_header('Content-Type',typ);self.send_header('Cache-Control','no-store');self.send_header('X-Content-Type-Options','nosniff');self.send_header('Referrer-Policy','same-origin');self.send_header('Content-Security-Policy',"default-src 'none'; style-src 'unsafe-inline'; form-action 'self'; frame-ancestors 'none'")
         if cookie:self.send_header('Set-Cookie',cookie)
         self.end_headers();self.wfile.write(text.encode())
     def render(self,error=''):
@@ -35,6 +35,9 @@ class Handler(legacy.Handler):
         if self.path=='/export':
             try:return self.send(self.server.session.export(),'text/csv; charset=utf-8')
             except Exception:return self.send('Export blocked',status=403)
+        if self.path=='/provenance':
+            try:return self.send(json.dumps(self.server.session.provenance(),ensure_ascii=False,indent=2),'application/json; charset=utf-8')
+            except Exception:return self.send('Provenance unavailable',status=403)
         if self.path=='/':return self.send(self.render())
         self.send('Not found',status=404)
     def do_POST(self):
@@ -56,6 +59,7 @@ class Handler(legacy.Handler):
                 x.consent(d['purpose'],d['allowed']=='yes')
             elif a=='withdraw':x.withdraw();self.server.capability=secrets.token_urlsafe(32);return self.send('Sesi ditarik.',cookie='mg=; Max-Age=0; HttpOnly; SameSite=Strict; Path=/')
             elif a=='add':x.add(d['text'],d['kind'],d['date'])
+            elif a=='correct':x.correct(d['event_id'],d['text'])
             elif a=='remove':x.remove()
             elif a=='generate':x.generate()
             elif a=='review':x.review(int(d['i']),d['decision'],d.get('text'))
@@ -64,15 +68,18 @@ class Handler(legacy.Handler):
             else:raise ValueError()
             self.send(self.render())
         except PermissionError:self.send('Izin tidak tersedia.',status=403)
-        except Exception:self.send(self.render('Permintaan gagal.') if self.authorized() else 'Permintaan gagal.',status=400)
+        except Exception as exc:
+            message=str(exc) if isinstance(exc,ValueError) else 'Permintaan gagal.'
+            self.send(self.render(message) if self.authorized() else 'Permintaan gagal.',status=400)
 def main():
-    p=argparse.ArgumentParser();p.add_argument('--participant',default='SYN-001');p.add_argument('--period',type=int,default=1);p.add_argument('--condition',choices=['H1','H2'],default='H1');p.add_argument('--topic',choices=['X','Y'],default='X');args=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument('--participant',default='SYN-001');p.add_argument('--period',type=int,default=1);p.add_argument('--condition',choices=['H1','H2'],default='H1');p.add_argument('--topic',choices=['X','Y'],default='X');p.add_argument('--model',default=os.getenv('MYGRACE_MODEL',''));p.add_argument('--port',type=int,default=8765);args=p.parse_args()
     # Ephemeral key and directory by default; this is not a durable personal vault deployment.
     with tempfile.TemporaryDirectory(prefix='mygrace-synthetic-') as d:
-        v=Vault(os.path.join(d,'vault.db'),AESGCM.generate_key(bit_length=256));model=os.getenv('MYGRACE_MODEL','')
-        with HTTPServer(('127.0.0.1',8765),Handler) as srv:
+        v=Vault(os.path.join(d,'vault.db'),AESGCM.generate_key(bit_length=256));model=args.model
+        legacy.MODE='ollama' if model else 'fixture'
+        with HTTPServer(('127.0.0.1',args.port),Handler) as srv:
             srv.session=VaultStudy(v,args.participant,args.period,args.condition,args.topic,(lambda p:generate(p,model)) if model else None);srv.secret=secrets.token_urlsafe(24);srv.capability=secrets.token_urlsafe(32)
-            print('Synthetic-only: http://127.0.0.1:8765\nOperator access code:',srv.secret,flush=True)
+            print(f'Synthetic-only: http://127.0.0.1:{srv.server_port}\nOperator access code:',srv.secret,flush=True)
             try:srv.serve_forever()
             except KeyboardInterrupt:pass
             finally:v.close()

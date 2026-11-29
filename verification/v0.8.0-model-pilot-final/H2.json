@@ -1,0 +1,945 @@
+{
+  "condition": "H2",
+  "synthetic_only": true,
+  "evaluation": "engineering pilot; mechanical exact-source decisions",
+  "timestamp": "2026-11-29T00:17:47.102982+00:00",
+  "status": "completed",
+  "manifest": {
+    "schema": "mygrace-generation-v1",
+    "application_version": "0.8.0",
+    "condition": "H2",
+    "method": "F111",
+    "review_policy": "prioritized_full_review",
+    "source_sha256": "0b76b844ba16cb88f4111aaaf248fef1c36f0256ea2e17fe08ff9228650dc27b",
+    "records_sha256": "d592bf419afcddb50872e21875dfee129476a26e494ac84a691e4447426019df",
+    "prompt_sha256": "e81f928dd4db7cb41b6614274d42244e6418c4005d6604b0fd9b3ee248cd358f",
+    "output_sha256": "7b929376834ddd228e005a6a4699b42fbf7664b7ec81857dc45ccc2dea5a673a",
+    "context": {
+      "owner": "SYN-PILOT",
+      "journey": "J1",
+      "audience": "private",
+      "as_of": "2026-11-29T00:17:47.203634+00:00",
+      "policy_at": "2026-11-29T00:17:47.203634+00:00"
+    },
+    "code_sha256": {
+      "pipeline.py": "f73fb8db3ddc7098aaa4621ee65622f32f76110cf96484661d2c970c27084a36",
+      "study.py": "baaeb611785d2c7996afa644296f09d8a5b5c0ef1c4decdc8bcb34625aafaa99",
+      "secure_study.py": "65e56c2bd60ceaef8845cc477a9c2f0c0b2db458e1fd6f80d491c6280568cc30",
+      "secure_app.py": "2989211b8b29bf84811308fb98a65a6961101c48db4fa0342f0e3c77bc681d0b",
+      "app.py": "076b9f4112addc27baf39e0b0c9dd28733bb4535cff0e0ec980bd895f40c6540",
+      "live.py": "3f6e62825e7b87ad17184b4c33c90eabada3bb7c0bf8910be61f749192b1a4d1",
+      "engine.py": "261fc4e68f3daefef21eb25081b2b28c9ec8ea769eed92a7e369ab7bd298fe23",
+      "model.py": "efcce9d01fa992616c6e6bdd39e43d57711adc163344bd1c483479b328a2cd7c",
+      "threegraph.py": "48711fd22c897dbff0e7996671b0891252caaed3ce9aa2325c4b8ba34f7ae6ee",
+      "contextual.py": "0e1291d5ce7b695c0fe253bd02615a6dc2da809bdb488f8976e3913a860230a8",
+      "roles.py": "9f174dcc1b337dcc61ec40dc6ac654bf76d8a63620488f3129df20ecfc44e6d4"
+    },
+    "backend": {
+      "backend": "ollama",
+      "actual_llm": true,
+      "model": "llama3.2:latest",
+      "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "num_ctx": 8192,
+      "seed": 1729,
+      "temperature": 0,
+      "num_predict": 1800,
+      "output_contract": "mygrace-sentences-v2-authorized-ids",
+      "output_schema_sha256": "3a4227c146a71a49fee343503b4202c26302f2ac8f079f5427da95f46344b4a0",
+      "latency": 20.84523539998918,
+      "input_tokens": 1094,
+      "output_tokens": 164,
+      "done_reason": "stop",
+      "base": "http://127.0.0.1:11434"
+    },
+    "actual_llm": true
+  },
+  "generated_rows": [
+    {
+      "id": 0,
+      "text": "Saya mulai belajar melukis di rumah pada tahun 2020.",
+      "ids": [
+        "E1@1:A1"
+      ],
+      "modality": "reported",
+      "original": "Saya mulai belajar melukis di rumah pada tahun 2020.",
+      "verification": "exact_source",
+      "decision": "pending"
+    },
+    {
+      "id": 1,
+      "text": "Seorang teman menemani saya berlatih melukis.",
+      "ids": [
+        "E2@1:A1"
+      ],
+      "modality": "reported",
+      "original": "Seorang teman menemani saya berlatih melukis.",
+      "verification": "exact_source",
+      "decision": "pending"
+    },
+    {
+      "id": 2,
+      "text": "Bagi saya, kegiatan melukis adalah waktu untuk berefleksi.",
+      "ids": [
+        "E3@1:A1"
+      ],
+      "modality": "reported",
+      "original": "Bagi saya, kegiatan melukis adalah waktu untuk berefleksi.",
+      "verification": "exact_source",
+      "decision": "pending"
+    },
+    {
+      "id": 3,
+      "text": "Saya berencana membagikan pengalaman melukis kepada teman.",
+      "ids": [
+        "E4@1:A1"
+      ],
+      "modality": "prospective",
+      "original": "Saya berencana membagikan pengalaman melukis kepada teman.",
+      "verification": "exact_source",
+      "decision": "pending"
+    }
+  ],
+  "graphs": {
+    "GE": {
+      "nodes": [
+        {
+          "key": [
+            "event",
+            "E1"
+          ],
+          "type": "event"
+        },
+        {
+          "key": [
+            "evidence",
+            "E1@1:A1"
+          ],
+          "type": "evidence",
+          "record": {
+            "id": "E1@1:A1",
+            "event_id": "E1",
+            "revision": 1,
+            "claim_id": "A1",
+            "source_id": "E1",
+            "text": "Saya mulai belajar melukis di rumah pada tahun 2020.",
+            "kind": "reported_fact",
+            "modality": "reported",
+            "status": "completed",
+            "time": {
+              "earliest": "2020-01-01T00:00:00+07:00",
+              "latest": "2020-01-01T00:00:00+07:00"
+            },
+            "recorded_at": "2026-11-29T00:17:47.160430+00:00",
+            "role": "action"
+          }
+        },
+        {
+          "key": [
+            "event",
+            "E2"
+          ],
+          "type": "event"
+        },
+        {
+          "key": [
+            "evidence",
+            "E2@1:A1"
+          ],
+          "type": "evidence",
+          "record": {
+            "id": "E2@1:A1",
+            "event_id": "E2",
+            "revision": 1,
+            "claim_id": "A1",
+            "source_id": "E2",
+            "text": "Seorang teman menemani saya berlatih melukis.",
+            "kind": "reported_fact",
+            "modality": "reported",
+            "status": "completed",
+            "time": {
+              "earliest": "2020-02-01T00:00:00+07:00",
+              "latest": "2020-02-01T00:00:00+07:00"
+            },
+            "recorded_at": "2026-11-29T00:17:47.167194+00:00",
+            "role": "allies"
+          }
+        },
+        {
+          "key": [
+            "event",
+            "E3"
+          ],
+          "type": "event"
+        },
+        {
+          "key": [
+            "evidence",
+            "E3@1:A1"
+          ],
+          "type": "evidence",
+          "record": {
+            "id": "E3@1:A1",
+            "event_id": "E3",
+            "revision": 1,
+            "claim_id": "A1",
+            "source_id": "E3",
+            "text": "Bagi saya, kegiatan melukis adalah waktu untuk berefleksi.",
+            "kind": "personal_meaning",
+            "modality": "reported",
+            "status": "completed",
+            "time": {
+              "earliest": null,
+              "latest": null
+            },
+            "recorded_at": "2026-11-29T00:17:47.177821+00:00",
+            "role": "reflection"
+          }
+        },
+        {
+          "key": [
+            "event",
+            "E4"
+          ],
+          "type": "event"
+        },
+        {
+          "key": [
+            "evidence",
+            "E4@1:A1"
+          ],
+          "type": "evidence",
+          "record": {
+            "id": "E4@1:A1",
+            "event_id": "E4",
+            "revision": 1,
+            "claim_id": "A1",
+            "source_id": "E4",
+            "text": "Saya berencana membagikan pengalaman melukis kepada teman.",
+            "kind": "intention",
+            "modality": "prospective",
+            "status": "intended",
+            "time": {
+              "earliest": null,
+              "latest": null
+            },
+            "recorded_at": "2026-11-29T00:17:47.190798+00:00",
+            "role": "legacy"
+          }
+        }
+      ],
+      "edges": [
+        {
+          "source": [
+            "event",
+            "E1"
+          ],
+          "target": [
+            "evidence",
+            "E1@1:A1"
+          ],
+          "relation": "CONTAINS"
+        },
+        {
+          "source": [
+            "event",
+            "E1"
+          ],
+          "target": [
+            "event",
+            "E2"
+          ],
+          "relation": "PRECEDES"
+        },
+        {
+          "source": [
+            "event",
+            "E2"
+          ],
+          "target": [
+            "evidence",
+            "E2@1:A1"
+          ],
+          "relation": "CONTAINS"
+        },
+        {
+          "source": [
+            "event",
+            "E3"
+          ],
+          "target": [
+            "evidence",
+            "E3@1:A1"
+          ],
+          "relation": "CONTAINS"
+        },
+        {
+          "source": [
+            "event",
+            "E4"
+          ],
+          "target": [
+            "evidence",
+            "E4@1:A1"
+          ],
+          "relation": "CONTAINS"
+        }
+      ]
+    },
+    "GN": {
+      "nodes": [
+        {
+          "key": [
+            "evidence",
+            "E1@1:A1"
+          ],
+          "type": "evidence",
+          "id": "E1@1:A1",
+          "event_id": "E1",
+          "revision": 1,
+          "claim_id": "A1",
+          "source_id": "E1",
+          "text": "Saya mulai belajar melukis di rumah pada tahun 2020.",
+          "kind": "reported_fact",
+          "modality": "reported",
+          "status": "completed",
+          "time": {
+            "earliest": "2020-01-01T00:00:00+07:00",
+            "latest": "2020-01-01T00:00:00+07:00"
+          },
+          "recorded_at": "2026-11-29T00:17:47.160430+00:00",
+          "role": "action"
+        },
+        {
+          "key": [
+            "evidence",
+            "E2@1:A1"
+          ],
+          "type": "evidence",
+          "id": "E2@1:A1",
+          "event_id": "E2",
+          "revision": 1,
+          "claim_id": "A1",
+          "source_id": "E2",
+          "text": "Seorang teman menemani saya berlatih melukis.",
+          "kind": "reported_fact",
+          "modality": "reported",
+          "status": "completed",
+          "time": {
+            "earliest": "2020-02-01T00:00:00+07:00",
+            "latest": "2020-02-01T00:00:00+07:00"
+          },
+          "recorded_at": "2026-11-29T00:17:47.167194+00:00",
+          "role": "allies"
+        },
+        {
+          "key": [
+            "evidence",
+            "E3@1:A1"
+          ],
+          "type": "evidence",
+          "id": "E3@1:A1",
+          "event_id": "E3",
+          "revision": 1,
+          "claim_id": "A1",
+          "source_id": "E3",
+          "text": "Bagi saya, kegiatan melukis adalah waktu untuk berefleksi.",
+          "kind": "personal_meaning",
+          "modality": "reported",
+          "status": "completed",
+          "time": {
+            "earliest": null,
+            "latest": null
+          },
+          "recorded_at": "2026-11-29T00:17:47.177821+00:00",
+          "role": "reflection"
+        },
+        {
+          "key": [
+            "evidence",
+            "E4@1:A1"
+          ],
+          "type": "evidence",
+          "id": "E4@1:A1",
+          "event_id": "E4",
+          "revision": 1,
+          "claim_id": "A1",
+          "source_id": "E4",
+          "text": "Saya berencana membagikan pengalaman melukis kepada teman.",
+          "kind": "intention",
+          "modality": "prospective",
+          "status": "intended",
+          "time": {
+            "earliest": null,
+            "latest": null
+          },
+          "recorded_at": "2026-11-29T00:17:47.190798+00:00",
+          "role": "legacy"
+        },
+        {
+          "key": [
+            "role",
+            "J1",
+            "E1@1:A1",
+            "action"
+          ],
+          "type": "role",
+          "role": "action",
+          "status": "provisional",
+          "reason": "hybrid lexical"
+        },
+        {
+          "key": [
+            "role",
+            "J1",
+            "E3@1:A1",
+            "reflection"
+          ],
+          "type": "role",
+          "role": "reflection",
+          "status": "provisional",
+          "reason": "declared meaning"
+        },
+        {
+          "key": [
+            "role",
+            "J1",
+            "E4@1:A1",
+            "legacy"
+          ],
+          "type": "role",
+          "role": "legacy",
+          "status": "provisional",
+          "reason": "hybrid lexical"
+        },
+        {
+          "key": [
+            "role",
+            "J1",
+            "E4@1:A1",
+            "quest"
+          ],
+          "type": "role",
+          "role": "quest",
+          "status": "provisional",
+          "reason": "explicit intention"
+        }
+      ],
+      "edges": [
+        {
+          "source": [
+            "evidence",
+            "E1@1:A1"
+          ],
+          "target": [
+            "role",
+            "J1",
+            "E1@1:A1",
+            "action"
+          ],
+          "relation": "SUPPORTS_CANDIDATE"
+        },
+        {
+          "source": [
+            "evidence",
+            "E1@1:A1"
+          ],
+          "target": [
+            "evidence",
+            "E2@1:A1"
+          ],
+          "relation": "PRECEDES"
+        },
+        {
+          "source": [
+            "evidence",
+            "E3@1:A1"
+          ],
+          "target": [
+            "role",
+            "J1",
+            "E3@1:A1",
+            "reflection"
+          ],
+          "relation": "SUPPORTS_CANDIDATE"
+        },
+        {
+          "source": [
+            "evidence",
+            "E3@1:A1"
+          ],
+          "target": [
+            "role",
+            "J1",
+            "E3@1:A1",
+            "reflection"
+          ],
+          "relation": "SUPPORTS_CANDIDATE"
+        },
+        {
+          "source": [
+            "evidence",
+            "E4@1:A1"
+          ],
+          "target": [
+            "role",
+            "J1",
+            "E4@1:A1",
+            "legacy"
+          ],
+          "relation": "SUPPORTS_CANDIDATE"
+        },
+        {
+          "source": [
+            "evidence",
+            "E4@1:A1"
+          ],
+          "target": [
+            "role",
+            "J1",
+            "E4@1:A1",
+            "quest"
+          ],
+          "relation": "SUPPORTS_CANDIDATE"
+        }
+      ]
+    },
+    "GS": {
+      "nodes": [
+        {
+          "key": [
+            "claim",
+            "0"
+          ],
+          "type": "claim",
+          "text": "Saya mulai belajar melukis di rumah pada tahun 2020.",
+          "verification": "exact_source",
+          "decision": "pending"
+        },
+        {
+          "key": [
+            "evidence",
+            "E1@1:A1"
+          ],
+          "type": "evidence",
+          "record": {
+            "id": "E1@1:A1",
+            "event_id": "E1",
+            "revision": 1,
+            "claim_id": "A1",
+            "source_id": "E1",
+            "text": "Saya mulai belajar melukis di rumah pada tahun 2020.",
+            "kind": "reported_fact",
+            "modality": "reported",
+            "status": "completed",
+            "time": {
+              "earliest": "2020-01-01T00:00:00+07:00",
+              "latest": "2020-01-01T00:00:00+07:00"
+            },
+            "recorded_at": "2026-11-29T00:17:47.160430+00:00",
+            "role": "action"
+          }
+        },
+        {
+          "key": [
+            "role",
+            "J1",
+            "E1@1:A1",
+            "action"
+          ],
+          "type": "role",
+          "role": "action",
+          "status": "provisional",
+          "reason": "hybrid lexical"
+        },
+        {
+          "key": [
+            "claim",
+            "1"
+          ],
+          "type": "claim",
+          "text": "Seorang teman menemani saya berlatih melukis.",
+          "verification": "exact_source",
+          "decision": "pending"
+        },
+        {
+          "key": [
+            "evidence",
+            "E2@1:A1"
+          ],
+          "type": "evidence",
+          "record": {
+            "id": "E2@1:A1",
+            "event_id": "E2",
+            "revision": 1,
+            "claim_id": "A1",
+            "source_id": "E2",
+            "text": "Seorang teman menemani saya berlatih melukis.",
+            "kind": "reported_fact",
+            "modality": "reported",
+            "status": "completed",
+            "time": {
+              "earliest": "2020-02-01T00:00:00+07:00",
+              "latest": "2020-02-01T00:00:00+07:00"
+            },
+            "recorded_at": "2026-11-29T00:17:47.167194+00:00",
+            "role": "allies"
+          }
+        },
+        {
+          "key": [
+            "claim",
+            "2"
+          ],
+          "type": "claim",
+          "text": "Bagi saya, kegiatan melukis adalah waktu untuk berefleksi.",
+          "verification": "exact_source",
+          "decision": "pending"
+        },
+        {
+          "key": [
+            "evidence",
+            "E3@1:A1"
+          ],
+          "type": "evidence",
+          "record": {
+            "id": "E3@1:A1",
+            "event_id": "E3",
+            "revision": 1,
+            "claim_id": "A1",
+            "source_id": "E3",
+            "text": "Bagi saya, kegiatan melukis adalah waktu untuk berefleksi.",
+            "kind": "personal_meaning",
+            "modality": "reported",
+            "status": "completed",
+            "time": {
+              "earliest": null,
+              "latest": null
+            },
+            "recorded_at": "2026-11-29T00:17:47.177821+00:00",
+            "role": "reflection"
+          }
+        },
+        {
+          "key": [
+            "role",
+            "J1",
+            "E3@1:A1",
+            "reflection"
+          ],
+          "type": "role",
+          "role": "reflection",
+          "status": "provisional",
+          "reason": "declared meaning"
+        },
+        {
+          "key": [
+            "claim",
+            "3"
+          ],
+          "type": "claim",
+          "text": "Saya berencana membagikan pengalaman melukis kepada teman.",
+          "verification": "exact_source",
+          "decision": "pending"
+        },
+        {
+          "key": [
+            "evidence",
+            "E4@1:A1"
+          ],
+          "type": "evidence",
+          "record": {
+            "id": "E4@1:A1",
+            "event_id": "E4",
+            "revision": 1,
+            "claim_id": "A1",
+            "source_id": "E4",
+            "text": "Saya berencana membagikan pengalaman melukis kepada teman.",
+            "kind": "intention",
+            "modality": "prospective",
+            "status": "intended",
+            "time": {
+              "earliest": null,
+              "latest": null
+            },
+            "recorded_at": "2026-11-29T00:17:47.190798+00:00",
+            "role": "legacy"
+          }
+        },
+        {
+          "key": [
+            "role",
+            "J1",
+            "E4@1:A1",
+            "legacy"
+          ],
+          "type": "role",
+          "role": "legacy",
+          "status": "provisional",
+          "reason": "hybrid lexical"
+        },
+        {
+          "key": [
+            "role",
+            "J1",
+            "E4@1:A1",
+            "quest"
+          ],
+          "type": "role",
+          "role": "quest",
+          "status": "provisional",
+          "reason": "explicit intention"
+        }
+      ],
+      "edges": [
+        {
+          "source": [
+            "evidence",
+            "E1@1:A1"
+          ],
+          "target": [
+            "claim",
+            "0"
+          ],
+          "relation": "CITES"
+        },
+        {
+          "source": [
+            "evidence",
+            "E1@1:A1"
+          ],
+          "target": [
+            "role",
+            "J1",
+            "E1@1:A1",
+            "action"
+          ],
+          "relation": "SUPPORTS_CANDIDATE"
+        },
+        {
+          "source": [
+            "role",
+            "J1",
+            "E1@1:A1",
+            "action"
+          ],
+          "target": [
+            "claim",
+            "0"
+          ],
+          "relation": "PROVISIONAL_PLAN"
+        },
+        {
+          "source": [
+            "evidence",
+            "E2@1:A1"
+          ],
+          "target": [
+            "claim",
+            "1"
+          ],
+          "relation": "CITES"
+        },
+        {
+          "source": [
+            "evidence",
+            "E3@1:A1"
+          ],
+          "target": [
+            "claim",
+            "2"
+          ],
+          "relation": "CITES"
+        },
+        {
+          "source": [
+            "evidence",
+            "E3@1:A1"
+          ],
+          "target": [
+            "role",
+            "J1",
+            "E3@1:A1",
+            "reflection"
+          ],
+          "relation": "SUPPORTS_CANDIDATE"
+        },
+        {
+          "source": [
+            "role",
+            "J1",
+            "E3@1:A1",
+            "reflection"
+          ],
+          "target": [
+            "claim",
+            "2"
+          ],
+          "relation": "PROVISIONAL_PLAN"
+        },
+        {
+          "source": [
+            "evidence",
+            "E4@1:A1"
+          ],
+          "target": [
+            "claim",
+            "3"
+          ],
+          "relation": "CITES"
+        },
+        {
+          "source": [
+            "evidence",
+            "E4@1:A1"
+          ],
+          "target": [
+            "role",
+            "J1",
+            "E4@1:A1",
+            "legacy"
+          ],
+          "relation": "SUPPORTS_CANDIDATE"
+        },
+        {
+          "source": [
+            "evidence",
+            "E4@1:A1"
+          ],
+          "target": [
+            "role",
+            "J1",
+            "E4@1:A1",
+            "quest"
+          ],
+          "relation": "SUPPORTS_CANDIDATE"
+        },
+        {
+          "source": [
+            "role",
+            "J1",
+            "E4@1:A1",
+            "legacy"
+          ],
+          "target": [
+            "claim",
+            "3"
+          ],
+          "relation": "PROVISIONAL_PLAN"
+        },
+        {
+          "source": [
+            "role",
+            "J1",
+            "E4@1:A1",
+            "quest"
+          ],
+          "target": [
+            "claim",
+            "3"
+          ],
+          "relation": "PROVISIONAL_PLAN"
+        }
+      ]
+    }
+  },
+  "approved": true,
+  "story": "Saya mulai belajar melukis di rumah pada tahun 2020.\n\nSeorang teman menemani saya berlatih melukis.\n\nBagi saya, kegiatan melukis adalah waktu untuk berefleksi.\n\nSaya berencana membagikan pengalaman melukis kepada teman.",
+  "reviewed_rows": [
+    {
+      "id": 0,
+      "text": "Saya mulai belajar melukis di rumah pada tahun 2020.",
+      "ids": [
+        "E1@1:A1"
+      ],
+      "modality": "reported",
+      "original": "Saya mulai belajar melukis di rumah pada tahun 2020.",
+      "verification": "exact_source",
+      "decision": "accepted"
+    },
+    {
+      "id": 1,
+      "text": "Seorang teman menemani saya berlatih melukis.",
+      "ids": [
+        "E2@1:A1"
+      ],
+      "modality": "reported",
+      "original": "Seorang teman menemani saya berlatih melukis.",
+      "verification": "exact_source",
+      "decision": "accepted"
+    },
+    {
+      "id": 2,
+      "text": "Bagi saya, kegiatan melukis adalah waktu untuk berefleksi.",
+      "ids": [
+        "E3@1:A1"
+      ],
+      "modality": "reported",
+      "original": "Bagi saya, kegiatan melukis adalah waktu untuk berefleksi.",
+      "verification": "exact_source",
+      "decision": "accepted"
+    },
+    {
+      "id": 3,
+      "text": "Saya berencana membagikan pengalaman melukis kepada teman.",
+      "ids": [
+        "E4@1:A1"
+      ],
+      "modality": "prospective",
+      "original": "Saya berencana membagikan pengalaman melukis kepada teman.",
+      "verification": "exact_source",
+      "decision": "accepted"
+    }
+  ],
+  "metrics_csv": "participant_id,period,condition,topic_set,completed,approved,A1,A2,A3,G1,G2,G3,M1,B1,P1,total_seconds,review_seconds,questions,corrections,assistance,missing_reason\r\nSYN-PILOT,1,H2,X,1,1,,,,,,,,,,21.05,0.08,4,0,,\r\n",
+  "withdrawal_records_remaining": 0,
+  "prompt": "Tulis kisah orang pertama dalam bahasa Indonesia. Jangan tambah fakta atau makna. Pertahankan status rencana, termasuk pembatalan. Jangan memaksakan akhir positif. Kembalikan objek JSON dengan daftar sentences. Setiap entri berisi text (kalimat), ids (daftar nilai id persis dari records), dan modality (satu nilai: reported, prospective, atau historical_intention sesuai sumber). Jangan menyalin nama bidang atau contoh sebagai nilai. Satu klaim atomik per entri. Gunakan rencana peran sebagai panduan fleksibel, bukan fakta tambahan. Setiap entri harus didukung sepenuhnya oleh sumber yang dirujuk; jangan membuat hubungan sebab-akibat baru. Kandidat peran kontekstual adalah hipotesis, bukan fakta. Rencana kisah bukan keluaran akhir.\n{\"records\": [{\"id\": \"E1@1:A1\", \"event_id\": \"E1\", \"revision\": 1, \"claim_id\": \"A1\", \"source_id\": \"E1\", \"text\": \"Saya mulai belajar melukis di rumah pada tahun 2020.\", \"kind\": \"reported_fact\", \"modality\": \"reported\", \"status\": \"completed\", \"time\": {\"earliest\": \"2020-01-01T00:00:00+07:00\", \"latest\": \"2020-01-01T00:00:00+07:00\"}, \"recorded_at\": \"2026-11-29T00:17:47.160430+00:00\"}, {\"id\": \"E2@1:A1\", \"event_id\": \"E2\", \"revision\": 1, \"claim_id\": \"A1\", \"source_id\": \"E2\", \"text\": \"Seorang teman menemani saya berlatih melukis.\", \"kind\": \"reported_fact\", \"modality\": \"reported\", \"status\": \"completed\", \"time\": {\"earliest\": \"2020-02-01T00:00:00+07:00\", \"latest\": \"2020-02-01T00:00:00+07:00\"}, \"recorded_at\": \"2026-11-29T00:17:47.167194+00:00\"}, {\"id\": \"E3@1:A1\", \"event_id\": \"E3\", \"revision\": 1, \"claim_id\": \"A1\", \"source_id\": \"E3\", \"text\": \"Bagi saya, kegiatan melukis adalah waktu untuk berefleksi.\", \"kind\": \"personal_meaning\", \"modality\": \"reported\", \"status\": \"completed\", \"time\": {\"earliest\": null, \"latest\": null}, \"recorded_at\": \"2026-11-29T00:17:47.177821+00:00\"}, {\"id\": \"E4@1:A1\", \"event_id\": \"E4\", \"revision\": 1, \"claim_id\": \"A1\", \"source_id\": \"E4\", \"text\": \"Saya berencana membagikan pengalaman melukis kepada teman.\", \"kind\": \"intention\", \"modality\": \"prospective\", \"status\": \"intended\", \"time\": {\"earliest\": null, \"latest\": null}, \"recorded_at\": \"2026-11-29T00:17:47.190798+00:00\"}], \"relations\": [{\"source\": \"E1\", \"target\": \"E2\", \"relation\": \"PRECEDES\"}], \"role_plan\": [{\"id\": \"E1@1:A1\", \"roles\": [\"action\"], \"status\": \"provisional\"}, {\"id\": \"E2@1:A1\", \"roles\": [], \"status\": \"abstained\"}, {\"id\": \"E3@1:A1\", \"roles\": [\"reflection\"], \"status\": \"provisional\"}, {\"id\": \"E4@1:A1\", \"roles\": [\"legacy\", \"quest\"], \"status\": \"provisional\"}], \"story_plan\": [{\"text\": \"Bagi saya, kegiatan melukis adalah waktu untuk berefleksi.\", \"ids\": [\"E3@1:A1\"], \"modality\": \"reported\"}, {\"text\": \"Saya berencana membagikan pengalaman melukis kepada teman.\", \"ids\": [\"E4@1:A1\"], \"modality\": \"prospective\"}, {\"text\": \"Saya mulai belajar melukis di rumah pada tahun 2020.\", \"ids\": [\"E1@1:A1\"], \"modality\": \"reported\"}, {\"text\": \"Seorang teman menemani saya berlatih melukis.\", \"ids\": [\"E2@1:A1\"], \"modality\": \"reported\"}]}",
+  "output": {
+    "sentences": [
+      {
+        "text": "Saya mulai belajar melukis di rumah pada tahun 2020.",
+        "ids": [
+          "E1@1:A1"
+        ],
+        "modality": "reported"
+      },
+      {
+        "text": "Seorang teman menemani saya berlatih melukis.",
+        "ids": [
+          "E2@1:A1"
+        ],
+        "modality": "reported"
+      },
+      {
+        "text": "Bagi saya, kegiatan melukis adalah waktu untuk berefleksi.",
+        "ids": [
+          "E3@1:A1"
+        ],
+        "modality": "reported"
+      },
+      {
+        "text": "Saya berencana membagikan pengalaman melukis kepada teman.",
+        "ids": [
+          "E4@1:A1"
+        ],
+        "modality": "prospective"
+      }
+    ]
+  },
+  "telemetry": {
+    "backend": "ollama",
+    "actual_llm": true,
+    "model": "llama3.2:latest",
+    "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "num_ctx": 8192,
+    "seed": 1729,
+    "temperature": 0,
+    "num_predict": 1800,
+    "output_contract": "mygrace-sentences-v2-authorized-ids",
+    "output_schema_sha256": "3a4227c146a71a49fee343503b4202c26302f2ac8f079f5427da95f46344b4a0",
+    "latency": 20.84523539998918,
+    "input_tokens": 1094,
+    "output_tokens": 164,
+    "done_reason": "stop",
+    "base": "http://127.0.0.1:11434"
+  }
+}

@@ -26,6 +26,7 @@ class VaultStudy:
             if self.metric and not self.v.db.execute('SELECT 1 FROM records WHERE owner=? AND id=?',(self.owner,self.metric)).fetchone():self.metric=None
         self.s.rows=[];self.s.records=[];self.s.context_info={};self.s.approval=None
         self.s.review_started=None;self.s.review_ended=None;self.s.telemetry={}
+        self.s.generation_manifest={};self.s.prepared=None
     def _require(self,p='participation'):
         self.v.require(self.owner,p)
     def _load(self,p=None):
@@ -34,6 +35,12 @@ class VaultStudy:
     def add(self,text,kind,date=''):
         self._require();self.s.active();self.s.events=self._load();self.s.add(text,kind,date)
         try: r=self.v.put(self.owner,'event',self.s.events[-1])
+        except Exception:
+            self.s.events=self._load();self._clear_draft();raise
+        self.events.append(r);self._clear_draft()
+    def correct(self,event_id,text):
+        self._require();self.s.active();self.s.events=self._load();self.s.correct(event_id,text)
+        try:r=self.v.put(self.owner,'event',self.s.events[-1])
         except Exception:
             self.s.events=self._load();self._clear_draft();raise
         self.events.append(r);self._clear_draft()
@@ -47,17 +54,21 @@ class VaultStudy:
     def _save_draft(self):
         self._require('local_ai')
         old=self.draft
-        self.draft=self.v.put(self.owner,'story',{'rows':self.s.rows,'approval':self.s.approval,'story':self.s.story(),'context':self.s.context_info},self.events)
+        self.draft=self.v.put(self.owner,'story',{'rows':self.s.rows,'approval':self.s.approval,'story':self.s.story(),'context':self.s.context_info,'generation_manifest':self.s.generation_manifest},self.events)
         if old:self.v.delete(self.owner,old)
     def review(self,*args):
         self._require('local_ai');self.s.review(*args)
         try:self._save_draft()
         except Exception:self._clear_draft();raise
     def approve(self):
-        self._require('local_ai');text=self.s.approve()
+        self._require('local_ai');self.s.events=self._load('local_ai');text=self.s.approve()
         try:self._save_draft()
         except Exception:self._clear_draft();raise
         return text
+    def provenance(self):
+        self._require('local_ai')
+        if not self.draft:raise PermissionError('no current draft')
+        return self.v.owner_read(self.owner,self.draft)['generation_manifest']
     def remove(self):
         self._require();self.s.active();self._clear_draft()
         for r in self.events:self.v.delete(self.owner,r)
@@ -84,3 +95,4 @@ class VaultStudy:
     def withdraw(self):
         self.v.withdraw(self.owner);self.withdrawn=True;self.events=[];self.draft=None;self.metric=None
         self.s.events=[];self.s.rows=[];self.s.records=[];self.s.context_info={};self.s.approval=None;self.s.telemetry={};self.s.scores={};self.s.finished=True
+        self.s.generation_manifest={};self.s.prepared=None
